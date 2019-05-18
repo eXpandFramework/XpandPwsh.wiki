@@ -1,10 +1,3 @@
----
-external help file: XpandPosh-help.xml
-Module Name: xpandposh
-online version:
-schema: 2.0.0
----
-
 # Get-CallerPreference
 
 ## SYNOPSIS
@@ -120,4 +113,3 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## RELATED LINKS
 
 [about_Preference_Variables]()
-

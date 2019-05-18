@@ -1,10 +1,3 @@
----
-external help file: XpandPosh-help.xml
-Module Name: XpandPosh
-online version:
-schema: 2.0.0
----
-
 # Clear-NugetCache
 
 ## SYNOPSIS

@@ -1,4 +1,4 @@
-﻿![](https://img.shields.io/powershellgallery/v/XpandPosh.svg?style=flat) ![](https://img.shields.io/powershellgallery/dt/XpandPosh.svg?style=flat)
+![](https://img.shields.io/powershellgallery/v/XpandPosh.svg?style=flat) ![](https://img.shields.io/powershellgallery/dt/XpandPosh.svg?style=flat)
 # Installation
 `XpandPosh` is available in `PSGallery`. Open a powershell prompt and type:
 ```ps1

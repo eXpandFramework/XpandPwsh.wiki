@@ -1,10 +1,3 @@
----
-external help file: XpandPosh.Cmdlets.dll-Help.xml
-Module Name: xpandposh
-online version:
-schema: 2.0.0
----
-
 # Get-NugetPackageDownloadsCount
 
 ## SYNOPSIS

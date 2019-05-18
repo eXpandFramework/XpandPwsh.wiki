@@ -1,6 +1,6 @@
 Get-ChildItem "..\" *.md | ForEach-Object {
     $mdContent = Get-Content $_.FullName -Raw
-    $regex = [regex] '(?isx)---.*--- '
+    $regex = [regex] '(?isx)\A---[^#]*# '
     $mdContent = $regex.Replace($mdContent, '')
     Set-Content $_.FullName $mdContent.Trim()
 }

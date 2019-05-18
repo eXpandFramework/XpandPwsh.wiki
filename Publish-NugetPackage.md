@@ -1,10 +1,3 @@
----
-external help file: XpandPosh-help.xml
-Module Name: xpandposh
-online version:
-schema: 2.0.0
----
-
 # Publish-NugetPackage
 
 ## SYNOPSIS
