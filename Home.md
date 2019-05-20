@@ -1,6 +1,6 @@
 [![](https://img.shields.io/powershellgallery/v/XpandPosh.svg?style=flat)](https://www.powershellgallery.com/packages/XpandPosh) [![](https://img.shields.io/powershellgallery/dt/XpandPosh.svg?style=flat)](https://www.powershellgallery.com/packages/XpandPosh)
 # About
-The module exports 74 Cmdlets that can help you automate your every day tasks. The module is used in production from the eXpandFramework [build scripts](https://github.com/eXpandFramework/eXpand/blob/master/Support/Build/Build.ps1) and [Azure Tasks](https://github.com/eXpandFramework/Azure-Tasks).
+The module exports 75 Cmdlets that can help you automate your every day tasks. The module is used in production from the eXpandFramework [build scripts](https://github.com/eXpandFramework/eXpand/blob/master/Support/Build/Build.ps1) and [Azure Tasks](https://github.com/eXpandFramework/Azure-Tasks).
 
 In this page you can see a list of all Cmdlets with a short description. For details and real world examples search the [Wiki](https://github.com/eXpandFramework/XpandPosh/wiki).
 ## Installation
@@ -68,6 +68,7 @@ Get-Command -Module XpandPosh
 |[Publish-NugetPackage](https://github.com/eXpandFramework/XpandPosh/wiki/Publish-NugetPackage)|Publishes a NuGet package.|
 |[Remove-ProjectLicenseFile](https://github.com/eXpandFramework/XpandPosh/wiki/Remove-ProjectLicenseFile)|Removes licx files from a VS project.|
 |[Remove-ProjectNuget](https://github.com/eXpandFramework/XpandPosh/wiki/Remove-ProjectNuget)|{{ Fill in the Synopsis }}|
+|[Resolve-AssemblyDependencies](https://github.com/eXpandFramework/XpandPosh/wiki/Resolve-AssemblyDependencies)|Resolve all referenced assemblies for a given assembly, reclusively.|
 |[Set-VsoVariable](https://github.com/eXpandFramework/XpandPosh/wiki/Set-VsoVariable)|{{ Fill in the Synopsis }}|
 |[Test-Symbol](https://github.com/eXpandFramework/XpandPosh/wiki/Test-Symbol)|Checks if the symbol is valid for a given assembly.|
 |[Uninstall-ProjectAllPackages](https://github.com/eXpandFramework/XpandPosh/wiki/Uninstall-ProjectAllPackages)|Uninstall all NuGet and their dependencies from a project.|
