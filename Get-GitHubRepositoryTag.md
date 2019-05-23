@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # Get-GitHubRepositoryTag
 
 ## SYNOPSIS
@@ -7,7 +11,6 @@ Returns GitHub repository tags.
 
 ```
 Get-GitHubRepositoryTag -Repository <String> [-Latest] -Owner <String> -Organization <String> -Pass <String>
- [-ActivityId <Int32>] [-ActivityName <String>] [-ActivityStatus <String>] [-CompletionMessage <String>]
  [<CommonParameters>]
 ```
 
@@ -24,66 +27,6 @@ PS C:\> Get-GitHubRepositoryTag -Repository eXpand -Latest @cred
 Returns the latest tag of the eXpand repository
 
 ## PARAMETERS
-
-### -ActivityId
-{{ Fill ActivityId Description }}
-
-```yaml
-Type: Int32
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ActivityName
-{{ Fill ActivityName Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ActivityStatus
-{{ Fill ActivityStatus Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -CompletionMessage
-{{ Fill CompletionMessage Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
 
 ### -Latest
 {{ Fill Latest Description }}

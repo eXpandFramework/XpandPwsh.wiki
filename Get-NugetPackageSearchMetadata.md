@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # Get-NugetPackageSearchMetadata
 
 ## SYNOPSIS
@@ -7,8 +11,7 @@ Returns only the metadata of a NuGet package.
 
 ```
 Get-NugetPackageSearchMetadata [[-Name] <String>] [-Source] <String> [-IncludePrerelease] [-IncludeUnlisted]
- [-AllVersions] [-Versions <String[]>] [-ActivityId <Int32>] [-ActivityName <String>]
- [-ActivityStatus <String>] [-CompletionMessage <String>] [<CommonParameters>]
+ [-AllVersions] [-Versions <String[]>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -25,71 +28,11 @@ Returns all metadata for the `packageFeed`
 
 ## PARAMETERS
 
-### -ActivityId
-{{ Fill ActivityId Description }}
-
-```yaml
-Type: Int32
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ActivityName
-{{ Fill ActivityName Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ActivityStatus
-{{ Fill ActivityStatus Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -AllVersions
 {{ Fill AllVersions Description }}
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -CompletionMessage
-{{ Fill CompletionMessage Description }}
-
-```yaml
-Type: String
 Parameter Sets: (All)
 Aliases:
 

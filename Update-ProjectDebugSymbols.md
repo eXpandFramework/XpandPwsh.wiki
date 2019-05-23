@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # Update-ProjectDebugSymbols
 
 ## SYNOPSIS
@@ -19,8 +23,6 @@ Enable Debug Symbols for a VS Project.
 PS C:\> [xml]$projXml = Get-Content $fileName
         Update-ProjectDebugSymbols $projXml
 ```
-
-
 
 ## PARAMETERS
 

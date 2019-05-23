@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # Use-NugetAssembly
 
 ## SYNOPSIS
@@ -6,7 +10,8 @@
 ## SYNTAX
 
 ```
-Use-NugetAssembly [-packageName] <String> [[-framework] <String>] [<CommonParameters>]
+Use-NugetAssembly [[-packageName] <String>] [[-framework] <String>] [[-OutputFolder] <String>]
+ [[-Source] <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -22,6 +27,36 @@ PS C:\> {{ Add example code here }}
 {{ Add example description here }}
 
 ## PARAMETERS
+
+### -OutputFolder
+{{ Fill OutputFolder Description }}
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 2
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Source
+{{ Fill Source Description }}
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 3
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
 
 ### -framework
 {{ Fill framework Description }}
@@ -46,7 +81,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 0
 Default value: None
 Accept pipeline input: True (ByValue)

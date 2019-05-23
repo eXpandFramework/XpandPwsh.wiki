@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # Publish-GitHubRelease
 
 ## SYNOPSIS
@@ -7,8 +11,7 @@
 
 ```
 Publish-GitHubRelease -Repository <String> -ReleaseName <String> [-ReleaseNotes <String>] [-Files <String[]>]
- [-Draft] -Owner <String> -Organization <String> -Pass <String> [-ActivityId <Int32>] [-ActivityName <String>]
- [-ActivityStatus <String>] [-CompletionMessage <String>] [-WhatIf] [-Confirm] [<CommonParameters>]
+ [-Draft] -Owner <String> -Organization <String> -Pass <String> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -26,72 +29,11 @@ PS C:\> $publishArgs = (@{
     Draft        = $true
 }+$cred)
 Publish-GitHubRelease @publishArgs
-
 ```
 
 The above example is taken from the eXpandFramework GitHub-Release pipeline. https://github.com/eXpandFramework/Azure-Tasks/blob/dd68f11ed64ee9e47ed85050b5ab8e2bc74c2287/Scripts/Xpand-GitHub-Release.ps1#L97-L105
 
 ## PARAMETERS
-
-### -ActivityId
-{{ Fill ActivityId Description }}
-
-```yaml
-Type: Int32
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ActivityName
-{{ Fill ActivityName Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ActivityStatus
-{{ Fill ActivityStatus Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -CompletionMessage
-{{ Fill CompletionMessage Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
 
 ### -Confirm
 Prompts you for confirmation before running the cmdlet.

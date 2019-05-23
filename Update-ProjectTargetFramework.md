@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # Update-ProjectTargetFramework
 
 ## SYNOPSIS
@@ -18,8 +22,6 @@ Update the Target Framework in a MSBuild project.
 ```powershell
 PS C:\> Update-ProjectTargetFramework 4.6.2
 ```
-
-
 
 ## PARAMETERS
 

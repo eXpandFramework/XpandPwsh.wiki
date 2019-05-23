@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # Install-Xpand
 
 ## SYNOPSIS
@@ -17,9 +21,8 @@ This is the eXpandFramework main installer. It provider the same functionality a
 
 ### Example 1
 ```powershell
-PS C:\> Install-Xpand -Version 19.1.3 
+PS C:\> Install-Xpand -Version 19.1.3
 ```
-
 
 ## PARAMETERS
 

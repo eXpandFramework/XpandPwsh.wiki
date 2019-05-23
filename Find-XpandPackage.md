@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # Find-XpandPackage
 
 ## SYNOPSIS

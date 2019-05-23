@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # Get-Distinct
 
 ## SYNOPSIS
@@ -6,8 +10,7 @@
 ## SYNTAX
 
 ```
-Get-Distinct [-Value] <Object> -KeySelector <System.Func`2[System.Object,System.Object]> [-ActivityId <Int32>]
- [-ActivityName <String>] [-ActivityStatus <String>] [-CompletionMessage <String>] [<CommonParameters>]
+Get-Distinct [-Value] <Object> -KeySelector <System.Func`2[System.Object,System.Object]> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -23,66 +26,6 @@ PS C:\> {{ Add example code here }}
 {{ Add example description here }}
 
 ## PARAMETERS
-
-### -ActivityId
-{{ Fill ActivityId Description }}
-
-```yaml
-Type: Int32
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ActivityName
-{{ Fill ActivityName Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ActivityStatus
-{{ Fill ActivityStatus Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -CompletionMessage
-{{ Fill CompletionMessage Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
 
 ### -KeySelector
 {{ Fill KeySelector Description }}

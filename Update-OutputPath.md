@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # Update-OutputPath
 
 ## SYNOPSIS
@@ -19,8 +23,6 @@ Updates VS project output path with the relative path calculated from project pa
 PS C:\> [xml]$projXml = Get-Content $fileName
         Update-OutputPath $projXml $fileName "$rootLocation\bin\"
 ```
-
-
 
 ## PARAMETERS
 

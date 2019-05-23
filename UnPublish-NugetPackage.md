@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # UnPublish-NugetPackage
 
 ## SYNOPSIS
@@ -19,8 +23,6 @@ Unpublish Nuget packages from a source.
 ```powershell
 PS C:\> UnPublish-NugetPackage $packageName $feed
 ```
-
-
 
 ## PARAMETERS
 

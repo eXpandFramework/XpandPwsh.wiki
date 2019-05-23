@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # Invoke-Retry
 
 ## SYNOPSIS
@@ -16,9 +20,8 @@ Retry on error.
 
 ### Example 1
 ```powershell
-PS C:\> { Get-WebFile 'http://www.download.com/file.zip' } | Invoke-Retry 
+PS C:\> { Get-WebFile 'http://www.download.com/file.zip' } | Invoke-Retry
 ```
-
 
 ## PARAMETERS
 

@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # Update-GitHubIssue
 
 ## SYNOPSIS
@@ -7,8 +11,7 @@ Update a GitHub issue.
 
 ```
 Update-GitHubIssue -IssueNumber <Int32> -Repository <String> [-MileStoneTitle <String>] [-State <ItemState>]
- [-Labels <String[]>] -Owner <String> -Organization <String> -Pass <String> [-ActivityId <Int32>]
- [-ActivityName <String>] [-ActivityStatus <String>] [-CompletionMessage <String>] [-WhatIf] [-Confirm]
+ [-Labels <String[]>] -Owner <String> -Organization <String> -Pass <String> [-WhatIf] [-Confirm]
  [<CommonParameters>]
 ```
 
@@ -19,72 +22,12 @@ Update a GitHub issue. Parts that can be updated are the state, labels, mileston
 
 ### Example 1
 ```powershell
-PS C:\> Get-GitHubIssue|Update-GitHubIssue -Repository eXpand -Labels "Standalone_XAF_Modules" 
+PS C:\> Get-GitHubIssue|Update-GitHubIssue -Repository eXpand -Labels "Standalone_XAF_Modules"
 ```
 
 {{ Add example description here }}
 
 ## PARAMETERS
-
-### -ActivityId
-{{ Fill ActivityId Description }}
-
-```yaml
-Type: Int32
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ActivityName
-{{ Fill ActivityName Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ActivityStatus
-{{ Fill ActivityStatus Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -CompletionMessage
-{{ Fill CompletionMessage Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
 
 ### -Confirm
 Prompts you for confirmation before running the cmdlet.

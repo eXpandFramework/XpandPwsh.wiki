@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # Test-Symbol
 
 ## SYNOPSIS
@@ -19,8 +23,6 @@ Checks if the symbol is valid for a given assembly.
 ```powershell
 PS C:\> Test-Symbol -pdb A:\Pdb\DX\DevExpress.Charts.v19.1.Core.pdb -file "C:\Program Files (x86)\DevExpress 19.1\Components\Bin\Framework\DevExpress.Charts.v19.1.Core.dll" -Mode Check
 ```
-
-
 
 ## PARAMETERS
 

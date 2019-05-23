@@ -14,8 +14,7 @@ Returns the comments of a GitHub Issue.
 
 ```
 Get-GitHubIssueComment -Repository <String> -Issue <Issue> -Owner <String> -Organization <String>
- -Pass <String> [-ActivityId <Int32>] [-ActivityName <String>] [-ActivityStatus <String>]
- [-CompletionMessage <String>] [<CommonParameters>]
+ -Pass <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -31,69 +30,7 @@ PS C:\>  $iArgs = @{
 Get-GitHubIssue @iArgs|Get-GitHubComment @iArgs
 ```
 
-
-
 ## PARAMETERS
-
-### -ActivityId
-{{ Fill ActivityId Description }}
-
-```yaml
-Type: Int32
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ActivityName
-{{ Fill ActivityName Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ActivityStatus
-{{ Fill ActivityStatus Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -CompletionMessage
-{{ Fill CompletionMessage Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
 
 ### -Issue
 The Issue for which comments will be returned.

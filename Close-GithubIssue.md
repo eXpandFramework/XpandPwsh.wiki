@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # Close-GithubIssue
 
 ## SYNOPSIS
@@ -7,8 +11,7 @@ Close a GitHub Issue based on its last update.
 
 ```
 Close-GithubIssue -Repository1 <String> [-Message <String>] [-DaysUntilClose <Int32>] -Owner <String>
- -Organization <String> -Pass <String> [-ActivityId <Int32>] [-ActivityName <String>]
- [-ActivityStatus <String>] [-CompletionMessage <String>] [-WhatIf] [-Confirm] [<CommonParameters>]
+ -Organization <String> -Pass <String> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -24,66 +27,6 @@ PS C:\> Close-GithubIssue -Repository1 eXpand -GitHubApp eXpandFramework -Owner 
 Closes all issues that are not updated the last 60 days for the eXpand repository.
 
 ## PARAMETERS
-
-### -ActivityId
-{{ Fill ActivityId Description }}
-
-```yaml
-Type: Int32
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ActivityName
-{{ Fill ActivityName Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ActivityStatus
-{{ Fill ActivityStatus Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -CompletionMessage
-{{ Fill CompletionMessage Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
 
 ### -Confirm
 Prompts you for confirmation before running the cmdlet.

@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # UnInstall-Xpand
 
 ## SYNOPSIS
@@ -16,7 +20,7 @@ Uninstall eXpandFramework project. This is the uninstaller used from the scripts
 
 ### Example 1
 ```powershell
-PS C:\> Uninstall-Xpand 
+PS C:\> Uninstall-Xpand
 ```
 
 Removes eXpandFramework from the current location.

@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # Remove-ProjectLicenseFile
 
 ## SYNOPSIS
@@ -19,7 +23,6 @@ Remove-ProjectLicenseFile [-CSProj] <XmlDocument> [<CommonParameters>]
 PS C:\> [xml]$projXml = Get-Content $fileName
         Remove-ProjectLicenseFile $projXml
 ```
-
 
 ## PARAMETERS
 

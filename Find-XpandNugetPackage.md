@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # Find-XpandNugetPackage
 
 ## SYNOPSIS
@@ -6,8 +10,7 @@ Finds only eXpandFramework packages.
 ## SYNTAX
 
 ```
-Find-XpandNugetPackage [-PackageSource <XpandPackageSource>] [-Filter <XpandPackageFilter>]
- [-ActivityId <Int32>] [-ActivityName <String>] [-ActivityStatus <String>] [-CompletionMessage <String>]
+Find-XpandNugetPackage [[-PackageSource] <XpandPackageSource>] [[-Filter] <XpandPackageFilter>]
  [<CommonParameters>]
 ```
 
@@ -38,66 +41,6 @@ Lists all Standalone eXpandFramework packages from Nuget.org.
 
 ## PARAMETERS
 
-### -ActivityId
-{{ Fill ActivityId Description }}
-
-```yaml
-Type: Int32
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ActivityName
-{{ Fill ActivityName Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ActivityStatus
-{{ Fill ActivityStatus Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -CompletionMessage
-{{ Fill CompletionMessage Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -Filter
 Filters the packages.
 
@@ -108,7 +51,7 @@ Aliases:
 Accepted values: All, Xpand, Standalone
 
 Required: False
-Position: Named
+Position: 1
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -124,7 +67,7 @@ Aliases:
 Accepted values: Nuget, Xpand
 
 Required: False
-Position: Named
+Position: 0
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

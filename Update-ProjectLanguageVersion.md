@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # Update-ProjectLanguageVersion
 
 ## SYNOPSIS
@@ -19,8 +23,6 @@ Update Project language version to `Latest`
 PS C:\> [xml]$projXml = Get-Content $fileName
         Update-ProjectLanguageVersion $projXml
 ```
-
-
 
 ## PARAMETERS
 

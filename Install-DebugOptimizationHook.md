@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # Install-DebugOptimizationHook
 
 ## SYNOPSIS
@@ -20,7 +24,6 @@ PS C:\> Install-DebugOptimizationHook
 hook installed for C:\Work\eXpandFramework\XpandPosh\XpandPosh\Private\Start-VS.ps1
 Use the Disable switch to uninstall
 ```
-
 
 ## PARAMETERS
 

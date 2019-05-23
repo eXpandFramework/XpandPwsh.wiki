@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # Update-ProjectAutoGenerateBindingRedirects
 
 ## SYNOPSIS
@@ -19,8 +23,6 @@ Enables AutoGenerateBindingRedirects for a VS project.
 PS C:\> [xml]$projXml = Get-Content $fileName
         Update-ProjectAutoGenerateBindingRedirects $projXml
 ```
-
-
 
 ## PARAMETERS
 

@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # Get-XpandVersion
 
 ## SYNOPSIS
@@ -23,8 +27,6 @@ Major  Minor  Build  Revision
 -----  -----  -----  --------
 19     1      301    -1
 ```
-
-
 
 ## PARAMETERS
 

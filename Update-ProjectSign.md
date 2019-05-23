@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # Update-ProjectSign
 
 ## SYNOPSIS
@@ -20,8 +24,6 @@ Signs a VS project.
 PS C:\> [xml]$projXml = Get-Content $fileName
         Update-ProjectSign $projXml $fileName "$rootLocation\Xpand\Xpand.key\xpand.snk"
 ```
-
-
 
 ## PARAMETERS
 

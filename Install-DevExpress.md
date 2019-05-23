@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # Install-DevExpress
 
 ## SYNOPSIS
@@ -21,7 +25,6 @@ PS C:\> Install-XDevExpress -binPath "$PSScriptRoot\..\..\Xpand.dll" -dxSources 
 ```
 
 This is the exact call we use in eXpandFramework to install DevExpress for all solutions.
-
 
 ## PARAMETERS
 

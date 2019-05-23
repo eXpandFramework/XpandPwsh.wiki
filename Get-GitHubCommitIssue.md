@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # Get-GitHubCommitIssue
 
 ## SYNOPSIS
@@ -7,9 +11,8 @@ Lists all GitHub issues that related to a commit.
 
 ```
 Get-GitHubCommitIssue -Repository1 <String> -Repository2 <String> [-Branch <String>] [-Since <DateTimeOffset>]
- [-ItemStateFilter <ItemStateFilter>] -Owner <String> -Organization <String> -Pass <String>
- [-ActivityId <Int32>] [-ActivityName <String>] [-ActivityStatus <String>] [-CompletionMessage <String>]
- [<CommonParameters>]
+ [-Until <DateTimeOffset>] [-ItemStateFilter <ItemStateFilter>] -Owner <String> -Organization <String>
+ -Pass <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -31,68 +34,8 @@ Will match all eXpand issues since the latest release to all commits from the 18
 
 ## PARAMETERS
 
-### -ActivityId
-{{ Fill ActivityId Description }}
-
-```yaml
-Type: Int32
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ActivityName
-{{ Fill ActivityName Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ActivityStatus
-{{ Fill ActivityStatus Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -Branch
 Search the commits of this Branch.
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -CompletionMessage
-{{ Fill CompletionMessage Description }}
 
 ```yaml
 Type: String
@@ -199,6 +142,21 @@ Accept wildcard characters: False
 
 ### -Since
 Get all commits since this value.
+
+```yaml
+Type: DateTimeOffset
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Until
+{{ Fill Until Description }}
 
 ```yaml
 Type: DateTimeOffset

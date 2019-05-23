@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # Update-NugetProjectVersion
 
 ## SYNOPSIS
@@ -7,8 +11,7 @@ Update the version found in AssemblyInfo.cs looking in Git history for any midif
 
 ```
 Update-NugetProjectVersion -Repository <String> -Branch <String> -SourcePath <String> -Packages <PSObject[]>
- [-UpdateRevision] -Owner <String> -Organization <String> -Pass <String> [-ActivityId <Int32>]
- [-ActivityName <String>] [-ActivityStatus <String>] [-CompletionMessage <String>] [-WhatIf] [-Confirm]
+ -CommitsSince <DateTimeOffset> -Owner <String> -Organization <String> -Pass <String> [-WhatIf] [-Confirm]
  [<CommonParameters>]
 ```
 
@@ -32,54 +35,7 @@ PS C:\> $yArgs = @{
 Update-NugetProjectVersion @yArgs
 ```
 
-
-
 ## PARAMETERS
-
-### -ActivityId
-{{ Fill ActivityId Description }}
-
-```yaml
-Type: Int32
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ActivityName
-{{ Fill ActivityName Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ActivityStatus
-{{ Fill ActivityStatus Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
 
 ### -Branch
 {{ Fill Branch Description }}
@@ -96,15 +52,15 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -CompletionMessage
-{{ Fill CompletionMessage Description }}
+### -CommitsSince
+{{ Fill CommitsSince Description }}
 
 ```yaml
-Type: String
+Type: DateTimeOffset
 Parameter Sets: (All)
 Aliases:
 
-Required: False
+Required: True
 Position: Named
 Default value: None
 Accept pipeline input: False
@@ -210,21 +166,6 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -UpdateRevision
-{{ Fill UpdateRevision Description }}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases:
-
-Required: False
 Position: Named
 Default value: None
 Accept pipeline input: False

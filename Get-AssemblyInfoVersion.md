@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # Get-AssemblyInfoVersion
 
 ## SYNOPSIS
@@ -20,8 +24,6 @@ PS C:\> Get-AssemblyInfoVersion .\AssemblyInfo.cs
 
 12.1.1
 ```
-
-
 
 ## PARAMETERS
 

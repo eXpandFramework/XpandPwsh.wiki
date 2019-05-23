@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # Get-GitHubIssue
 
 ## SYNOPSIS
@@ -7,8 +11,7 @@ List Github issues for a repository.
 
 ```
 Get-GitHubIssue -Repository <String> [-Since <DateTimeOffset>] [-IssueFilter <IssueFilter>] -Owner <String>
- -Organization <String> -Pass <String> [-ActivityId <Int32>] [-ActivityName <String>]
- [-ActivityStatus <String>] [-CompletionMessage <String>] [<CommonParameters>]
+ -Organization <String> -Pass <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -27,66 +30,6 @@ Get-GitHubIssue @iArgs
 Returns all open issues for the eXpand repository.
 
 ## PARAMETERS
-
-### -ActivityId
-{{ Fill ActivityId Description }}
-
-```yaml
-Type: Int32
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ActivityName
-{{ Fill ActivityName Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ActivityStatus
-{{ Fill ActivityStatus Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -CompletionMessage
-{{ Fill CompletionMessage Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
 
 ### -IssueFilter
 {{ Fill IssueFilter Description }}

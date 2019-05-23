@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # Update-ProjectProperty
 
 ## SYNOPSIS
@@ -16,12 +20,9 @@ Update a VS project property.
 
 ### Example 1
 ```powershell
-
 PS C:\> [xml]$CSProj
         Update-ProjectProperty $CSProj LangVersion latest
 ```
-
-
 
 ## PARAMETERS
 

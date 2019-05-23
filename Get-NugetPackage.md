@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # Get-NugetPackage
 
 ## SYNOPSIS
@@ -6,9 +10,8 @@ Download and extract a NuGet package without installing it.
 ## SYNTAX
 
 ```
-Get-NugetPackage [-Name <String>] [-Source] <String> [-OutputFolder] <String> [-AllVersions]
- [-Versions <String[]>] [-AllFiles] [-ActivityId <Int32>] [-ActivityName <String>] [-ActivityStatus <String>]
- [-CompletionMessage <String>] [<CommonParameters>]
+Get-NugetPackage [-Name] <String> [[-Source] <String>] [[-OutputFolder] <String>] [-AllVersions]
+ [-Versions <String[]>] [-AllFiles] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -24,51 +27,6 @@ PS C:\> Get-NugetPackage -OutputFolder $outdirectory -Source $PackageFeed -Versi
 Download and extract all packages of the `PackageFeed` for the `version`.
 
 ## PARAMETERS
-
-### -ActivityId
-{{ Fill ActivityId Description }}
-
-```yaml
-Type: Int32
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ActivityName
-{{ Fill ActivityName Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ActivityStatus
-{{ Fill ActivityStatus Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
 
 ### -AllFiles
 {{ Fill AllFiles Description }}
@@ -100,21 +58,6 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -CompletionMessage
-{{ Fill CompletionMessage Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -Name
 {{ Fill Name Description }}
 
@@ -123,8 +66,8 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: False
-Position: Named
+Required: True
+Position: 0
 Default value: None
 Accept pipeline input: True (ByValue)
 Accept wildcard characters: False
@@ -138,7 +81,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 1
 Default value: None
 Accept pipeline input: False
@@ -153,7 +96,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 2
 Default value: None
 Accept pipeline input: False

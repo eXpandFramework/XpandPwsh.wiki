@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # New-GithubReleaseNotes
 
 ## SYNOPSIS
@@ -7,7 +11,6 @@ Generates GitHub Release notes.
 
 ```
 New-GithubReleaseNotes [-ReleaseNotesTemplate <IReleaseNotesTemplate>] -CommitIssues <ICommitIssues[]>
- [-ActivityId <Int32>] [-ActivityName <String>] [-ActivityStatus <String>] [-CompletionMessage <String>]
  [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
@@ -29,60 +32,10 @@ PS C:\> New-GithubReleaseNotes -CommitIssues $commitIssues
 1. #[391](https://github.com/eXpandFramework/eXpand/issues/391) ExcelImporter: Fix broken layout, display map grid in the main view and handle different the masterdetail synchronization per platform 
 1. #[379](https://github.com/eXpandFramework/eXpand/issues/379) Excel ColumnMap Regex column throws 
 1. #[379](https://github.com/eXpandFramework/eXpand/issues/379) ExcelImport: Add Column to display the Regex replacement for easy test in the UI 
-1. #[390](https://github.com/eXpandFramework/eXpand/issues/390) ASPxComboBoxModelAdapter 
-
-
-
+1. #[390](https://github.com/eXpandFramework/eXpand/issues/390) ASPxComboBoxModelAdapter
 ```
-
-
 
 ## PARAMETERS
-
-### -ActivityId
-{{ Fill ActivityId Description }}
-
-```yaml
-Type: Int32
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ActivityName
-{{ Fill ActivityName Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ActivityStatus
-{{ Fill ActivityStatus Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
 
 ### -CommitIssues
 Use the `Get-GitHubCommitIssue` cmdlet
@@ -93,21 +46,6 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -CompletionMessage
-{{ Fill CompletionMessage Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
 Position: Named
 Default value: None
 Accept pipeline input: False
