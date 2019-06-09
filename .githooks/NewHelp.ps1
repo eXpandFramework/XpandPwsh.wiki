@@ -1,1 +1,1 @@
-New-MarkdownHelp -Module XpandPosh -OutputFolder .
+New-MarkdownHelp -Module XpandPwsh -OutputFolder .
