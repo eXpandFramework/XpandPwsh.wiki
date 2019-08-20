@@ -1,4 +1,6 @@
 ---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
 schema: 2.0.0
 ---
 
@@ -10,7 +12,7 @@ Uninstall eXpandFramework project.
 ## SYNTAX
 
 ```
-UnInstall-Xpand [[-InstallationPath] <String>] [<CommonParameters>]
+UnInstall-Xpand [[-InstallationPath] <String>] [-Quiet] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -37,6 +39,21 @@ Aliases:
 
 Required: False
 Position: 0
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Quiet
+{{ Fill Quiet Description }}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

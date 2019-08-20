@@ -1,4 +1,6 @@
 ---
+external help file: XpandPwsh.Cmdlets.dll-Help.xml
+Module Name: XpandPwsh
 schema: 2.0.0
 ---
 
@@ -10,8 +12,9 @@ Invokes tasks in parallel.
 ## SYNTAX
 
 ```
-Invoke-Parallel [-Script] <ScriptBlock> [-VariablesToImport <String[]>] [-Value] <Object>
- [-RetryOnError <Int32>] [-RetryDelay <Int32>] [-StepInterval <Int32>] [<CommonParameters>]
+Invoke-Parallel [-ActivityName <String>] [-Script] <ScriptBlock> [-VariablesToImport <String[]>]
+ [-Value] <Object> [-ActivityId <Int32>] [-RetryOnError <Int32>] [-RetryDelay <Int32>] [-StepInterval <Int32>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -36,6 +39,36 @@ $psObj.Projects|Invoke-XParallel -ActivityName "Restoring Nugets" -VariablesToIm
 The above script restores in parallel all eXpandFrameowrk NuGets.
 
 ## PARAMETERS
+
+### -ActivityId
+{{ Fill ActivityId Description }}
+
+```yaml
+Type: Int32
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ActivityName
+{{ Fill ActivityName Description }}
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
 
 ### -RetryDelay
 In case of error how long to wait until Retrying.

@@ -1,4 +1,6 @@
 ---
+external help file: XpandPwsh.Cmdlets.dll-Help.xml
+Module Name: XpandPwsh
 schema: 2.0.0
 ---
 
@@ -127,7 +129,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## OUTPUTS
 
-### XpandPosh.Cmdlets.Nuget.GetNugetPackage.INugetPackageAssembly
+### XpandPwsh.Cmdlets.Nuget.GetNugetPackage.INugetPackageAssembly
 
 ## NOTES
 

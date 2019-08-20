@@ -1,6 +1,6 @@
 ---
-external help file: XpandPosh-help.xml
-Module Name: xpandposh
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
 online version:
 schema: 2.0.0
 ---

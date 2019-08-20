@@ -1,4 +1,6 @@
 ---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
 schema: 2.0.0
 ---
 
@@ -21,7 +23,7 @@ Installs system wide hook for disabling debugging optimizations. See also [How t
 ### Example 1
 ```powershell
 PS C:\> Install-DebugOptimizationHook
-hook installed for C:\Work\eXpandFramework\XpandPosh\XpandPosh\Private\Start-VS.ps1
+hook installed for C:\Work\eXpandFramework\XpandPwsh\XpandPwsh\Private\Start-VS.ps1
 Use the Disable switch to uninstall
 ```
 

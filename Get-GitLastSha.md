@@ -1,4 +1,6 @@
 ---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
 schema: 2.0.0
 ---
 
@@ -20,7 +22,7 @@ Returns the Sha of the last git commit.
 
 ### Example 1
 ```powershell
-PS C:\> Get-GitLastSha "https://github.com/eXpandFramework/XpandPosh.git"
+PS C:\> Get-GitLastSha "https://github.com/eXpandFramework/XpandPwsh.git"
 
 bcf93aa68f71624e4eb51f18d399abadfe87336b
 ```

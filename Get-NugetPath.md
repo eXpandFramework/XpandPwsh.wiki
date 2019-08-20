@@ -1,4 +1,6 @@
 ---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
 schema: 2.0.0
 ---
 
@@ -21,7 +23,7 @@ Download Nuget.exe if not exists and returns its path.
 ### Example 1
 ```powershell
 PS C:\> Get-NugetPath
-C:\Work\eXpandFramework\XpandPosh\XpandPosh\public\Nuget\nuget.exe
+C:\Work\eXpandFramework\XpandPwsh\XpandPwsh\public\Nuget\nuget.exe
 ```
 
 ## PARAMETERS

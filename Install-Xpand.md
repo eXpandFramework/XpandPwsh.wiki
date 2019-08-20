@@ -1,4 +1,6 @@
 ---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
 schema: 2.0.0
 ---
 
@@ -11,7 +13,7 @@ This is the eXpandFramework main installer.
 
 ```
 Install-Xpand [[-Version] <String>] [-Latest] [[-Assets] <String[]>] [[-InstallationPath] <String>] [-SkipGac]
- [<CommonParameters>]
+ [-Quiet] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -59,6 +61,21 @@ Accept wildcard characters: False
 
 ### -Latest
 {{ Fill Latest Description }}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Quiet
+{{ Fill Quiet Description }}
 
 ```yaml
 Type: SwitchParameter

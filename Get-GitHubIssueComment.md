@@ -1,6 +1,6 @@
 ---
-external help file: XpandPosh.Cmdlets.dll-Help.xml
-Module Name: XpandPosh
+external help file: XpandPwsh.Cmdlets.dll-Help.xml
+Module Name: XpandPwsh
 online version:
 schema: 2.0.0
 ---

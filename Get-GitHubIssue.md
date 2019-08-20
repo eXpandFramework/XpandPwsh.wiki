@@ -1,4 +1,6 @@
 ---
+external help file: XpandPwsh.Cmdlets.dll-Help.xml
+Module Name: XpandPwsh
 schema: 2.0.0
 ---
 
@@ -10,8 +12,8 @@ List Github issues for a repository.
 ## SYNTAX
 
 ```
-Get-GitHubIssue -Repository <String> [-Since <DateTimeOffset>] [-IssueFilter <IssueFilter>] -Owner <String>
- -Organization <String> -Pass <String> [<CommonParameters>]
+Get-GitHubIssue -Repository <String> [-Since <DateTimeOffset>] [-IssueFilter <IssueFilter>]
+ [-State <ItemStateFilter>] -Owner <String> -Organization <String> -Pass <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -114,6 +116,22 @@ Accept wildcard characters: False
 Type: DateTimeOffset
 Parameter Sets: (All)
 Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -State
+{{ Fill State Description }}
+
+```yaml
+Type: ItemStateFilter
+Parameter Sets: (All)
+Aliases:
+Accepted values: Open, Closed, All
 
 Required: False
 Position: Named

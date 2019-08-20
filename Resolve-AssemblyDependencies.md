@@ -1,6 +1,6 @@
 ---
-external help file: XpandPosh.Cmdlets.dll-Help.xml
-Module Name: XpandPosh
+external help file: XpandPwsh.Cmdlets.dll-Help.xml
+Module Name: XpandPwsh
 online version:
 schema: 2.0.0
 ---
@@ -27,7 +27,7 @@ PS C:\> Resolve-AssemblyDependencies -AssemblyFile "C:\Work\eXpandFramework\expa
 
 GAC    Version        Location
 ---    -------        --------
-False  v4.0.30319     C:\Work\eXpandFramework\XpandPosh\XpandPosh\Cmdlets\bin\Fasterflect.dll
+False  v4.0.30319     C:\Work\eXpandFramework\XpandPwsh\XpandPwsh\Cmdlets\bin\Fasterflect.dll
 False  v4.0.30319     C:\Work\eXpandFramework\expand\Xpand.dll\Mono.Cecil.dll
 False  v4.0.30319     C:\Work\eXpandFramework\expand\Xpand.dll\Xpand.ExpressApp.AuditTrail.dll
 False  v4.0.30319     C:\Work\eXpandFramework\expand\Xpand.dll\Xpand.ExpressApp.Logic.dll
