@@ -12,7 +12,7 @@ Returns the Sha of the last git commit.
 ## SYNTAX
 
 ```
-Get-GitLastSha [-repoGitUrl] <String> [<CommonParameters>]
+Get-GitLastSha [-repoGitUrl] <String> [[-Branch] <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -30,6 +30,21 @@ bcf93aa68f71624e4eb51f18d399abadfe87336b
 Returns the Sha of the last git commit.
 
 ## PARAMETERS
+
+### -Branch
+{{ Fill Branch Description }}
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 1
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
 
 ### -repoGitUrl
 {{ Fill repoGitUrl Description }}

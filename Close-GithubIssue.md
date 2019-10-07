@@ -12,8 +12,8 @@ Close a GitHub Issue based on its last update.
 ## SYNTAX
 
 ```
-Close-GithubIssue -Repository1 <String> [-Message <String>] [-DaysUntilClose <Int32>] -Owner <String>
- -Organization <String> -Pass <String> [-WhatIf] [-Confirm] [<CommonParameters>]
+Close-GithubIssue -Repository1 <String> [-Message <String>] [-DaysUntilClose <Int32>] [-KeepWhenAssignees]
+ -Owner <String> -Organization <String> -Pass <String> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -50,6 +50,21 @@ The days after which the issue can be closes. Default is 60.
 
 ```yaml
 Type: Int32
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -KeepWhenAssignees
+{{ Fill KeepWhenAssignees Description }}
+
+```yaml
+Type: SwitchParameter
 Parameter Sets: (All)
 Aliases:
 

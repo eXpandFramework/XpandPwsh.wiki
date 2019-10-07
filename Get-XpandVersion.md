@@ -12,8 +12,8 @@ Returns eXpandFramework version for several scenarios.
 ## SYNTAX
 
 ```
-Get-XpandVersion [[-XpandPath] <Object>] [-Latest] [-Release] [-Lab] [-Next] [[-Module] <String>]
- [<CommonParameters>]
+Get-XpandVersion [-XpandPath <Object>] [-Latest] [-Release] [-Lab] [-Next] [-OfficialPackages <Object>]
+ [-LabPackages <Object>] [-DXVersion <Version>] [-Module <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -32,11 +32,41 @@ Major  Minor  Build  Revision
 
 ## PARAMETERS
 
+### -DXVersion
+{{ Fill DXVersion Description }}
+
+```yaml
+Type: Version
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -Lab
 Returns the Lab version
 
 ```yaml
 Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -LabPackages
+{{ Fill LabPackages Description }}
+
+```yaml
+Type: Object
 Parameter Sets: (All)
 Aliases:
 
@@ -71,7 +101,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 1
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -82,6 +112,21 @@ Accept wildcard characters: False
 
 ```yaml
 Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -OfficialPackages
+{{ Fill OfficialPackages Description }}
+
+```yaml
+Type: Object
 Parameter Sets: (All)
 Aliases:
 
@@ -116,7 +161,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 0
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

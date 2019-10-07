@@ -13,8 +13,8 @@ Invokes tasks in parallel.
 
 ```
 Invoke-Parallel [-ActivityName <String>] [-Script] <ScriptBlock> [-VariablesToImport <String[]>]
- [-Value] <Object> [-ActivityId <Int32>] [-RetryOnError <Int32>] [-RetryDelay <Int32>] [-StepInterval <Int32>]
- [<CommonParameters>]
+ [-Value] <Object> [-ActivityId <Int32>] [-RetryOnError <Int32>] [-LimitConcurrency <Int32>]
+ [-RetryDelay <Int32>] [-StepInterval <Int32>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -60,6 +60,21 @@ Accept wildcard characters: False
 
 ```yaml
 Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -LimitConcurrency
+{{ Fill LimitConcurrency Description }}
+
+```yaml
+Type: Int32
 Parameter Sets: (All)
 Aliases:
 

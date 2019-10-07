@@ -13,8 +13,10 @@ schema: 2.0.0
 ## SYNTAX
 
 ```
-Update-Nuspec [-NuspecFilename] <String> [-ProjectFileName] <String> [[-ReferenceToPackageFilter] <String>]
- [[-PublishedSource] <String>] [-Release] [-ReadMe] [[-LibrariesFolder] <String>] [<CommonParameters>]
+Update-Nuspec [-NuspecFilename] <String> [-ProjectFileName] <String> [-ProjectsRoot] <String>
+ [[-ReferenceToPackageFilter] <String>] [[-PublishedSource] <String>] [-Release] [-ReadMe]
+ [[-NuspecMatchPattern] <String>] [[-LibrariesFolder] <String>] [[-customPackageLinks] <Object>]
+ [-KeepDependencies] [-KeepFiles] [[-ResolveNugetDependecies] <Boolean>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -31,6 +33,36 @@ PS C:\> {{ Add example code here }}
 
 ## PARAMETERS
 
+### -KeepDependencies
+{{ Fill KeepDependencies Description }}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -KeepFiles
+{{ Fill KeepFiles Description }}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -LibrariesFolder
 {{ Fill LibrariesFolder Description }}
 
@@ -40,7 +72,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 4
+Position: 6
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -61,6 +93,21 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -NuspecMatchPattern
+{{ Fill NuspecMatchPattern Description }}
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 5
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -ProjectFileName
 {{ Fill ProjectFileName Description }}
 
@@ -76,6 +123,21 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -ProjectsRoot
+{{ Fill ProjectsRoot Description }}
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: True
+Position: 2
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -PublishedSource
 {{ Fill PublishedSource Description }}
 
@@ -85,7 +147,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 3
+Position: 4
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -115,7 +177,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 2
+Position: 3
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -131,6 +193,36 @@ Aliases:
 
 Required: False
 Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ResolveNugetDependecies
+{{ Fill ResolveNugetDependecies Description }}
+
+```yaml
+Type: Boolean
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 8
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -customPackageLinks
+{{ Fill customPackageLinks Description }}
+
+```yaml
+Type: Object
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 7
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

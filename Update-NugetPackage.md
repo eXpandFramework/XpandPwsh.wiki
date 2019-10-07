@@ -11,9 +11,16 @@ Update VS project NuGet packages to their latest version found from all register
 
 ## SYNTAX
 
+### SourcePath
 ```
-Update-NugetPackage [[-SourcePath] <String>] [[-RepositoryPath] <String>] [[-Filter] <String>]
- [[-sources] <String>] [<CommonParameters>]
+Update-NugetPackage [-SourcePath <String>] [-RepositoryPath <String>] [-Filter <String>] [-sources <String>]
+ [<CommonParameters>]
+```
+
+### projects
+```
+Update-NugetPackage [-projects <FileInfo[]>] [-RepositoryPath <String>] [-Filter <String>] [-sources <String>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -39,7 +46,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 2
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -54,7 +61,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 1
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -65,13 +72,28 @@ Accept wildcard characters: False
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: SourcePath
 Aliases:
 
 Required: False
-Position: 0
+Position: Named
 Default value: None
 Accept pipeline input: True (ByValue)
+Accept wildcard characters: False
+```
+
+### -projects
+{{ Fill projects Description }}
+
+```yaml
+Type: FileInfo[]
+Parameter Sets: projects
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
@@ -84,7 +106,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 3
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

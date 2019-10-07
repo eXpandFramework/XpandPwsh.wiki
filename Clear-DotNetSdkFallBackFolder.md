@@ -8,7 +8,7 @@ schema: 2.0.0
 # Clear-DotNetSdkFallBackFolder
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Clears the NugetFallbackFolder
 
 ## SYNTAX
 
@@ -17,16 +17,14 @@ Clear-DotNetSdkFallBackFolder [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+Clears the NugetFallbackFolder
 
 ## EXAMPLES
 
 ### Example 1
 ```powershell
-PS C:\> {{ Add example code here }}
+PS C:\> Clear-DotNetSdkFallBackFolder
 ```
-
-{{ Add example description here }}
 
 ## PARAMETERS
 

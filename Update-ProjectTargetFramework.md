@@ -34,7 +34,7 @@ PS C:\> Update-ProjectTargetFramework 4.6.2
 Type: Object
 Parameter Sets: (All)
 Aliases:
-Accepted values: 4.5.2, 4.6.1, 4.7.1
+Accepted values: 4.5.2, 4.6.1, 4.7.1, 4.7.2
 
 Required: False
 Position: 0

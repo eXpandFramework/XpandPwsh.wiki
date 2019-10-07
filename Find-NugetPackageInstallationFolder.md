@@ -8,7 +8,7 @@ schema: 2.0.0
 # Find-NugetPackageInstallationFolder
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Finds the installation path of a nuget package out of a predefined set of directories.
 
 ## SYNTAX
 
@@ -18,16 +18,17 @@ Find-NugetPackageInstallationFolder [-Package] <String> [[-Version] <String>] [[
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+The lookup is done in "NuGetFallbackFolder","GlobalPackagesFolder","HttpCache","TempCache","PlugindCache" directories.
 
 ## EXAMPLES
 
 ### Example 1
 ```powershell
-PS C:\> {{ Add example code here }}
+PS C:\> Find-NugetPackageInstallationFolder -Package Xpand.XAF.Modules.AutoCommit
+C:\Users\Tolis\.nuget\packages
 ```
 
-{{ Add example description here }}
+Returns the installation path of the `Xpand.XAF.Modules.AutoCommit` package
 
 ## PARAMETERS
 

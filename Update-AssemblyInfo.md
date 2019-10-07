@@ -12,7 +12,7 @@ Updates the AssemblyInfo.cs version
 ## SYNTAX
 
 ```
-Update-AssemblyInfo [-path] <Object> [-Build] [-Minor] [<CommonParameters>]
+Update-AssemblyInfo [-path] <Object> [-Build] [-Minor] [-Revision] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -46,6 +46,21 @@ Accept wildcard characters: False
 
 ### -Minor
 {{ Fill Minor Description }}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Revision
+{{ Fill Revision Description }}
 
 ```yaml
 Type: SwitchParameter

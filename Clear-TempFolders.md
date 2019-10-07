@@ -8,7 +8,7 @@ schema: 2.0.0
 # Clear-TempFolders
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Clears Windows Temp folder
 
 ## SYNTAX
 
@@ -17,16 +17,14 @@ Clear-TempFolders [[-tempfolders] <Object>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+Clears "C:\Windows\Temp\*", "C:\Windows\Prefetch\*", "C:\Documents and Settings\*\Local Settings\temp\*", "C:\Users\*\Appdata\Local\Temp\*"
 
 ## EXAMPLES
 
 ### Example 1
 ```powershell
-PS C:\> {{ Add example code here }}
+PS C:\> Clear-TempFolders
 ```
-
-{{ Add example description here }}
 
 ## PARAMETERS
 

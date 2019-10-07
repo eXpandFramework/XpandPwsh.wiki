@@ -12,7 +12,7 @@ Download and extract a NuGet package without installing it.
 ## SYNTAX
 
 ```
-Get-NugetPackage [-Name] <String> [[-Source] <String>] [[-OutputFolder] <String>] [-AllVersions]
+Get-NugetPackage [[-Name] <String>] [[-Source] <String>] [[-OutputFolder] <String>] [-AllVersions]
  [-Versions <String[]>] [-AllFiles] [<CommonParameters>]
 ```
 
@@ -68,7 +68,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 0
 Default value: None
 Accept pipeline input: True (ByValue)

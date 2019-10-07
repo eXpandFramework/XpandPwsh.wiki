@@ -12,9 +12,9 @@ Update the version found in AssemblyInfo.cs looking in Git history for any midif
 ## SYNTAX
 
 ```
-Update-NugetProjectVersion -Repository <String> -Branch <String> -SourcePath <String> -Packages <PSObject[]>
- -CommitsSince <DateTimeOffset> -Owner <String> -Organization <String> -Pass <String> [-WhatIf] [-Confirm]
- [<CommonParameters>]
+Update-NugetProjectVersion -Repository <String> -Branch <String> -SourcePath <String> -ExcludeFilter <String>
+ -Packages <PSObject[]> -CommitsSince <DateTimeOffset> -Owner <String> -Organization <String> -Pass <String>
+ [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -78,6 +78,21 @@ Parameter Sets: (All)
 Aliases: cf
 
 Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ExcludeFilter
+{{ Fill ExcludeFilter Description }}
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: True
 Position: Named
 Default value: None
 Accept pipeline input: False

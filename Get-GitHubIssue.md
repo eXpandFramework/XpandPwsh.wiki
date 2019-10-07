@@ -13,7 +13,8 @@ List Github issues for a repository.
 
 ```
 Get-GitHubIssue -Repository <String> [-Since <DateTimeOffset>] [-IssueFilter <IssueFilter>]
- [-State <ItemStateFilter>] -Owner <String> -Organization <String> -Pass <String> [<CommonParameters>]
+ [-State <ItemStateFilter>] [-IssueNumber <Int32>] -Owner <String> -Organization <String> -Pass <String>
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -41,6 +42,21 @@ Type: IssueFilter
 Parameter Sets: (All)
 Aliases:
 Accepted values: Assigned, Created, Mentioned, Subscribed, All
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -IssueNumber
+{{ Fill IssueNumber Description }}
+
+```yaml
+Type: Int32
+Parameter Sets: (All)
+Aliases:
 
 Required: False
 Position: Named
