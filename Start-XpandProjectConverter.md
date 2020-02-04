@@ -13,8 +13,8 @@ Updates versions of eXpandFramework assemblies in csproj files when the eXpandFr
 ## SYNTAX
 
 ```
-Start-XpandProjectConverter [[-Path] <String>] [[-ProjectType] <String>] [[-PackageSource] <String>]
- [<CommonParameters>]
+Start-XpandProjectConverter [-version <String>] [-Packagepath <String>] [-Path <String>]
+ [-ProjectType <String>] [-SkipInstall] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -28,17 +28,16 @@ PS C:\> {{ Add example code here }}
 
 ## PARAMETERS
 
-### -PackageSource
-{{ Fill PackageSource Description }}
+### -Packagepath
+{{ Fill Packagepath Description }}
 
 ```yaml
 Type: String
 Parameter Sets: (All)
 Aliases:
-Accepted values: All, Release, Lab
 
 Required: False
-Position: 2
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -53,7 +52,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 0
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -69,7 +68,37 @@ Aliases:
 Accepted values: csproj, vbproj
 
 Required: False
-Position: 1
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -SkipInstall
+{{ Fill SkipInstall Description }}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -version
+{{ Fill version Description }}
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

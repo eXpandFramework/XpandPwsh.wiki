@@ -11,10 +11,18 @@ Update the version found in AssemblyInfo.cs looking in Git history for any midif
 
 ## SYNTAX
 
+### Owner
 ```
 Update-NugetProjectVersion -Repository <String> -Branch <String> -SourcePath <String> -ExcludeFilter <String>
  -Packages <PSObject[]> -CommitsSince <DateTimeOffset> -Owner <String> -Organization <String> -Pass <String>
  [-WhatIf] [-Confirm] [<CommonParameters>]
+```
+
+### Token
+```
+Update-NugetProjectVersion -Repository <String> -Branch <String> -SourcePath <String> -ExcludeFilter <String>
+ -Packages <PSObject[]> -CommitsSince <DateTimeOffset> -Organization <String> -Token <String> [-WhatIf]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -119,7 +127,7 @@ Accept wildcard characters: False
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: Owner
 Aliases:
 
 Required: True
@@ -149,7 +157,7 @@ Accept wildcard characters: False
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: Owner
 Aliases:
 
 Required: True
@@ -180,6 +188,21 @@ Accept wildcard characters: False
 ```yaml
 Type: String
 Parameter Sets: (All)
+Aliases:
+
+Required: True
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Token
+{{ Fill Token Description }}
+
+```yaml
+Type: String
+Parameter Sets: Token
 Aliases:
 
 Required: True

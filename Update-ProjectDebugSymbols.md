@@ -12,7 +12,7 @@ Enable Debug Symbols for a VS Project.
 ## SYNTAX
 
 ```
-Update-ProjectDebugSymbols [-CSProj] <XmlDocument> [<CommonParameters>]
+Update-ProjectDebugSymbols [-CSProj] <XmlDocument> [[-DebugType] <Object>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -38,6 +38,22 @@ Aliases:
 
 Required: True
 Position: 0
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -DebugType
+{{ Fill DebugType Description }}
+
+```yaml
+Type: Object
+Parameter Sets: (All)
+Aliases:
+Accepted values: pdbonly, full
+
+Required: False
+Position: 1
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

@@ -58,7 +58,7 @@ Xpand.XAF.Modules.ViewEditMode               1.2.54
 Type: Object
 Parameter Sets: (All)
 Aliases:
-Accepted values: All, eXpand, XAF
+Accepted values: All, eXpand, XAFModules, XAFAll
 
 Required: False
 Position: 1

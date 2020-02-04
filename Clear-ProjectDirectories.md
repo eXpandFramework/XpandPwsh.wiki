@@ -12,7 +12,7 @@ Removes recursively common directories like bin, obj, .vs, packages
 ## SYNTAX
 
 ```
-Clear-ProjectDirectories [[-path] <Object>] [<CommonParameters>]
+Clear-ProjectDirectories [[-path] <Object>] [[-include] <Object>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -28,6 +28,21 @@ PS C:\Work> Clear-ProjectDirectories
 Removes recursively all dirs inside c:\Work
 
 ## PARAMETERS
+
+### -include
+{{ Fill include Description }}
+
+```yaml
+Type: Object
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 1
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
 
 ### -path
 The start path.

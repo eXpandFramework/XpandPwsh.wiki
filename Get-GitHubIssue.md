@@ -11,10 +11,18 @@ List Github issues for a repository.
 
 ## SYNTAX
 
+### Owner
 ```
 Get-GitHubIssue -Repository <String> [-Since <DateTimeOffset>] [-IssueFilter <IssueFilter>]
- [-State <ItemStateFilter>] [-IssueNumber <Int32>] -Owner <String> -Organization <String> -Pass <String>
- [<CommonParameters>]
+ [-State <ItemStateFilter>] [-IssueNumber <Int32>] [-Labels <String[]>] [-Assignee <String>] -Owner <String>
+ -Organization <String> -Pass <String> [<CommonParameters>]
+```
+
+### Token
+```
+Get-GitHubIssue -Repository <String> [-Since <DateTimeOffset>] [-IssueFilter <IssueFilter>]
+ [-State <ItemStateFilter>] [-IssueNumber <Int32>] [-Labels <String[]>] [-Assignee <String>]
+ -Organization <String> -Token <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -33,6 +41,21 @@ Get-GitHubIssue @iArgs
 Returns all open issues for the eXpand repository.
 
 ## PARAMETERS
+
+### -Assignee
+{{ Fill Assignee Description }}
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
 
 ### -IssueFilter
 {{ Fill IssueFilter Description }}
@@ -65,6 +88,21 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -Labels
+{{ Fill Labels Description }}
+
+```yaml
+Type: String[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -Organization
 {{ Fill Organization Description }}
 
@@ -85,7 +123,7 @@ Accept wildcard characters: False
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: Owner
 Aliases:
 
 Required: True
@@ -100,7 +138,7 @@ Accept wildcard characters: False
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: Owner
 Aliases:
 
 Required: True
@@ -150,6 +188,21 @@ Aliases:
 Accepted values: Open, Closed, All
 
 Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Token
+{{ Fill Token Description }}
+
+```yaml
+Type: String
+Parameter Sets: Token
+Aliases:
+
+Required: True
 Position: Named
 Default value: None
 Accept pipeline input: False

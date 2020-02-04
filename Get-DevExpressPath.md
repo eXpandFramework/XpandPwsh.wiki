@@ -8,7 +8,7 @@ schema: 2.0.0
 # Get-DevExpressPath
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Returns the installation paths of DevExpress found in a system.
 
 ## SYNTAX
 
@@ -17,13 +17,17 @@ Get-DevExpressPath [[-version] <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+Returns the installation paths of DevExpress found in a system.
 
 ## EXAMPLES
 
 ### Example 1
 ```powershell
-PS C:\> {{ Add example code here }}
+PS C:\> Get-DevExpressPath
+
+Name Directory
+---- ---------
+19.2 C:\Program Files (x86)\DevExpress 19.2\Components\
 ```
 
 {{ Add example description here }}
@@ -39,7 +43,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 0
+Position: 1
 Default value: None
 Accept pipeline input: True (ByValue)
 Accept wildcard characters: False

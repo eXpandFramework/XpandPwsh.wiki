@@ -11,9 +11,15 @@ Returns github repository releases.
 
 ## SYNTAX
 
+### Owner
 ```
 Get-GitHubRelease -Repository <String> -Owner <String> -Organization <String> -Pass <String>
  [<CommonParameters>]
+```
+
+### Token
+```
+Get-GitHubRelease -Repository <String> -Organization <String> -Token <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -56,7 +62,7 @@ Accept wildcard characters: False
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: Owner
 Aliases:
 
 Required: True
@@ -71,7 +77,7 @@ Accept wildcard characters: False
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: Owner
 Aliases:
 
 Required: True
@@ -87,6 +93,21 @@ Accept wildcard characters: False
 ```yaml
 Type: String
 Parameter Sets: (All)
+Aliases:
+
+Required: True
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Token
+{{ Fill Token Description }}
+
+```yaml
+Type: String
+Parameter Sets: Token
 Aliases:
 
 Required: True

@@ -11,9 +11,16 @@ Adds unique comments to a GitHub issue containing templated info from related co
 
 ## SYNTAX
 
+### Owner
 ```
 Checkpoint-GitHubIssue -Message <String> -CommitIssues <ICommitIssues[]> -Owner <String> -Organization <String>
  -Pass <String> [-WhatIf] [-Confirm] [<CommonParameters>]
+```
+
+### Token
+```
+Checkpoint-GitHubIssue -Message <String> -CommitIssues <ICommitIssues[]> -Organization <String> -Token <String>
+ [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -101,7 +108,7 @@ Accept wildcard characters: False
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: Owner
 Aliases:
 
 Required: True
@@ -116,7 +123,22 @@ Accept wildcard characters: False
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: Owner
+Aliases:
+
+Required: True
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Token
+{{ Fill Token Description }}
+
+```yaml
+Type: String
+Parameter Sets: Token
 Aliases:
 
 Required: True

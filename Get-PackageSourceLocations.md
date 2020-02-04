@@ -12,7 +12,7 @@ Returns the locations of the registered in the system package feeds.
 ## SYNTAX
 
 ```
-Get-PackageSourceLocations [[-providerName] <Object>] [<CommonParameters>]
+Get-PackageSourceLocations [[-ProviderName] <String>] [[-Name] <String>] [-AllTypes] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -32,11 +32,41 @@ C:\Work\eXpandFramework\Packages\bin\nupkg
 
 ## PARAMETERS
 
-### -providerName
+### -AllTypes
+{{ Fill AllTypes Description }}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Name
+{{ Fill Name Description }}
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 1
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProviderName
 {{ Fill providerName Description }}
 
 ```yaml
-Type: Object
+Type: String
 Parameter Sets: (All)
 Aliases:
 

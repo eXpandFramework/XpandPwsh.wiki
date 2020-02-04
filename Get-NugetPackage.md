@@ -13,7 +13,7 @@ Download and extract a NuGet package without installing it.
 
 ```
 Get-NugetPackage [[-Name] <String>] [[-Source] <String>] [[-OutputFolder] <String>] [-AllVersions]
- [-Versions <String[]>] [-AllFiles] [<CommonParameters>]
+ [-Versions <String[]>] [-AllFiles] [-ResultType <NugetPackageResultType>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -85,6 +85,22 @@ Aliases:
 
 Required: False
 Position: 1
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ResultType
+{{ Fill ResultType Description }}
+
+```yaml
+Type: NugetPackageResultType
+Parameter Sets: (All)
+Aliases:
+Accepted values: Default, DownloadResults, NuSpecFile, NupkgFile
+
+Required: False
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

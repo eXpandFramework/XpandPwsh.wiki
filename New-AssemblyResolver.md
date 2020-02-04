@@ -8,40 +8,57 @@ schema: 2.0.0
 # New-AssemblyResolver
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Creates a Mono.Cecil Assembly Resolver.
 
 ## SYNTAX
 
 ```
-New-AssemblyResolver [-Path] <Object> [<CommonParameters>]
+New-AssemblyResolver [[-Path] <String>] [[-AssemblyList] <FileInfo[]>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+Creates a Mono.Cecil Assembly Resolver.
 
 ## EXAMPLES
 
 ### Example 1
 ```powershell
-PS C:\> {{ Add example code here }}
+PS C:\> $p=[Mono.Cecil.ReaderParameters]::new()
+        $p.AssemblyResolver=New-AssemblyResolver -AssemblyList $AssemblyList -Path $Path
+        [Mono.Cecil.AssemblyDefinition]::ReadAssembly($Path,$p)
 ```
 
 {{ Add example description here }}
 
 ## PARAMETERS
 
+### -AssemblyList
+{{ Fill AssemblyList Description }}
+
+```yaml
+Type: FileInfo[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 1
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -Path
 {{ Fill Path Description }}
 
 ```yaml
-Type: Object
+Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 0
 Default value: None
-Accept pipeline input: False
+Accept pipeline input: True (ByValue)
 Accept wildcard characters: False
 ```
 

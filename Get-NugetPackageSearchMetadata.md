@@ -13,7 +13,7 @@ Returns only the metadata of a NuGet package.
 
 ```
 Get-NugetPackageSearchMetadata [[-Name] <String>] [-Source] <String> [-IncludePrerelease] [-IncludeUnlisted]
- [-AllVersions] [-Versions <String[]>] [<CommonParameters>]
+ [-AllVersions] [-Versions <String[]>] [-IncludeDelisted] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -32,6 +32,21 @@ Returns all metadata for the `packageFeed`
 
 ### -AllVersions
 {{ Fill AllVersions Description }}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -IncludeDelisted
+{{ Fill IncludeDelisted Description }}
 
 ```yaml
 Type: SwitchParameter

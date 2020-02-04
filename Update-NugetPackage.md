@@ -13,14 +13,14 @@ Update VS project NuGet packages to their latest version found from all register
 
 ### SourcePath
 ```
-Update-NugetPackage [-SourcePath <String>] [-RepositoryPath <String>] [-Filter <String>] [-sources <String>]
- [<CommonParameters>]
+Update-NugetPackage [-SourcePath <String>] [-RepositoryPath <String>] [-Filter <String>]
+ [-ExcludeFilter <String>] [-sources <String>] [<CommonParameters>]
 ```
 
 ### projects
 ```
-Update-NugetPackage [-projects <FileInfo[]>] [-RepositoryPath <String>] [-Filter <String>] [-sources <String>]
- [<CommonParameters>]
+Update-NugetPackage [-projects <FileInfo[]>] [-RepositoryPath <String>] [-Filter <String>]
+ [-ExcludeFilter <String>] [-sources <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -36,6 +36,21 @@ PS C:\> Update-NugetPackage -SourcePath $sourcePath -Filter $filter -repositoryp
 Updates all NuuGets that match to `$Filter` in all projects in `$sourcePath` and will install the packages in the `$repositoryPath`.
 
 ## PARAMETERS
+
+### -ExcludeFilter
+{{ Fill ExcludeFilter Description }}
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
 
 ### -Filter
 {{ Fill Filter Description }}

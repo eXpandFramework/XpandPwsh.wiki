@@ -13,7 +13,7 @@ schema: 2.0.0
 ## SYNTAX
 
 ```
-Update-Nuspec [-NuspecFilename] <String> [-ProjectFileName] <String> [-ProjectsRoot] <String>
+Update-Nuspec [-NuspecFilename] <String> [-ProjectFileName] <String> [-allProjects] <String[]>
  [[-ReferenceToPackageFilter] <String>] [[-PublishedSource] <String>] [-Release] [-ReadMe]
  [[-NuspecMatchPattern] <String>] [[-LibrariesFolder] <String>] [[-customPackageLinks] <Object>]
  [-KeepDependencies] [-KeepFiles] [[-ResolveNugetDependecies] <Boolean>] [<CommonParameters>]
@@ -123,21 +123,6 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -ProjectsRoot
-{{ Fill ProjectsRoot Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: 2
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -PublishedSource
 {{ Fill PublishedSource Description }}
 
@@ -208,6 +193,21 @@ Aliases:
 
 Required: False
 Position: 8
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -allProjects
+{{ Fill allProjects Description }}
+
+```yaml
+Type: String[]
+Parameter Sets: (All)
+Aliases:
+
+Required: True
+Position: 2
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

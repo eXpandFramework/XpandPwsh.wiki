@@ -12,7 +12,7 @@ Returns the version of an AssemblyInfo.cs
 ## SYNTAX
 
 ```
-Get-AssemblyInfoVersion [-assemblyInfo] <String> [<CommonParameters>]
+Get-AssemblyInfoVersion [-assemblyInfo] <FileInfo> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -33,14 +33,14 @@ PS C:\> Get-AssemblyInfoVersion .\AssemblyInfo.cs
 {{ Fill assemblyInfo Description }}
 
 ```yaml
-Type: String
+Type: FileInfo
 Parameter Sets: (All)
 Aliases:
 
 Required: True
 Position: 0
 Default value: None
-Accept pipeline input: False
+Accept pipeline input: True (ByValue)
 Accept wildcard characters: False
 ```
 

@@ -11,8 +11,15 @@ Returns GitHub repository tags.
 
 ## SYNTAX
 
+### Owner
 ```
 Get-GitHubRepositoryTag -Repository <String> [-Latest] -Owner <String> -Organization <String> -Pass <String>
+ [<CommonParameters>]
+```
+
+### Token
+```
+Get-GitHubRepositoryTag -Repository <String> [-Latest] -Organization <String> -Token <String>
  [<CommonParameters>]
 ```
 
@@ -65,7 +72,7 @@ Accept wildcard characters: False
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: Owner
 Aliases:
 
 Required: True
@@ -80,7 +87,7 @@ Accept wildcard characters: False
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: Owner
 Aliases:
 
 Required: True
@@ -102,6 +109,21 @@ Required: True
 Position: Named
 Default value: None
 Accept pipeline input: True (ByValue)
+Accept wildcard characters: False
+```
+
+### -Token
+{{ Fill Token Description }}
+
+```yaml
+Type: String
+Parameter Sets: Token
+Aliases:
+
+Required: True
+Position: Named
+Default value: None
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

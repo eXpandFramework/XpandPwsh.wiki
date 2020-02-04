@@ -11,9 +11,16 @@ Close a GitHub Issue based on its last update.
 
 ## SYNTAX
 
+### Owner
 ```
 Close-GithubIssue -Repository1 <String> [-Message <String>] [-DaysUntilClose <Int32>] [-KeepWhenAssignees]
  -Owner <String> -Organization <String> -Pass <String> [-WhatIf] [-Confirm] [<CommonParameters>]
+```
+
+### Token
+```
+Close-GithubIssue -Repository1 <String> [-Message <String>] [-DaysUntilClose <Int32>] [-KeepWhenAssignees]
+ -Organization <String> -Token <String> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -110,7 +117,7 @@ Accept wildcard characters: False
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: Owner
 Aliases:
 
 Required: True
@@ -125,7 +132,7 @@ Accept wildcard characters: False
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: Owner
 Aliases:
 
 Required: True
@@ -141,6 +148,21 @@ Accept wildcard characters: False
 ```yaml
 Type: String
 Parameter Sets: (All)
+Aliases:
+
+Required: True
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Token
+{{ Fill Token Description }}
+
+```yaml
+Type: String
+Parameter Sets: Token
 Aliases:
 
 Required: True

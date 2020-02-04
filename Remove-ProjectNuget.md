@@ -7,23 +7,23 @@ schema: 2.0.0
 # Remove-ProjectNuget
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Replace Nuget packages with direct assembly references
 
 ## SYNTAX
 
 ```
 Remove-ProjectNuget [-id] <String> [[-projectPath] <String>] [-nugetAssembliesBin] <String>
- [[-ProjectFilter] <String>] [<CommonParameters>]
+ [[-ProjectFilter] <String>] [-SkipRestore] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+Replace Nuget packages with direct assembly references
 
 ## EXAMPLES
 
 ### Example 1
 ```powershell
-PS C:\> {{ Add example code here }}
+PS C:\> Remove-ProjectNuget -id Xpand.* -ProjectPath $_.DirectoryName -NugetAssemblyBin $bin -skiprestore
 ```
 
 {{ Add example description here }}
@@ -40,6 +40,21 @@ Aliases:
 
 Required: False
 Position: 3
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -SkipRestore
+{{ Fill SkipRestore Description }}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

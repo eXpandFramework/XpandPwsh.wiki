@@ -12,8 +12,9 @@ Invokes Azure DevOps REST API
 ## SYNTAX
 
 ```
-Invoke-AzureRestMethod [-Token] <String> [-Organization] <String> [-Project] <String> [-Resource] <String>
- [[-Version] <String>] [<CommonParameters>]
+Invoke-AzureRestMethod [-Resource] <String> [[-Token] <String>] [[-Organization] <String>]
+ [[-Project] <String>] [[-Version] <String>] [[-Body] <Object>] [[-Method] <WebRequestMethod>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -37,6 +38,37 @@ The above script checks the eXpandFramework TestRuns for failing test and fails 
 
 ## PARAMETERS
 
+### -Body
+{{ Fill Body Description }}
+
+```yaml
+Type: Object
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 5
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Method
+{{ Fill Method Description }}
+
+```yaml
+Type: WebRequestMethod
+Parameter Sets: (All)
+Aliases:
+Accepted values: Default, Get, Head, Post, Put, Delete, Trace, Options, Merge, Patch
+
+Required: False
+Position: 6
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -Organization
 {{ Fill Organization Description }}
 
@@ -45,8 +77,8 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
-Position: 1
+Required: False
+Position: 2
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -60,8 +92,8 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
-Position: 2
+Required: False
+Position: 3
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -76,7 +108,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 3
+Position: 0
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -90,8 +122,8 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
-Position: 0
+Required: False
+Position: 1
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

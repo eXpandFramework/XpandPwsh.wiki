@@ -12,7 +12,7 @@ Returns common package feeds like Nuget.org and Xpand.
 ## SYNTAX
 
 ```
-Get-PackageFeed [-Xpand] [-Nuget] [<CommonParameters>]
+Get-PackageFeed [-Xpand] [-Nuget] [-GitHubLab] [[-FeedName] <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -29,6 +29,37 @@ https://api.nuget.org/v3/index.json
 {{ Add example description here }}
 
 ## PARAMETERS
+
+### -FeedName
+{{ Fill FeedName Description }}
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+Accepted values: Xpand, Nuget, Lab, Release
+
+Required: False
+Position: 0
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -GitHubLab
+{{ Fill GitHubLab Description }}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
 
 ### -Nuget
 {{ Fill Nuget Description }}

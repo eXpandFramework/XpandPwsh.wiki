@@ -12,7 +12,7 @@ Enables AutoGenerateBindingRedirects for a VS project.
 ## SYNTAX
 
 ```
-Update-ProjectAutoGenerateBindingRedirects [-CSProj] <XmlDocument> [<CommonParameters>]
+Update-ProjectAutoGenerateBindingRedirects [-CSProj] <XmlDocument> [[-value] <Boolean>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -38,6 +38,21 @@ Aliases:
 
 Required: True
 Position: 0
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -value
+{{ Fill value Description }}
+
+```yaml
+Type: Boolean
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 1
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

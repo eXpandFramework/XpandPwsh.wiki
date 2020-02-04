@@ -12,7 +12,7 @@ Clears all local nuget caches.
 ## SYNTAX
 
 ```
-Clear-NugetCache [<CommonParameters>]
+Clear-NugetCache [-Filter <String>] [-SkipVersionConverter] [-Recurse] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -26,6 +26,52 @@ PS C:\> {{ Clear-NugetCache }}
 ```
 
 ## PARAMETERS
+
+### -Filter
+{{ Fill Filter Description }}
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+Accepted values: XpandPackages
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Recurse
+{{ Fill Recurse Description }}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -SkipVersionConverter
+{{ Fill SkipVersionConverter Description }}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
 
 ### CommonParameters
 This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see [about_CommonParameters](http://go.microsoft.com/fwlink/?LinkID=113216).

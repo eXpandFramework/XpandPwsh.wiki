@@ -12,8 +12,7 @@ Find eXpandFrameoWork only packages.
 ## SYNTAX
 
 ```
-Find-XpandPackage [-Filter] <String> [[-PackageSource] <String>] [-AllVersions] [-First <Int32>]
- [<CommonParameters>]
+Find-XpandPackage [-Filter] <String> [[-PackageSource] <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -45,21 +44,6 @@ Lists all standalone packages in the lab.
 
 ## PARAMETERS
 
-### -AllVersions
-AllVersions switch.
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -Filter
 Package filter with wildCards.
 
@@ -72,22 +56,6 @@ Required: True
 Position: 0
 Default value: None
 Accept pipeline input: True (ByValue)
-Accept wildcard characters: False
-```
-
-### -First
-Gets only the specified number of objects.
-Enter the number of objects to get.
-
-```yaml
-Type: Int32
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

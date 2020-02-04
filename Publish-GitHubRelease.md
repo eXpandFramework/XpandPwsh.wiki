@@ -7,17 +7,24 @@ schema: 2.0.0
 # Publish-GitHubRelease
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Publish a release for a Github repository.
 
 ## SYNTAX
 
+### Owner
 ```
 Publish-GitHubRelease -Repository <String> -ReleaseName <String> [-ReleaseNotes <String>] [-Files <String[]>]
  [-Draft] -Owner <String> -Organization <String> -Pass <String> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
+### Token
+```
+Publish-GitHubRelease -Repository <String> -ReleaseName <String> [-ReleaseNotes <String>] [-Files <String[]>]
+ [-Draft] -Organization <String> -Token <String> [-WhatIf] [-Confirm] [<CommonParameters>]
+```
+
 ## DESCRIPTION
-{{ Fill in the Description }}
+Publish a release for a Github repository.
 
 ## EXAMPLES
 
@@ -102,7 +109,7 @@ Accept wildcard characters: False
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: Owner
 Aliases:
 
 Required: True
@@ -117,7 +124,7 @@ Accept wildcard characters: False
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: Owner
 Aliases:
 
 Required: True
@@ -163,6 +170,21 @@ Accept wildcard characters: False
 ```yaml
 Type: String
 Parameter Sets: (All)
+Aliases:
+
+Required: True
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Token
+{{ Fill Token Description }}
+
+```yaml
+Type: String
+Parameter Sets: Token
 Aliases:
 
 Required: True
