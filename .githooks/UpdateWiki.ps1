@@ -1,4 +1,4 @@
-Get-ChildItem "..\" *.md | ForEach-Object {
+Get-ChildItem "$PSScriptRoot..\" *.md | ForEach-Object {
     $mdContent = Get-Content $_.FullName -Raw
     $regex = [regex] '(?isx)\A---[^#]*# '
     $mdContent = $regex.Replace($mdContent, '')
