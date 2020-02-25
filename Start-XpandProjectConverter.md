@@ -1,14 +1,7 @@
----
-external help file: XpandPwsh-help.xml
-Module Name: XpandPwsh
-online version:
-schema: 2.0.0
----
-
 # Start-XpandProjectConverter
 
 ## SYNOPSIS
-Updates versions of eXpandFramework assemblies in csproj files when the eXpandFramework installer is used
+Updates versions of eXpandFramework/XAF assemblies.
 
 ## SYNTAX
 
@@ -23,7 +16,7 @@ Start-XpandProjectConverter [-version <String>] [-Packagepath <String>] [-Path <
 
 ### Example 1
 ```powershell
-PS C:\> {{ Add example code here }}
+PS C:\> Start-XpandProjectConverter -version 19.2.6 -Path .
 ```
 
 ## PARAMETERS

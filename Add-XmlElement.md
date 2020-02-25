@@ -1,10 +1,3 @@
----
-external help file: XpandPwsh-help.xml
-Module Name: XpandPwsh
-online version:
-schema: 2.0.0
----
-
 # Add-XmlElement
 
 ## SYNOPSIS
@@ -13,8 +6,8 @@ Add an XmlElement to an XmlDocument.
 ## SYNTAX
 
 ```
-Add-XmlElement [[-Owner] <XmlDocument>] [-ElementName] <String> [-Parent] <String> [-Attributes] <Hashtable>
- [<CommonParameters>]
+Add-XmlElement [[-Owner] <XmlDocument>] [-ElementName] <String> [-Parent] <String>
+ [[-Attributes] <OrderedDictionary>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -38,11 +31,11 @@ PS C:\> Add-XmlElement $libNuspec "file" "files" ([ordered]@{
 {{ Fill Attributes Description }}
 
 ```yaml
-Type: Hashtable
+Type: OrderedDictionary
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 3
 Default value: None
 Accept pipeline input: False

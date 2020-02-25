@@ -1,10 +1,3 @@
----
-external help file: eXpandFramework-help.xml
-Module Name: eXpandFramework
-online version:
-schema: 2.0.0
----
-
 # Add-NuspecDependency
 
 ## SYNOPSIS

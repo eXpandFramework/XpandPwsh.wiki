@@ -1,10 +1,3 @@
----
-external help file: XpandPwsh-help.xml
-Module Name: XpandPwsh
-online version:
-schema: 2.0.0
----
-
 # Invoke-PaketRestore
 
 ## SYNOPSIS
@@ -20,6 +13,7 @@ Invoke-PaketRestore [-UseCache] [[-Group] <String>] [-WarnOnChecks] [-Strict] [-
 Download the Paket computed dependency graph.
 
 Run this after cloning the repository or switching branches. It will take the current paket.lock file and update all projects in your codebase so that they are referencing the correct versions of NuGet packages. It should be called by your build script in your codebase, so you should not need to run it manually.
+
 ## EXAMPLES
 
 ### Example 1

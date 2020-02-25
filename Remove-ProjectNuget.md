@@ -1,9 +1,3 @@
----
-external help file: XpandPwsh-help.xml
-Module Name: XpandPwsh
-schema: 2.0.0
----
-
 # Remove-ProjectNuget
 
 ## SYNOPSIS
@@ -13,7 +7,7 @@ Replace Nuget packages with direct assembly references
 
 ```
 Remove-ProjectNuget [-id] <String> [[-projectPath] <String>] [-nugetAssembliesBin] <String>
- [[-ProjectFilter] <String>] [-SkipRestore] [<CommonParameters>]
+ [[-ProjectFilter] <String>] [-SkipRestore] [[-ExcludeRegex] <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -29,6 +23,21 @@ PS C:\> Remove-ProjectNuget -id Xpand.* -ProjectPath $_.DirectoryName -NugetAsse
 {{ Add example description here }}
 
 ## PARAMETERS
+
+### -ExcludeRegex
+{{ Fill ExcludeRegex Description }}
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 4
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
 
 ### -ProjectFilter
 {{ Fill ProjectFilter Description }}

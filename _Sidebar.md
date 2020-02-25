@@ -9,4 +9,4 @@
 
 **Fork the project to extend and contribute.**
 
-[![GitHub forks](https://img.shields.io/github/forks/eXpandFramework/XpandPwsh.svg)](https://github.com/eXpandFramework/XpandPwsh/network) 
+[![GitHub forks](https://img.shields.io/github/forks/eXpandFramework/XpandPwsh.svg)](https://github.com/eXpandFramework/XpandPwsh/network)

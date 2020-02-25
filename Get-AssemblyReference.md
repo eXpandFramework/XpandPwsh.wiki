@@ -1,10 +1,3 @@
----
-external help file: XpandPwsh-help.xml
-Module Name: XpandPwsh
-online version:
-schema: 2.0.0
----
-
 # Get-AssemblyReference
 
 ## SYNOPSIS
@@ -14,7 +7,7 @@ Lists Assembly references.
 
 ```
 Get-AssemblyReference [-AssemblyPath] <String> [[-NameFilter] <String>] [[-VersionFilter] <String>]
- [<CommonParameters>]
+ [[-AssemblyList] <FileInfo[]>] [-Recurse] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -45,6 +38,21 @@ System.Windows.Forms        4.0.0.0   System.Windows.Forms, Version=4.0.0.0, Cul
 
 ## PARAMETERS
 
+### -AssemblyList
+{{ Fill AssemblyList Description }}
+
+```yaml
+Type: FileInfo[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 3
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -AssemblyPath
 {{ Fill AssemblyPath Description }}
 
@@ -70,6 +78,21 @@ Aliases:
 
 Required: False
 Position: 1
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Recurse
+{{ Fill Recurse Description }}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

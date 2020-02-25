@@ -1,10 +1,3 @@
----
-external help file: XpandPwsh-help.xml
-Module Name: XpandPwsh
-online version:
-schema: 2.0.0
----
-
 # Get-XpandPackageNames
 
 ## SYNOPSIS
@@ -13,7 +6,7 @@ Lists Xpand package names.
 ## SYNTAX
 
 ```
-Get-XpandPackageNames
+Get-XpandPackageNames [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -45,6 +38,9 @@ eXpandFileAttachmentWeb
 {{ Add example description here }}
 
 ## PARAMETERS
+
+### CommonParameters
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see [about_CommonParameters](http://go.microsoft.com/fwlink/?LinkID=113216).
 
 ## INPUTS
 

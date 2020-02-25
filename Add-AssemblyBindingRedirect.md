@@ -1,10 +1,3 @@
----
-external help file: XpandPwsh-help.xml
-Module Name: XpandPwsh
-online version:
-schema: 2.0.0
----
-
 # Add-AssemblyBindingRedirect
 
 ## SYNOPSIS
@@ -13,7 +6,7 @@ Adds Assembly binding redirects for a list of packages.
 ## SYNTAX
 
 ```
-Add-AssemblyBindingRedirect [-Id] <String> [-Version] <String> [[-Path] <String>] [[-Culture] <String>]
+Add-AssemblyBindingRedirect [-Id] <String> [[-Version] <String>] [[-Path] <String>] [[-Culture] <String>]
  [[-PublicToken] <String>] [<CommonParameters>]
 ```
 
@@ -24,7 +17,7 @@ Adds Assembly binding redirects for a list of packages.
 
 ### Example 1
 ```powershell
-PS C:\> Get-XpandPackages| Add-AssemblyBindingRedirect -PublicToken (Get-XpandPublicKeyToken) 
+PS C:\> Get-XpandPackages| Add-AssemblyBindingRedirect -PublicToken (Get-XpandPublicKeyToken)
 ```
 
 {{ Add example description here }}
@@ -99,7 +92,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 1
 Default value: None
 Accept pipeline input: True (ByPropertyName)

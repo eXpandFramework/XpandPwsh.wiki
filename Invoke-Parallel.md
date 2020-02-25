@@ -1,9 +1,3 @@
----
-external help file: XpandPwsh.Cmdlets.dll-Help.xml
-Module Name: XpandPwsh
-schema: 2.0.0
----
-
 # Invoke-Parallel
 
 ## SYNOPSIS

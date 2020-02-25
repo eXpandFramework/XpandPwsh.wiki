@@ -1,9 +1,3 @@
----
-external help file: XpandPwsh-help.xml
-Module Name: XpandPwsh
-schema: 2.0.0
----
-
 # Publish-AssemblyToGac
 
 ## SYNOPSIS

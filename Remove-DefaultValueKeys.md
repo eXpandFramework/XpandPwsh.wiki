@@ -1,10 +1,3 @@
----
-external help file: XpandPwsh-help.xml
-Module Name: XpandPwsh
-online version:
-schema: 2.0.0
----
-
 # Remove-DefaultValueKeys
 
 ## SYNOPSIS
@@ -28,7 +21,7 @@ PS C:\> $body = @{
                 parameters   = $Parameters | ConvertTo-Json
                 keepForEver  = $KeepForEver.IsPresent
                 sourceBranch = $Branch
-            } | Remove-DefaultValueKeys 
+            } | Remove-DefaultValueKeys
 ```
 
 {{ Add example description here }}

@@ -1,10 +1,3 @@
----
-external help file: XpandPwsh-help.xml
-Module Name: XpandPwsh
-online version:
-schema: 2.0.0
----
-
 # Get-XpwshHelp
 
 ## SYNOPSIS
@@ -13,7 +6,7 @@ Navigates to the online wiki page.
 ## SYNTAX
 
 ```
-Get-XpwshHelp [[-Command] <String>] [<CommonParameters>]
+Get-XpwshHelp [-Command] <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -38,10 +31,10 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: False
+Required: True
 Position: 0
 Default value: None
-Accept pipeline input: False
+Accept pipeline input: True (ByPropertyName, ByValue)
 Accept wildcard characters: False
 ```
 

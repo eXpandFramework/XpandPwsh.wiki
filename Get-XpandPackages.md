@@ -1,10 +1,3 @@
----
-external help file: XpandPwsh-help.xml
-Module Name: XpandPwsh
-online version:
-schema: 2.0.0
----
-
 # Get-XpandPackages
 
 ## SYNOPSIS
@@ -58,7 +51,7 @@ Xpand.XAF.Modules.ViewEditMode               1.2.54
 Type: Object
 Parameter Sets: (All)
 Aliases:
-Accepted values: All, eXpand, XAFModules, XAFAll
+Accepted values: All, eXpand, XAFModules, XAFAll, XAFExtensions
 
 Required: False
 Position: 1
