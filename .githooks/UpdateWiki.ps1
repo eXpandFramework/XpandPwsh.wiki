@@ -1,3 +1,7 @@
+param(
+    $root=$PSScriptRoot
+)
+Write-Host $root
 Get-ChildItem "$PSScriptRoot..\" *.md | ForEach-Object {
     $mdContent = Get-Content $_.FullName -Raw
     $regex = [regex] '(?isx)\A---[^#]*# '

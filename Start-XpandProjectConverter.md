@@ -1,7 +1,7 @@
 # Start-XpandProjectConverter
 
 ## SYNOPSIS
-Updates versions of eXpandFramework/XAF assemblies.
+Updates DevExpress version in all projects inside a folder, treats *.proj, *.config, *.aspx files.
 
 ## SYNTAX
 

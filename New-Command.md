@@ -1,7 +1,7 @@
 # New-Command
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Uses an external processs to execute a command and captures the output. 
 
 ## SYNTAX
 
@@ -11,13 +11,32 @@ New-Command [[-commandTitle] <Object>] [[-commandPath] <Object>] [[-commandArgum
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+This Cmdlet can be used to execute Windows powershell CmdLets from PowerShell Core.
 
 ## EXAMPLES
 
 ### Example 1
 ```powershell
-PS C:\> {{ Add example code here }}
+PS C:\> (New-Command "Gac Assemblies" -commandPath "c:\windows\syswow64\WindowsPowerShell\v1.0\powershell.exe" -commandArguments "-command `"& {&'Get-GacAssembly' }`"").stdout
+
+19.2.0.0       DevExpress.XtraVerticalGrid.v19.2.resources
+19.2.6.0       DevExpress.XtraWizard.v19.2
+19.2.6.0       DevExpress.XtraWizard.v19.2.Design
+19.2.0.0       DevExpress.XtraWizard.v19.2.resources
+19.2.0.0       DevExpress.XtraWizard.v19.2.resources
+19.2.0.0       DevExpress.XtraWizard.v19.2.resources
+19.2.0.0       DevExpress.XtraWizard.v19.2.resources
+4.0.0.0        dfsvc
+10.0.0.0       EventViewer
+10.0.0.0       EventViewer.Resources
+3.5.1.0        Google.Protobuf
+10.0.0.0       InspectVhdDialog
+10.0.0.0       InspectVhdDialog.Resources
+10.0.0.0       InspectVhdDialog6.2
+10.0.0.0       InspectVhdDialog6.2.Resources
+10.0.0.0       InspectVhdDialog6.3
+10.0.0.0       InspectVhdDialog6.3.Resources
+4.0.0.0        Microsoft.Activities.Build
 ```
 
 {{ Add example description here }}
