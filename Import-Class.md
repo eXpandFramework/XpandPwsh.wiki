@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Import-Class
 
 ## SYNOPSIS
@@ -19,7 +26,6 @@ Imports a Powershell class.
 PS C:\> {{ Add example code here }}
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 

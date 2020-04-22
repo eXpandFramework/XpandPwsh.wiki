@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh.Cmdlets.dll-Help.xml
+Module Name: XpandPwsh
+online version: https://go.microsoft.com/fwlink/?LinkID=2097043
+schema: 2.0.0
+---
+
 # Get-LatestMinorVersion
 
 ## SYNOPSIS
@@ -6,7 +13,8 @@ List minor versions for a Nuget Package.
 ## SYNTAX
 
 ```
-Get-LatestMinorVersion [-Source <String>] -Id <String> [-Top <Int32>] [<CommonParameters>]
+Get-LatestMinorVersion [-Source <String>] -Id <String> [-Top <Int32>] [-IncludeDelisted] [-IncludePrerelease]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -25,7 +33,7 @@ Major  Minor  Build  Revision
 18     2      11     0
 ```
 
-{{ Add example description here }}
+
 
 ## PARAMETERS
 
@@ -38,6 +46,36 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -IncludeDelisted
+{{ Fill IncludeDelisted Description }}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -IncludePrerelease
+{{ Fill IncludePrerelease Description }}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
 Position: Named
 Default value: None
 Accept pipeline input: False
@@ -79,7 +117,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
-### System.Object
+### None
 
 ## OUTPUTS
 

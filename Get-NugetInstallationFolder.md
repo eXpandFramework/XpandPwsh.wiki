@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Get-NugetInstallationFolder
 
 ## SYNOPSIS
@@ -24,7 +31,6 @@ C:\Users\Tolis\AppData\Local\Temp\NugetScratch
 C:\Users\Tolis\AppData\Local\Nuget\plugins-cache
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 

@@ -1,26 +1,33 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Get-XpandRepository
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Clones an Xpand Repository or returns its url
 
 ## SYNTAX
 
 ```
-Get-XpandRepository [-Name] <String> [-GitHubUserName] <Object> [-GitHubUserPass] <Object>
- [[-Location] <Object>] [<CommonParameters>]
+Get-XpandRepository [-Name] <String> [[-GitHubUserName] <String>] [[-GitHubUserPass] <String>]
+ [[-Location] <String>] [-Uri] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+Clones an Xpand Repository or returns its url
 
 ## EXAMPLES
 
 ### Example 1
 ```powershell
-PS C:\> {{ Add example code here }}
+PS C:\> Get-XpandRepository -Name DevExpress.XAF
 ```
 
-{{ Add example description here }}
+
 
 ## PARAMETERS
 
@@ -28,11 +35,11 @@ PS C:\> {{ Add example code here }}
 {{ Fill GitHubUserName Description }}
 
 ```yaml
-Type: Object
+Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 1
 Default value: None
 Accept pipeline input: False
@@ -43,11 +50,11 @@ Accept wildcard characters: False
 {{ Fill GitHubUserPass Description }}
 
 ```yaml
-Type: Object
+Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 2
 Default value: None
 Accept pipeline input: False
@@ -58,7 +65,7 @@ Accept wildcard characters: False
 {{ Fill Location Description }}
 
 ```yaml
-Type: Object
+Type: String
 Parameter Sets: (All)
 Aliases:
 
@@ -82,6 +89,21 @@ Required: True
 Position: 0
 Default value: None
 Accept pipeline input: True (ByValue)
+Accept wildcard characters: False
+```
+
+### -Uri
+{{ Fill Uri Description }}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

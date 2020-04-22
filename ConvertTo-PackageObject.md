@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # ConvertTo-PackageObject
 
 ## SYNOPSIS
@@ -6,7 +13,7 @@ Converts nuget.exe commands output.
 ## SYNTAX
 
 ```
-ConvertTo-PackageObject [-item] <String> [<CommonParameters>]
+ConvertTo-PackageObject [[-item] <Object>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -30,11 +37,11 @@ Xpand.XAF.Modules.CloneMemberValue     1.2.25
 The nuget.exe output .
 
 ```yaml
-Type: String
+Type: Object
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 0
 Default value: None
 Accept pipeline input: True (ByValue)
@@ -46,7 +53,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
-### System.String
+### System.Object
 
 ## OUTPUTS
 

@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Approve-LastExitCode
 
 ## SYNOPSIS
@@ -19,7 +26,6 @@ Throws if $lastExitCode is not zero.
 PS C:\> Approve-LastExitCode
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 

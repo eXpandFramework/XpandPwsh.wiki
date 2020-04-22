@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh.Cmdlets.dll-Help.xml
+Module Name: XpandPwsh
+online version: https://go.microsoft.com/fwlink/?LinkID=2097043
+schema: 2.0.0
+---
+
 # Get-GitHubLabel
 
 ## SYNOPSIS
@@ -33,7 +40,6 @@ $iArgs = @{
 Get-GitHubLabel @iArgs
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 

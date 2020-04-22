@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Get-XpandPackages
 
 ## SYNOPSIS
@@ -6,7 +13,7 @@ Lists all Xpand Nuget package (Release/Lab)
 ## SYNTAX
 
 ```
-Get-XpandPackages [[-Source] <Object>] [[-PackageType] <Object>] [<CommonParameters>]
+Get-XpandPackages [-Source] <Object> [[-PackageType] <Object>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -40,7 +47,6 @@ Xpand.XAF.Modules.SuppressConfirmation       1.0.5
 Xpand.XAF.Modules.ViewEditMode               1.2.54
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 
@@ -67,9 +73,9 @@ Accept wildcard characters: False
 Type: Object
 Parameter Sets: (All)
 Aliases:
-Accepted values: Release, Lab
+Accepted values: Release, Lab, All
 
-Required: False
+Required: True
 Position: 0
 Default value: None
 Accept pipeline input: False

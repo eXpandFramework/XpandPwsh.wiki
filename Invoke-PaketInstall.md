@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Invoke-PaketInstall
 
 ## SYNOPSIS
@@ -20,7 +27,6 @@ Run this after adding or removing packages from the paket.dependencies file. It 
 PS C:\> Invoke-PaketInstall
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 

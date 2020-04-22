@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # ConvertTo-Dictionary
 
 ## SYNOPSIS
@@ -7,7 +14,7 @@ Converts a pipeline to a dictionary.
 
 ```
 ConvertTo-Dictionary [-Object] <Object> [-KeyPropertyName] <String> [-ValuePropertyName <String>]
- [-ValueSelector <ScriptBlock>] [-Force] [<CommonParameters>]
+ [-ValueSelector <ScriptBlock>] [-Force] [-Ordered] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -25,7 +32,7 @@ PS C:\> [hashtable]$dxNugetPackagesPath = $dxPath | ForEach-Object {
         }|ConvertTo-Dictionary -KeyPropertyName name -ValueSelector {$_.Path}
 ```
 
-{{ Add example description here }}
+
 
 ## PARAMETERS
 
@@ -71,6 +78,21 @@ Required: True
 Position: 0
 Default value: None
 Accept pipeline input: True (ByValue)
+Accept wildcard characters: False
+```
+
+### -Ordered
+{{ Fill Ordered Description }}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

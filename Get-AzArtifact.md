@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Get-AzArtifact
 
 ## SYNOPSIS
@@ -7,14 +14,14 @@ Download AzureDevOps Build artifacts.
 
 ### definition
 ```
-Get-AzArtifact -Definition <String[]> [-ArtifactName <String>] [-Outpath <DirectoryInfo>]
+Get-AzArtifact -Definition <String[]> [-ArtifactName <String>] [-Outpath <DirectoryInfo>] [-NoExpandArchive]
  [-Organization <String>] [-Project <String>] [-Token <String>] [<CommonParameters>]
 ```
 
 ### BuildId
 ```
-Get-AzArtifact -BuildId <Int32> [-ArtifactName <String>] [-Outpath <DirectoryInfo>] [-Organization <String>]
- [-Project <String>] [-Token <String>] [<CommonParameters>]
+Get-AzArtifact -BuildId <Int32> [-ArtifactName <String>] [-Outpath <DirectoryInfo>] [-NoExpandArchive]
+ [-Organization <String>] [-Project <String>] [-Token <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -27,7 +34,7 @@ Download AzureDevOps Build artifacts.
 PS C:\> Get-AzArtifact -BuildId $build.id -Outpath $Root
 ```
 
-{{ Add example description here }}
+
 
 ## PARAMETERS
 
@@ -73,6 +80,21 @@ Required: True
 Position: Named
 Default value: None
 Accept pipeline input: True (ByValue)
+Accept wildcard characters: False
+```
+
+### -NoExpandArchive
+{{ Fill NoExpandArchive Description }}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

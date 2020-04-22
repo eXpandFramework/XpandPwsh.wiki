@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # ConvertTo-FramedText
 
 ## SYNOPSIS
@@ -6,7 +13,8 @@ Formats text with a customizable frame.
 ## SYNTAX
 
 ```
-ConvertTo-FramedText [-stringIN] <String> [-char <String>] [-NoRoof] [<CommonParameters>]
+ConvertTo-FramedText [-stringIN] <String> [-char <String>] [-NoRoof] [-Stream <String>]
+ [-ForegroundColor <ConsoleColor>] [-BackgroundColor <ConsoleColor>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -22,9 +30,41 @@ test
 ----
 ```
 
-{{ Add example description here }}
+
 
 ## PARAMETERS
+
+### -BackgroundColor
+{{ Fill BackgroundColor Description }}
+
+```yaml
+Type: ConsoleColor
+Parameter Sets: (All)
+Aliases: bg
+Accepted values: Black, DarkBlue, DarkGreen, DarkCyan, DarkRed, DarkMagenta, DarkYellow, Gray, DarkGray, Blue, Green, Cyan, Red, Magenta, Yellow, White
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ForegroundColor
+{{ Fill ForegroundColor Description }}
+
+```yaml
+Type: ConsoleColor
+Parameter Sets: (All)
+Aliases: fg
+Accepted values: Black, DarkBlue, DarkGreen, DarkCyan, DarkRed, DarkMagenta, DarkYellow, Gray, DarkGray, Blue, Green, Cyan, Red, Magenta, Yellow, White
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
 
 ### -NoRoof
 {{ Fill NoRoof Description }}
@@ -33,6 +73,22 @@ test
 Type: SwitchParameter
 Parameter Sets: (All)
 Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Stream
+{{ Fill Stream Description }}
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+Accepted values: Output, Verbose
 
 Required: False
 Position: Named

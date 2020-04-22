@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Invoke-PaketAdd
 
 ## SYNOPSIS
@@ -6,8 +13,7 @@ Adds a package with Paket.
 ## SYNTAX
 
 ```
-Invoke-PaketAdd -Id <String> [-Version <String>] [-ProjectPath <FileInfo>] [-Force] [-NoResolve]
- [<CommonParameters>]
+Invoke-PaketAdd [-Id] <String> [-Version] <String> [[-ProjectPath] <String>] [-Force] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -20,7 +26,6 @@ Adds a package with Paket.
 PS C:\> Invoke-PaketAdd MyPackage
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 
@@ -48,22 +53,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -NoResolve
-{{ Fill NoResolve Description }}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
+Position: 0
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -73,12 +63,12 @@ Accept wildcard characters: False
 {{ Fill ProjectPath Description }}
 
 ```yaml
-Type: FileInfo
+Type: String
 Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: Named
+Position: 2
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -92,8 +82,8 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: False
-Position: Named
+Required: True
+Position: 1
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Get-PackageFeed
 
 ## SYNOPSIS
@@ -20,7 +27,7 @@ PS C:\> Get-PackageFeed -Nuget
 https://api.nuget.org/v3/index.json
 ```
 
-{{ Add example description here }}
+
 
 ## PARAMETERS
 

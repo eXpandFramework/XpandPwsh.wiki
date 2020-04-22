@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Clear-AzStorageBlob
 
 ## SYNOPSIS
@@ -19,7 +26,7 @@ Clear an Azure Blob Container.
 PS C:\> Clear-AzStorageBlob -Container xpandbuild
 ```
 
-{{ Add example description here }}
+Removes xpandbuild container files.
 
 ## PARAMETERS
 

@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Get-XAFModule
 
 ## SYNOPSIS
@@ -39,7 +46,6 @@ MapsAspNetModule                        DevExpress.ExpressApp.Maps.Web.MapsAspNe
 ServerUpdateDatabaseModule              DevExpress.ExpressApp.MiddleTier.ServerUpdateDatabaseModule
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 

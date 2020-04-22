@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Add-AzBuild
 
 ## SYNOPSIS
@@ -21,7 +28,7 @@ Add a new AzureDevOps build to a definition.
 PS C:\> Add-AzBuild -Definition DevExpress.XAF-Lab
 ```
 
-{{ Add example description here }}
+Adds a build to the DevExpress.XAF-Lab definition.
 
 ## PARAMETERS
 

@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Add-AssemblyBindingRedirect
 
 ## SYNOPSIS
@@ -5,9 +12,16 @@ Adds Assembly binding redirects for a list of packages.
 
 ## SYNTAX
 
+### Id
 ```
-Add-AssemblyBindingRedirect [-Id] <String> [[-Version] <String>] [[-Path] <String>] [[-Culture] <String>]
- [[-PublicToken] <String>] [<CommonParameters>]
+Add-AssemblyBindingRedirect -Id <String> [-Version <String>] -ConfigFile <FileInfo> [-Culture <String>]
+ -PublicToken <String> [<CommonParameters>]
+```
+
+### File
+```
+Add-AssemblyBindingRedirect [-Version <String>] -ConfigFile <FileInfo> [-Culture <String>] -Assembly <FileInfo>
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -24,6 +38,36 @@ PS C:\> Get-XpandPackages| Add-AssemblyBindingRedirect -PublicToken (Get-XpandPu
 
 ## PARAMETERS
 
+### -Assembly
+{{ Fill Assembly Description }}
+
+```yaml
+Type: FileInfo
+Parameter Sets: File
+Aliases:
+
+Required: True
+Position: Named
+Default value: None
+Accept pipeline input: True (ByValue)
+Accept wildcard characters: False
+```
+
+### -ConfigFile
+{{ Fill ConfigFile Description }}
+
+```yaml
+Type: FileInfo
+Parameter Sets: (All)
+Aliases:
+
+Required: True
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -Culture
 {{ Fill Culture Description }}
 
@@ -33,7 +77,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 3
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -44,28 +88,13 @@ Accept wildcard characters: False
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: Id
 Aliases:
 
 Required: True
-Position: 0
+Position: Named
 Default value: None
 Accept pipeline input: True (ByPropertyName)
-Accept wildcard characters: False
-```
-
-### -Path
-{{ Fill Path Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: 2
-Default value: None
-Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
@@ -74,11 +103,11 @@ Accept wildcard characters: False
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: Id
 Aliases:
 
-Required: False
-Position: 4
+Required: True
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -93,7 +122,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 1
+Position: Named
 Default value: None
 Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
@@ -105,6 +134,8 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## INPUTS
 
 ### System.String
+
+### System.IO.FileInfo
 
 ## OUTPUTS
 

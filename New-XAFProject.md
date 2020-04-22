@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # New-XAFProject
 
 ## SYNOPSIS
@@ -20,7 +27,6 @@ Creates a new XAF MSBuild project/solution In SDK format.
 PS C:\> New-XAFProject  -Packages All.Win -Name test -Type Application
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 

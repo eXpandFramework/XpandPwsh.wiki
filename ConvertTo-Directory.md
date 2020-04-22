@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # ConvertTo-Directory
 
 ## SYNOPSIS
@@ -6,7 +13,7 @@ Convert path to directory.
 ## SYNTAX
 
 ```
-ConvertTo-Directory [[-Object] <Object>] [<CommonParameters>]
+ConvertTo-Directory [-Object] <Object> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -19,7 +26,6 @@ Convert path to directory.
 PS C:\> $Path = ConvertTo-Directory $Path
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 
@@ -31,10 +37,10 @@ Type: Object
 Parameter Sets: (All)
 Aliases:
 
-Required: False
+Required: True
 Position: 0
 Default value: None
-Accept pipeline input: False
+Accept pipeline input: True (ByValue)
 Accept wildcard characters: False
 ```
 
@@ -43,7 +49,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
-### None
+### System.Object
 
 ## OUTPUTS
 

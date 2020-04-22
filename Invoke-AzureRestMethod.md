@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Invoke-AzureRestMethod
 
 ## SYNOPSIS
@@ -28,7 +35,6 @@ if ($testRun.unanalyzedTests){
 
 The above script checks the eXpandFramework TestRuns for failing test and fails the build if found. By default the build does not fail.
 
-{{ Add example description here }}
 
 ## PARAMETERS
 

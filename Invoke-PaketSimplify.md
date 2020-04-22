@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Invoke-PaketSimplify
 
 ## SYNOPSIS
@@ -19,7 +26,6 @@ Simplify declared dependencies by removing transitive dependencies.
 PS C:\> Invoke-PaketSimplify
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 

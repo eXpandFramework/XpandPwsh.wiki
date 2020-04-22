@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Get-PackageSourceLocations
 
 ## SYNOPSIS
@@ -57,7 +64,7 @@ Accept wildcard characters: False
 ```
 
 ### -ProviderName
-{{ Fill providerName Description }}
+{{ Fill ProviderName Description }}
 
 ```yaml
 Type: String

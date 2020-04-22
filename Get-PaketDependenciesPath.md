@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Get-PaketDependenciesPath
 
 ## SYNOPSIS
@@ -16,7 +23,14 @@ Finds the paket.dependecies location searching recursively upwards.
 
 ### Example 1
 ```powershell
-PS C:\> {{ Add example code here }}
+PS C:\> Get-PaketDependenciesPath
+
+
+    Directory: C:\Users\Tolis\AppData\Local\Temp\DevExpress.XAF\DevExpress.XAF
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           4/21/2020  2:50 PM           1370 paket.dependencies
 ```
 
 {{ Add example description here }}

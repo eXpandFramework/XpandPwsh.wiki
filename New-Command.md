@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # New-Command
 
 ## SYNOPSIS
@@ -39,7 +46,6 @@ PS C:\> (New-Command "Gac Assemblies" -commandPath "c:\windows\syswow64\WindowsP
 4.0.0.0        Microsoft.Activities.Build
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 

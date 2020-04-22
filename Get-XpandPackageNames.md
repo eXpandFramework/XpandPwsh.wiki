@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh.Cmdlets.dll-Help.xml
+Module Name: XpandPwsh
+online version: https://go.microsoft.com/fwlink/?LinkID=2097043
+schema: 2.0.0
+---
+
 # Get-XpandPackageNames
 
 ## SYNOPSIS
@@ -35,7 +42,6 @@ eXpandFileAttachment
 eXpandFileAttachmentWeb
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 

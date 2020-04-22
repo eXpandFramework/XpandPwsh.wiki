@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Get-DevExpressPath
 
 ## SYNOPSIS
@@ -23,7 +30,6 @@ Name Directory
 19.2 C:\Program Files (x86)\DevExpress 19.2\Components\
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 
@@ -47,11 +53,11 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
-### System.String
-
+### Inputs (if any)
 ## OUTPUTS
 
-### System.Object
+### Output (if any)
 ## NOTES
+General notes
 
 ## RELATED LINKS

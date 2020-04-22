@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh.Cmdlets.dll-Help.xml
+Module Name: XpandPwsh
+online version: https://go.microsoft.com/fwlink/?LinkID=2097043
+schema: 2.0.0
+---
+
 # Get-NugetPackageSearchMetadata
 
 ## SYNOPSIS
@@ -6,8 +13,8 @@ Returns only the metadata of a NuGet package.
 ## SYNTAX
 
 ```
-Get-NugetPackageSearchMetadata [[-Name] <String>] [-Source] <String> [-IncludePrerelease] [-IncludeUnlisted]
- [-AllVersions] [-Versions <String[]>] [-IncludeDelisted] [<CommonParameters>]
+Get-NugetPackageSearchMetadata [[-Name] <String>] [-Source] <String> [-IncludePrerelease] [-AllVersions]
+ [-Versions <String[]>] [-IncludeDelisted] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -56,21 +63,6 @@ Accept wildcard characters: False
 
 ### -IncludePrerelease
 {{ Fill IncludePrerelease Description }}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -IncludeUnlisted
-{{ Fill IncludeUnlisted Description }}
 
 ```yaml
 Type: SwitchParameter

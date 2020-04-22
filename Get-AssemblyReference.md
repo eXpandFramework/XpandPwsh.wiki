@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Get-AssemblyReference
 
 ## SYNOPSIS
@@ -6,7 +13,7 @@ Lists Assembly references.
 ## SYNTAX
 
 ```
-Get-AssemblyReference [-AssemblyPath] <String> [[-NameFilter] <String>] [[-VersionFilter] <String>]
+Get-AssemblyReference [-AssemblyPath] <FileInfo> [[-NameFilter] <String>] [[-VersionFilter] <String>]
  [[-AssemblyList] <FileInfo[]>] [-Recurse] [<CommonParameters>]
 ```
 
@@ -34,7 +41,7 @@ Xpand.Extensions.XAF        2.201.2.0 Xpand.Extensions.XAF, Version=2.201.2.0, C
 System.Windows.Forms        4.0.0.0   System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyT
 ```
 
-{{ Add example description here }}
+
 
 ## PARAMETERS
 
@@ -57,7 +64,7 @@ Accept wildcard characters: False
 {{ Fill AssemblyPath Description }}
 
 ```yaml
-Type: String
+Type: FileInfo
 Parameter Sets: (All)
 Aliases:
 
@@ -118,7 +125,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
-### System.String
+### System.IO.FileInfo
 
 ## OUTPUTS
 

@@ -1,7 +1,14 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Add-GitDiff
 
 ## SYNOPSIS
-Filtered git stage.
+State git files using a filter.
 
 ## SYNTAX
 
@@ -19,7 +26,6 @@ Filtered git stage.
 PS C:\> Add-GitDiff "*AssemblyInfo.cs","*paket.*","*.aspx","*.config","*.csproj","warning: LF will be replaced by*","*.nuspec"
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 

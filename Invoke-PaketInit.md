@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Invoke-PaketInit
 
 ## SYNOPSIS
@@ -19,7 +26,6 @@ Create an empty paket.dependencies file in the current working directory.
 PS C:\> Invoke-PaketInit
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 

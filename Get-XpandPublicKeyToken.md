@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Get-XpandPublicKeyToken
 
 ## SYNOPSIS
@@ -20,7 +27,7 @@ PS C:\> Get-XpandPublicKeyToken
 c52ffed5d5ff0958
 ```
 
-{{ Add example description here }}
+
 
 ## PARAMETERS
 

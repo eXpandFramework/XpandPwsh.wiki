@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh.Cmdlets.dll-Help.xml
+Module Name: XpandPwsh
+online version: https://go.microsoft.com/fwlink/?LinkID=2097043
+schema: 2.0.0
+---
+
 # Get-XAFLatestMinors
 
 ## SYNOPSIS
@@ -6,7 +13,8 @@ List latest XAF minor versions.
 ## SYNTAX
 
 ```
-Get-XAFLatestMinors [-Source <String>] [-Top <Int32>] [<CommonParameters>]
+Get-XAFLatestMinors [-Source <String>] [-Top <Int32>] [-IncludeDelisted] [-IncludePrerelease]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -25,9 +33,38 @@ Major  Minor  Build  Revision
 18     2      11     0
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
+
+### -IncludeDelisted
+{{ Fill IncludeDelisted Description }}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -IncludePrerelease
+{{ Fill IncludePrerelease Description }}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
 
 ### -Source
 {{ Fill Source Description }}

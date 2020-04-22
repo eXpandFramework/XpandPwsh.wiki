@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Get-NugetPackageDependencies
 
 ## SYNOPSIS
@@ -7,7 +14,7 @@ Lists Nuget package dependencies.
 
 ```
 Get-NugetPackageDependencies [-Id] <String> [[-Version] <String>] [-AllVersions] [[-Source] <String>]
- [[-Filter] <String>] [-Recurse] [<CommonParameters>]
+ [[-FilterRegex] <String>] [-Recurse] [-IncludeDelisted] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -32,7 +39,7 @@ Xpand.Patcher             {}      {}      [1.0.1, )
 Xpand.VersionConverter    {}      {}      [2.201.1, )
 ```
 
-{{ Add example description here }}
+
 
 ## PARAMETERS
 
@@ -51,8 +58,8 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Filter
-{{ Fill Filter Description }}
+### -FilterRegex
+{{ Fill FilterRegex Description }}
 
 ```yaml
 Type: String
@@ -76,6 +83,21 @@ Aliases:
 
 Required: True
 Position: 0
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -IncludeDelisted
+{{ Fill IncludeDelisted Description }}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

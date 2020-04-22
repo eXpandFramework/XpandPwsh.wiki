@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # New-MacAddress
 
 ## SYNOPSIS
@@ -20,7 +27,6 @@ PS C:\> New-MacAddress
 02-56-F4-6B-DB-32
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 

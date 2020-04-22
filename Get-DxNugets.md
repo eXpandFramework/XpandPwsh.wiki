@@ -1,4 +1,11 @@
-# Get-DxNugets
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
+# Get-DXNugets
 
 ## SYNOPSIS
 Lists all assemblies in a DevExpress Nuget package.
@@ -6,7 +13,7 @@ Lists all assemblies in a DevExpress Nuget package.
 ## SYNTAX
 
 ```
-Get-DxNugets [-version] <String> [<CommonParameters>]
+Get-DXNugets [-version] <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION

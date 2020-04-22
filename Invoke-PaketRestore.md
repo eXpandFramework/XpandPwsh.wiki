@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Invoke-PaketRestore
 
 ## SYNOPSIS
@@ -20,8 +27,6 @@ Run this after cloning the repository or switching branches. It will take the cu
 ```powershell
 PS C:\> Invoke-PaketRestore
 ```
-
-{{ Add example description here }}
 
 ## PARAMETERS
 

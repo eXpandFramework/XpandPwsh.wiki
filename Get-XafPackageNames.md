@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Get-XafPackageNames
 
 ## SYNOPSIS
@@ -6,7 +13,7 @@ List XAF Nuget package names for a version.
 ## SYNTAX
 
 ```
-Get-XafPackageNames [-Version] <String> [<CommonParameters>]
+Get-XafPackageNames [-Version] <String[]> [[-Platform] <String[]>] [-DXFeed] <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -34,15 +41,45 @@ DevExpress.ExpressApp.Dashboards.Web
 DevExpress.ExpressApp.Dashboards.Win
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
+
+### -DXFeed
+{{ Fill DXFeed Description }}
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: True
+Position: 2
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Platform
+{{ Fill Platform Description }}
+
+```yaml
+Type: String[]
+Parameter Sets: (All)
+Aliases:
+Accepted values: Core, Win, Web
+
+Required: False
+Position: 1
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
 
 ### -Version
 {{ Fill Version Description }}
 
 ```yaml
-Type: String
+Type: String[]
 Parameter Sets: (All)
 Aliases:
 

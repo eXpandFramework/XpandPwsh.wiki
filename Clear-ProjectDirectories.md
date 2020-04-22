@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Clear-ProjectDirectories
 
 ## SYNOPSIS
@@ -6,7 +13,7 @@ Removes recursively common directories like bin, obj, .vs, packages
 ## SYNTAX
 
 ```
-Clear-ProjectDirectories [[-path] <Object>] [[-include] <Object>] [<CommonParameters>]
+Clear-ProjectDirectories [[-path] <String[]>] [[-include] <String[]>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -27,7 +34,7 @@ Removes recursively all dirs inside c:\Work
 {{ Fill include Description }}
 
 ```yaml
-Type: Object
+Type: String[]
 Parameter Sets: (All)
 Aliases:
 
@@ -39,17 +46,17 @@ Accept wildcard characters: False
 ```
 
 ### -path
-The start path.
+{{ Fill path Description }}
 
 ```yaml
-Type: Object
+Type: String[]
 Parameter Sets: (All)
 Aliases:
 
 Required: False
 Position: 0
 Default value: None
-Accept pipeline input: False
+Accept pipeline input: True (ByValue)
 Accept wildcard characters: False
 ```
 
@@ -58,7 +65,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
-### None
+### System.String[]
 
 ## OUTPUTS
 

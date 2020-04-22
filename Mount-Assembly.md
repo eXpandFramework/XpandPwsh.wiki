@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Mount-Assembly
 
 ## SYNOPSIS
@@ -19,7 +26,6 @@ Loads a .NET/.NETCore assembly into the AppDomain.
 PS C:\> Mount-Assembly myassembly.dll
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 

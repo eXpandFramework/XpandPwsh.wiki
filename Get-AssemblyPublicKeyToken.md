@@ -1,25 +1,39 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Get-AssemblyPublicKeyToken
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Returns the PublicKeyToken of an Assembly.
 
 ## SYNTAX
 
+### File
 ```
-Get-AssemblyPublicKeyToken [-Assembly] <FileInfo> [<CommonParameters>]
+Get-AssemblyPublicKeyToken -Assembly <FileInfo> [<CommonParameters>]
+```
+
+### Raw
+```
+Get-AssemblyPublicKeyToken -Bytes <Byte[]> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+Returns the PublicKeyToken of an Assembly.
 
 ## EXAMPLES
 
 ### Example 1
 ```powershell
-PS C:\> {{ Add example code here }}
+PS C:\> Get-AssemblyPublicKeyToken .\Xpand.XAF.Modules.Reactive.dll
+c52ffed5d5ff0958
 ```
 
-{{ Add example description here }}
+
 
 ## PARAMETERS
 
@@ -28,11 +42,26 @@ PS C:\> {{ Add example code here }}
 
 ```yaml
 Type: FileInfo
-Parameter Sets: (All)
+Parameter Sets: File
 Aliases:
 
 Required: True
-Position: 0
+Position: Named
+Default value: None
+Accept pipeline input: True (ByValue)
+Accept wildcard characters: False
+```
+
+### -Bytes
+{{ Fill Bytes Description }}
+
+```yaml
+Type: Byte[]
+Parameter Sets: Raw
+Aliases:
+
+Required: True
+Position: Named
 Default value: None
 Accept pipeline input: True (ByValue)
 Accept wildcard characters: False
@@ -44,6 +73,8 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## INPUTS
 
 ### System.IO.FileInfo
+
+### System.Byte[]
 
 ## OUTPUTS
 

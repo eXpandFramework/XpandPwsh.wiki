@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Get-XpandNugetPackageDependencies
 
 ## SYNOPSIS
@@ -32,7 +39,6 @@ Xpand.Patcher             {}      {}      [1.0.1, )
 Xpand.VersionConverter    {}      {}      [2.201.1, )
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 
@@ -62,7 +68,7 @@ Aliases:
 Required: True
 Position: 0
 Default value: None
-Accept pipeline input: False
+Accept pipeline input: True (ByValue)
 Accept wildcard characters: False
 ```
 
@@ -101,7 +107,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
-### None
+### System.String
 
 ## OUTPUTS
 

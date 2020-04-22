@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # New-AssemblyResolver
 
 ## SYNOPSIS
@@ -21,7 +28,6 @@ PS C:\> $p=[Mono.Cecil.ReaderParameters]::new()
         [Mono.Cecil.AssemblyDefinition]::ReadAssembly($Path,$p)
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 
@@ -60,7 +66,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
-### None
+### System.String
 
 ## OUTPUTS
 

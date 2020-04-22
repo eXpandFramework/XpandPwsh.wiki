@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Get-XpwshHelp
 
 ## SYNOPSIS
@@ -19,7 +26,6 @@ Navigates to the online wiki page.
 PS C:\> Get-XpwshHelp Get-XpwshHelp
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 
@@ -43,7 +49,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
-### None
+### System.String
 
 ## OUTPUTS
 

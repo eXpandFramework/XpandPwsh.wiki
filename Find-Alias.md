@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Find-Alias
 
 ## SYNOPSIS
@@ -23,7 +30,7 @@ CommandType     Name                                               Version    So
 Alias           gcm -> Get-Command
 ```
 
-{{ Add example description here }}
+{Get the alias of the Get-Command CmdLet.
 
 ## PARAMETERS
 

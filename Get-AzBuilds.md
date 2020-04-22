@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Get-AzBuilds
 
 ## SYNOPSIS
@@ -7,8 +14,8 @@ Lists AzureDevOps builds.
 
 ```
 Get-AzBuilds [-Definition <String[]>] [-Result <String[]>] [-Status <String[]>] [-Reason <String[]>]
- [-Top <Int32>] [-Skip <Int32>] [-Tag <String[]>] [-Id <Int32>] [-Project <String>] [-Organization <String>]
- [-Token <String>] [<CommonParameters>]
+ [-Top <Int32>] [-Skip <Int32>] [-Tag <String[]>] [-Id <Int32>] [-BranchName <String>] [-Project <String>]
+ [-Organization <String>] [-Token <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -21,9 +28,24 @@ Lists AzureDevOps builds.
 PS C:\> $build=Get-AzBuilds -Definition DevExpress.XAF-Lab -Status completed -Result succeeded -Top 1 -Tag $dxVersion
 ```
 
-{{ Add example description here }}
+
 
 ## PARAMETERS
+
+### -BranchName
+{{ Fill BranchName Description }}
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
 
 ### -Definition
 {{ Fill Definition Description }}

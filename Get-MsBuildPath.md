@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Get-MsBuildPath
 
 ## SYNOPSIS
@@ -19,6 +26,8 @@ Returns the MSBuild path. The function uses the the `vswhere`.
 PS C:\> Get-MsBuildPath
 C:\Program Files (x86)\Microsoft Visual Studio\2017\Enterprise\MSBuild\15.0\Bin\MSBuild.exe
 ```
+
+
 
 ## PARAMETERS
 

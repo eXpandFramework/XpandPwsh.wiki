@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Compress-Files
 
 ## SYNOPSIS
@@ -20,7 +27,7 @@ Compress File and Directories.
 PS C:\> Compress-Files "$unzipDir" $zipFile
 ```
 
-{{ Add example description here }}
+
 
 ## PARAMETERS
 

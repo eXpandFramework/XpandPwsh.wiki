@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Invoke-PaketFindVersions
 
 ## SYNOPSIS
@@ -20,7 +27,6 @@ PS C:\> Invoke-PaketFindVersions Mono.Cecil
 0.11.1
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 

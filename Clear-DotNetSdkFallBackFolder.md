@@ -1,7 +1,14 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Clear-DotNetSdkFallBackFolder
 
 ## SYNOPSIS
-Clears the NugetFallbackFolder
+Clears the NugetFallbackFolders
 
 ## SYNTAX
 

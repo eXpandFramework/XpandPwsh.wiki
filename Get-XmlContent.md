@@ -1,7 +1,14 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Get-XmlContent
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Loads an XML Document respecting namespaces.
 
 ## SYNTAX
 
@@ -10,13 +17,13 @@ Get-XmlContent [-FilePath] <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+Loads an XML Document respecting namespaces.
 
 ## EXAMPLES
 
 ### Example 1
 ```powershell
-PS C:\> {{ Add example code here }}
+PS C:\> [xml]$csproj=Get-XmlContent .\Test.csproj
 ```
 
 {{ Add example description here }}

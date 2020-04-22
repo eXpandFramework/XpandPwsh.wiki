@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Invoke-Script
 
 ## SYNOPSIS
@@ -19,51 +26,20 @@ Invokes a Powershell script with retry options.
 ```powershell
 PS C:\>  invoke-script {throw "test"} -Maximum 2
 WARNING: test
-invoke-script : Error: Retrying in 1 seconds, attempt1 out of 2
-At line:1 char:1
-+ invoke-script {throw "test"} -Maximum 2
-+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-+ CategoryInfo          : NotSpecified: (:) [Write-Error], WriteErrorException
-+ FullyQualifiedErrorId : Microsoft.PowerShell.Commands.WriteErrorException,Invoke-Script
-
+Invoke-Script: Error: Retrying in 1 seconds, attempt1 out of 2
 ----------
 Exception:
 ----------
 test
-----------------
-InvokcationInfo:
-----------------
 
-MyCommand             :
-BoundParameters       : {}
-UnboundArguments      : {}
-ScriptLineNumber      : 1
-OffsetInLine          : 16
-HistoryId             : -1
-ScriptName            :
-Line                  : invoke-script {throw "test"} -Maximum 2
-PositionMessage       : At line:1 char:16
-                        + invoke-script {throw "test"} -Maximum 2
-                        +                ~~~~~~~~~~~~
-PSScriptRoot          :
-PSCommandPath         :
-InvocationName        :
-PipelineLength        : 0
-PipelinePosition      : 0
-ExpectingInput        : False
-CommandOrigin         : Internal
-DisplayScriptPosition :
-
-test
-At line:1 char:16
-+ invoke-script {throw "test"} -Maximum 2
-+                ~~~~~~~~~~~~
-+ CategoryInfo          : OperationStopped: (test:String) [], RuntimeException
-+ FullyQualifiedErrorId : test
-```
-
-{{ Add example description here }}
-
+Exception: test
+-----------
+StackTrace:
+-----------
+at <ScriptBlock>, <No file>: line 1
+at Invoke-Script<Process>, C:\Work\eXpandFramework\XpandPwsh\XpandPwsh\public\System\Invoke-Script.ps1: line 22
+at <ScriptBlock>, <No file>: line 1
+Exception: test
 ## PARAMETERS
 
 ### -Maximum

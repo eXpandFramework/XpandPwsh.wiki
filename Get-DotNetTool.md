@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Get-DotNetTool
 
 ## SYNOPSIS
@@ -23,7 +30,6 @@ Id    Version Commands
 paket 5.237.0 paket
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 

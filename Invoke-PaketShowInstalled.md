@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Invoke-PaketShowInstalled
 
 ## SYNOPSIS
@@ -33,7 +40,7 @@ DevExpress.DataAccess.UI                                   19.2.6       Main    
 DevExpress.Diagram.Core                                    19.2.6       Main         False
 ```
 
-{{ Add example description here }}
+
 
 ## PARAMETERS
 

@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Get-VersionPart
 
 ## SYNOPSIS
@@ -20,7 +27,7 @@ PS C:\> Get-VersionPart 19.2.6.7 -Part Build
 19.2.6
 ```
 
-{{ Add example description here }}
+
 
 ## PARAMETERS
 

@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Get-AzTestRuns
 
 ## SYNOPSIS
@@ -22,7 +29,6 @@ Lists AzureDevOps Test Runs.
 PS C:\> Get-AzTestRuns -buildIds $env:Build_BuildId -FailedOnly
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 

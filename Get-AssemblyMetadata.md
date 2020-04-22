@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Get-AssemblyMetadata
 
 ## SYNOPSIS
@@ -23,7 +30,7 @@ Key      Value
 Platform Core
 ```
 
-{{ Add example description here }}
+Returns all AssemblyMetatadata attributes the match the Key Platform
 
 ## PARAMETERS
 

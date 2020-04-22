@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Get-Assembly
 
 ## SYNOPSIS
@@ -19,7 +26,7 @@ Checks if ASsembly is loaded to the AppDomain.
 PS C:\> Get-Assembly $name
 ```
 
-{{ Add example description here }}
+
 
 ## PARAMETERS
 

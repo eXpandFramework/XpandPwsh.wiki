@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Invoke-PaketRemove
 
 ## SYNOPSIS
@@ -19,7 +26,6 @@ Remove a Paket dependency.
 PS C:\> Invoke-PaketRemove
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 

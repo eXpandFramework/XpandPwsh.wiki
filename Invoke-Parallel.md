@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh.Cmdlets.dll-Help.xml
+Module Name: XpandPwsh
+online version: https://go.microsoft.com/fwlink/?LinkID=2097043
+schema: 2.0.0
+---
+
 # Invoke-Parallel
 
 ## SYNOPSIS
@@ -8,7 +15,7 @@ Invokes tasks in parallel.
 ```
 Invoke-Parallel [-ActivityName <String>] [-Script] <ScriptBlock> [-VariablesToImport <String[]>]
  [-Value] <Object> [-ActivityId <Int32>] [-RetryOnError <Int32>] [-LimitConcurrency <Int32>]
- [-RetryDelay <Int32>] [-StepInterval <Int32>] [<CommonParameters>]
+ [-RetryDelay <Int32>] [-StepInterval <Int32>] [-First <Int32>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -64,6 +71,22 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -First
+Gets only the specified number of objects.
+Enter the number of objects to get.
+
+```yaml
+Type: Int32
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -LimitConcurrency
 {{ Fill LimitConcurrency Description }}
 
@@ -80,7 +103,7 @@ Accept wildcard characters: False
 ```
 
 ### -RetryDelay
-In case of error how long to wait until Retrying.
+{{ Fill RetryDelay Description }}
 
 ```yaml
 Type: Int32
@@ -95,7 +118,7 @@ Accept wildcard characters: False
 ```
 
 ### -RetryOnError
-If should retry on error.
+{{ Fill RetryOnError Description }}
 
 ```yaml
 Type: Int32
@@ -110,7 +133,7 @@ Accept wildcard characters: False
 ```
 
 ### -Script
-The script to execute in parallel
+{{ Fill Script Description }}
 
 ```yaml
 Type: ScriptBlock
@@ -125,7 +148,7 @@ Accept wildcard characters: False
 ```
 
 ### -StepInterval
-Throttling parallelism.
+{{ Fill StepInterval Description }}
 
 ```yaml
 Type: Int32
@@ -140,7 +163,7 @@ Accept wildcard characters: False
 ```
 
 ### -Value
-The input for each script executed in parallel.
+{{ Fill Value Description }}
 
 ```yaml
 Type: Object
@@ -155,7 +178,7 @@ Accept wildcard characters: False
 ```
 
 ### -VariablesToImport
-An array of variable names with the $
+{{ Fill VariablesToImport Description }}
 
 ```yaml
 Type: String[]

@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Clear-AspNetTemp
 
 ## SYNOPSIS
@@ -24,7 +31,6 @@ The World Wide Web Publishing Service service is starting.
 The World Wide Web Publishing Service service was started successfully.
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 

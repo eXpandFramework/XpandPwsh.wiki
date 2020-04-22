@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Invoke-PaketConvertFromNuget
 
 ## SYNOPSIS
@@ -19,7 +26,6 @@ Converts all projects under a folder to Paket usage instead of Nuget.
 PS C:\> Invoke-PaketConvertFromNuget
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 

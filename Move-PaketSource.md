@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Move-PaketSource
 
 ## SYNOPSIS
@@ -19,7 +26,6 @@ Replaces a Paket source in a paket.dependecy file.
 PS C:\> Move-PaketSource 0 $DXApiFeed
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 

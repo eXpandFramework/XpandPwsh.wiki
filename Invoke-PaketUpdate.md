@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Invoke-PaketUpdate
 
 ## SYNOPSIS
@@ -18,10 +25,10 @@ Run this to update your codebase to the latest versions of all dependent package
 
 ### Example 1
 ```powershell
-PS C:\> {{ Add example code here }}
+PS C:\> Invoke-PaketUpdate
 ```
 
-{{ Add example description here }}
+
 
 ## PARAMETERS
 

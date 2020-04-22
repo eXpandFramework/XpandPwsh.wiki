@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Get-XPwshCommand
 
 ## SYNOPSIS
@@ -41,7 +48,6 @@ Function        Clear-TempFolders                                  1.201.7.6  Xp
 Function        Compress-Files                                     1.201.7.6  XpandPwsh
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 

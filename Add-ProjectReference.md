@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Add-ProjectReference
 
 ## SYNOPSIS
@@ -17,10 +24,10 @@ Add assembly reference to an MSBuild project.
 
 ### Example 1
 ```powershell
-PS C:\> {{ Add example code here }}
+PS C:\> Add-ProjectReference $csproj -Include $name -HintPath $hintPath
 ```
 
-{{ Add example description here }}
+
 
 ## PARAMETERS
 

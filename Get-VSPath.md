@@ -1,7 +1,14 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Get-VSPath
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Returns Visual Studio location.
 
 ## SYNTAX
 
@@ -10,16 +17,17 @@ Get-VSPath [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+Returns Visual Studio location.
 
 ## EXAMPLES
 
 ### Example 1
 ```powershell
-PS C:\> {{ Add example code here }}
+PS C:\> get-vspath
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Preview\Common7\IDE\devenv.exe
 ```
 
-{{ Add example description here }}
+
 
 ## PARAMETERS
 

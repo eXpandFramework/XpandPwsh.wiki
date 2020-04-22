@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name:
+online version:
+schema: 2.0.0
+---
+
 # Get-PaketFiles
 
 ## SYNOPSIS

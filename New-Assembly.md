@@ -1,7 +1,14 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # New-Assembly
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Creates a new assembly.
 
 ## SYNTAX
 
@@ -18,16 +25,15 @@ New-Assembly -AssemblyName <String> -Files <String[]> [-Packages <String[]>] [-O
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+Creates a new assembly.
 
 ## EXAMPLES
 
 ### Example 1
 ```powershell
-PS C:\> {{ Add example code here }}
+PS C:\> New-Assembly -AssemblyName test.dll -Code $code -Packages $packages -OutputPath $outPath -Template classlib -Framework netcoreapp3.0
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 

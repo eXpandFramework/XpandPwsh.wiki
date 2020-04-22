@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh.Cmdlets.dll-Help.xml
+Module Name: XpandPwsh
+online version: https://go.microsoft.com/fwlink/?LinkID=2097043
+schema: 2.0.0
+---
+
 # Get-NugetPackage
 
 ## SYNOPSIS
@@ -6,7 +13,7 @@ Download and extract a NuGet package without installing it.
 ## SYNTAX
 
 ```
-Get-NugetPackage [[-Name] <String>] [[-Source] <String>] [[-OutputFolder] <String>] [-AllVersions]
+Get-NugetPackage [[-Name] <String>] [[-Source] <String[]>] [[-OutputFolder] <String>] [-AllVersions]
  [-Versions <String[]>] [-AllFiles] [-ResultType <NugetPackageResultType>] [<CommonParameters>]
 ```
 
@@ -104,7 +111,7 @@ Accept wildcard characters: False
 {{ Fill Source Description }}
 
 ```yaml
-Type: String
+Type: String[]
 Parameter Sets: (All)
 Aliases:
 
@@ -139,8 +146,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## OUTPUTS
 
-### XpandPwsh.Cmdlets.Nuget.GetNugetPackage.INugetPackageAssembly
-
+### System.Object
 ## NOTES
 
 ## RELATED LINKS

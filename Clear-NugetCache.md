@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Clear-NugetCache
 
 ## SYNOPSIS
@@ -6,7 +13,7 @@ Clears all local nuget caches.
 ## SYNTAX
 
 ```
-Clear-NugetCache [-Filter <String>] [-SkipVersionConverter] [-Recurse] [<CommonParameters>]
+Clear-NugetCache [[-Filter] <String[]>] [-SkipVersionConverter] [-Recurse] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -25,13 +32,13 @@ PS C:\> {{ Clear-NugetCache }}
 {{ Fill Filter Description }}
 
 ```yaml
-Type: String
+Type: String[]
 Parameter Sets: (All)
 Aliases:
-Accepted values: XpandPackages
+Accepted values: XpandPackages, DevExpress
 
 Required: False
-Position: Named
+Position: 0
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -77,7 +84,6 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## OUTPUTS
 
 ### System.Object
-
 ## NOTES
 
 ## RELATED LINKS

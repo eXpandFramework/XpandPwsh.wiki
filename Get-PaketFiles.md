@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Get-PaketFiles
 
 ## SYNOPSIS
@@ -19,7 +26,6 @@ Lists Paket files.
 PS C:\> $paketFile = (Get-PaketFiles -Strict).DepsFile
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 

@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Get-XpandPwshDirectoryName
 
 ## SYNOPSIS
@@ -20,7 +27,6 @@ PS C:\> Get-XpandPwshDirectoryName
 C:\Work\eXpandFramework\XpandPwsh\XpandPwsh
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 

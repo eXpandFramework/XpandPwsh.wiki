@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Get-PackageReference
 
 ## SYNOPSIS
@@ -6,7 +13,7 @@ Lists MSBuild project PackageRefence.
 ## SYNTAX
 
 ```
-Get-PackageReference [[-Path] <String>] [-PrivateAssets] [<CommonParameters>]
+Get-PackageReference [-Path] <FileInfo> [-PrivateAssets] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -19,7 +26,7 @@ Lists MSBuild project PackageRefence.
 PS C:\> Get-PackageReference $projectPath
 ```
 
-{{ Add example description here }}
+
 
 ## PARAMETERS
 
@@ -27,14 +34,14 @@ PS C:\> Get-PackageReference $projectPath
 {{ Fill Path Description }}
 
 ```yaml
-Type: String
+Type: FileInfo
 Parameter Sets: (All)
 Aliases:
 
-Required: False
+Required: True
 Position: 0
 Default value: None
-Accept pipeline input: False
+Accept pipeline input: True (ByValue)
 Accept wildcard characters: False
 ```
 
@@ -58,7 +65,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
-### None
+### System.IO.FileInfo
 
 ## OUTPUTS
 

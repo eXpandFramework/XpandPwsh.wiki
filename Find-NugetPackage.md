@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Find-NugetPackage
 
 ## SYNOPSIS
@@ -43,7 +50,7 @@ Xpand.Extensions.XAF                         2.201.2
 Xpand.XAF.Win.All                            2.201.23
 ```
 
-{{ Add example description here }}
+
 
 ## PARAMETERS
 

@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version:
+schema: 2.0.0
+---
+
 # Get-DotNetVersion
 
 ## SYNOPSIS
@@ -28,7 +35,6 @@ Full        4.8.03761      528049  4.8
 Client      4.0.0.0
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 
