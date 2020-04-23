@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version: http://jdhitsolutions.com/blog/powershell/3462/friday-fun-out-conditionalcolor/
+schema: 2.0.0
+---
+
 # Switch-DevExpress
 
 ## SYNOPSIS
@@ -6,7 +13,7 @@ Switch csproj DevExpress references to Nuget packages
 ## SYNTAX
 
 ```
-Switch-DevExpress [[-dxNugetPackagesPath] <String[]>] [-sourcePath] <String> [<CommonParameters>]
+Switch-DevExpress [-sourcePath] <String> [-PackageSource] <String> [-SkipPackageDownload] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -21,16 +28,31 @@ PS C:\> Switch-DevExpress -dxNugetPackagesPath "C:\Program Files (x86)\DevExpres
 
 ## PARAMETERS
 
-### -dxNugetPackagesPath
-{{ Fill dxNugetPackagesPath Description }}
+### -PackageSource
+{{ Fill PackageSource Description }}
 
 ```yaml
-Type: String[]
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: True
+Position: 1
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -SkipPackageDownload
+{{ Fill SkipPackageDownload Description }}
+
+```yaml
+Type: SwitchParameter
 Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 0
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -45,7 +67,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 1
+Position: 0
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

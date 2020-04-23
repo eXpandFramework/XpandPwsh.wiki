@@ -1,7 +1,14 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version: http://jdhitsolutions.com/blog/powershell/3462/friday-fun-out-conditionalcolor/
+schema: 2.0.0
+---
+
 # Set-VsoVariable
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Set an AzureDevOps variable.
 
 ## SYNTAX
 
@@ -10,16 +17,15 @@ Set-VsoVariable [-Name] <String> [[-Value] <Object>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+Set an AzureDevOps variable.
 
 ## EXAMPLES
 
 ### Example 1
 ```powershell
-PS C:\> {{ Add example code here }}
+PS C:\> Set-VsoVariable build.updatebuildnumber $version
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 

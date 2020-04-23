@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version: http://jdhitsolutions.com/blog/powershell/3462/friday-fun-out-conditionalcolor/
+schema: 2.0.0
+---
+
 # Update-Version
 
 ## SYNOPSIS
@@ -6,7 +13,7 @@ Update version parts.
 ## SYNTAX
 
 ```
-Update-Version [-Version] <String> [-Build] [-Revision] [<CommonParameters>]
+Update-Version [-Version] <String> [-Minor] [-Build] [-Revision] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -26,12 +33,27 @@ PS C:\> [xml]$nuspec = Get-Content $_.FullName
         $nuspec.Save($_.FullName)
 ```
 
-{{ Add example description here }}
+
 
 ## PARAMETERS
 
 ### -Build
 {{ Fill Build Description }}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Minor
+{{ Fill Minor Description }}
 
 ```yaml
 Type: SwitchParameter

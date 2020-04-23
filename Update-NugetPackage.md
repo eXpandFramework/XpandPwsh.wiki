@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version: http://jdhitsolutions.com/blog/powershell/3462/friday-fun-out-conditionalcolor/
+schema: 2.0.0
+---
+
 # Update-NugetPackage
 
 ## SYNOPSIS
@@ -7,14 +14,14 @@ Update VS project NuGet packages to their latest version found from all register
 
 ### SourcePath
 ```
-Update-NugetPackage [-SourcePath <String>] [-RepositoryPath <String>] [-Filter <String>]
- [-ExcludeFilter <String>] [-sources <String>] [<CommonParameters>]
+Update-NugetPackage [-SourcePath <String>] [-Filter <String>] [-ExcludeFilter <String>] [-Source <String[]>]
+ [<CommonParameters>]
 ```
 
 ### projects
 ```
-Update-NugetPackage [-projects <FileInfo[]>] [-RepositoryPath <String>] [-Filter <String>]
- [-ExcludeFilter <String>] [-sources <String>] [<CommonParameters>]
+Update-NugetPackage [-projects <FileInfo[]>] [-Filter <String>] [-ExcludeFilter <String>] [-Source <String[]>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -61,11 +68,11 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -RepositoryPath
-{{ Fill RepositoryPath Description }}
+### -Source
+{{ Fill Source Description }}
 
 ```yaml
-Type: String
+Type: String[]
 Parameter Sets: (All)
 Aliases:
 
@@ -97,21 +104,6 @@ Accept wildcard characters: False
 ```yaml
 Type: FileInfo[]
 Parameter Sets: projects
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -sources
-{{ Fill sources Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
 Aliases:
 
 Required: False

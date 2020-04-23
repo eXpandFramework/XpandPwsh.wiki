@@ -1,7 +1,14 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version: http://jdhitsolutions.com/blog/powershell/3462/friday-fun-out-conditionalcolor/
+schema: 2.0.0
+---
+
 # Use-MonoCecil
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Loads the Mono.Cecil assembly.
 
 ## SYNTAX
 
@@ -10,16 +17,15 @@ Use-MonoCecil [[-OutputFolder] <String>] [-All] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+Loads the Mono.Cecil assembly.
 
 ## EXAMPLES
 
 ### Example 1
 ```powershell
-PS C:\> {{ Add example code here }}
+PS C:\> Use-MonoCecil
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 

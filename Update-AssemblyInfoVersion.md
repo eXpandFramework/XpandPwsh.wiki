@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version: http://jdhitsolutions.com/blog/powershell/3462/friday-fun-out-conditionalcolor/
+schema: 2.0.0
+---
+
 # Update-AssemblyInfoVersion
 
 ## SYNOPSIS
@@ -6,7 +13,7 @@ Updates the AssemblyInfo.cs version
 ## SYNTAX
 
 ```
-Update-AssemblyInfoVersion [-version] <Object> [[-path] <Object>] [<CommonParameters>]
+Update-AssemblyInfoVersion [-version] <Object> [[-path] <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -27,14 +34,14 @@ Updates the version found in the file.
 {{ Fill path Description }}
 
 ```yaml
-Type: Object
+Type: String
 Parameter Sets: (All)
 Aliases:
 
 Required: False
 Position: 1
 Default value: None
-Accept pipeline input: False
+Accept pipeline input: True (ByValue)
 Accept wildcard characters: False
 ```
 
@@ -58,7 +65,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
-### None
+### System.String
 
 ## OUTPUTS
 

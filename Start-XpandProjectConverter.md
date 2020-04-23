@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version: http://jdhitsolutions.com/blog/powershell/3462/friday-fun-out-conditionalcolor/
+schema: 2.0.0
+---
+
 # Start-XpandProjectConverter
 
 ## SYNOPSIS
@@ -6,11 +13,12 @@ Updates DevExpress version in all projects inside a folder, treats *.proj, *.con
 ## SYNTAX
 
 ```
-Start-XpandProjectConverter [-version <String>] [-Packagepath <String>] [-Path <String>]
- [-ProjectType <String>] [-SkipInstall] [<CommonParameters>]
+Start-XpandProjectConverter [-version <String>] [-Path <String>] [-ProjectType <String>] [-SkipInstall]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
+{{ Fill in the Description }}
 
 ## EXAMPLES
 
@@ -19,22 +27,8 @@ Start-XpandProjectConverter [-version <String>] [-Packagepath <String>] [-Path <
 PS C:\> Start-XpandProjectConverter -version 19.2.6 -Path .
 ```
 
+
 ## PARAMETERS
-
-### -Packagepath
-{{ Fill Packagepath Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
 
 ### -Path
 {{ Fill Path Description }}

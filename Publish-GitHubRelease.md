@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh.Cmdlets.dll-Help.xml
+Module Name: XpandPwsh
+online version: https://go.microsoft.com/fwlink/?LinkID=2097043
+schema: 2.0.0
+---
+
 # Publish-GitHubRelease
 
 ## SYNOPSIS
@@ -8,13 +15,14 @@ Publish a release for a Github repository.
 ### Owner
 ```
 Publish-GitHubRelease -Repository <String> -ReleaseName <String> [-ReleaseNotes <String>] [-Files <String[]>]
- [-Draft] -Owner <String> -Organization <String> -Pass <String> [-WhatIf] [-Confirm] [<CommonParameters>]
+ [-Prerelease] [-Draft] -Owner <String> -Organization <String> -Pass <String> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Token
 ```
 Publish-GitHubRelease -Repository <String> -ReleaseName <String> [-ReleaseNotes <String>] [-Files <String[]>]
- [-Draft] -Organization <String> -Token <String> [-WhatIf] [-Confirm] [<CommonParameters>]
+ [-Prerelease] [-Draft] -Organization <String> -Token <String> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -33,8 +41,6 @@ PS C:\> $publishArgs = (@{
 }+$cred)
 Publish-GitHubRelease @publishArgs
 ```
-
-The above example is taken from the eXpandFramework GitHub-Release pipeline. https://github.com/eXpandFramework/Azure-Tasks/blob/dd68f11ed64ee9e47ed85050b5ab8e2bc74c2287/Scripts/Xpand-GitHub-Release.ps1#L97-L105
 
 ## PARAMETERS
 
@@ -122,6 +128,21 @@ Parameter Sets: Owner
 Aliases:
 
 Required: True
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Prerelease
+{{ Fill Prerelease Description }}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
 Position: Named
 Default value: None
 Accept pipeline input: False

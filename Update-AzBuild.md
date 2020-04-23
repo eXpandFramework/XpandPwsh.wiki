@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version: http://jdhitsolutions.com/blog/powershell/3462/friday-fun-out-conditionalcolor/
+schema: 2.0.0
+---
+
 # Update-AzBuild
 
 ## SYNOPSIS
@@ -21,7 +28,7 @@ Update an AzureDevops build.}
 PS C:\> Update-Azbuild -id 1000 -BuildNumber test
 ```
 
-{{ Add example description here }}
+
 
 ## PARAMETERS
 

@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version: http://jdhitsolutions.com/blog/powershell/3462/friday-fun-out-conditionalcolor/
+schema: 2.0.0
+---
+
 # Submit-GitStage
 
 ## SYNOPSIS
@@ -19,7 +26,6 @@ Stage all Git unstaged files.
 PS C:\> Sumbit-GitStage
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 

@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version: http://jdhitsolutions.com/blog/powershell/3462/friday-fun-out-conditionalcolor/
+schema: 2.0.0
+---
+
 # Push-GitSSH
 
 ## SYNOPSIS
@@ -20,7 +27,6 @@ Push to a remote a Git repository using SSH.
 PS C:\> Push-GitSSH -AddAll -Message $newVersion -Force
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 

@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh.Cmdlets.dll-Help.xml
+Module Name: XpandPwsh
+online version: https://go.microsoft.com/fwlink/?LinkID=2097043
+schema: 2.0.0
+---
+
 # Update-GitHubIssue
 
 ## SYNOPSIS
@@ -29,7 +36,7 @@ Update a GitHub issue. Parts that can be updated are the state, labels, mileston
 PS C:\> Get-GitHubIssue|Update-GitHubIssue -Repository eXpand -Labels "Standalone_XAF_Modules"
 ```
 
-{{ Add example description here }}
+
 
 ## PARAMETERS
 

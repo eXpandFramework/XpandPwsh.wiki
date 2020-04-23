@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version: http://jdhitsolutions.com/blog/powershell/3462/friday-fun-out-conditionalcolor/
+schema: 2.0.0
+---
+
 # Update-OutputPath
 
 ## SYNOPSIS
@@ -6,7 +13,7 @@ Updates VS project output path.
 ## SYNTAX
 
 ```
-Update-OutputPath [-CSProj] <XmlDocument> [-ProjectPath] <String> [-OutputPath] <String> [<CommonParameters>]
+Update-OutputPath [-ProjectPath] <FileInfo> [-OutputPath] <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -20,22 +27,8 @@ PS C:\> [xml]$projXml = Get-Content $fileName
         Update-OutputPath $projXml $fileName "$rootLocation\bin\"
 ```
 
+
 ## PARAMETERS
-
-### -CSProj
-{{ Fill CSProj Description }}
-
-```yaml
-Type: XmlDocument
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: 0
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
 
 ### -OutputPath
 {{ Fill OutputPath Description }}
@@ -46,7 +39,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 2
+Position: 1
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -56,12 +49,12 @@ Accept wildcard characters: False
 {{ Fill ProjectPath Description }}
 
 ```yaml
-Type: String
+Type: FileInfo
 Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 1
+Position: 0
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

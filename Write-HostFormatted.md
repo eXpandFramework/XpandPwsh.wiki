@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version: http://jdhitsolutions.com/blog/powershell/3462/friday-fun-out-conditionalcolor/
+schema: 2.0.0
+---
+
 # Write-HostFormatted
 
 ## SYNOPSIS
@@ -7,7 +14,8 @@ Text formatting.
 
 ```
 Write-HostFormatted [[-Object] <Object>] [-ForegroundColor <ConsoleColor>] [-BackgroundColor <ConsoleColor>]
- [-Style <String[]>] [-NoNewline] [-Section] [-AnsiColors] [-Indent <Int32>] [<CommonParameters>]
+ [-Style <String[]>] [-NoNewline] [-Section] [-AnsiColors] [-Indent <Int32>] [-Stream <String>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -23,7 +31,7 @@ formatting.
 -----------
 ```
 
-{{ Add example description here }}
+
 
 ## PARAMETERS
 
@@ -126,6 +134,22 @@ Accept wildcard characters: False
 Type: SwitchParameter
 Parameter Sets: (All)
 Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Stream
+{{ Fill Stream Description }}
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+Accepted values: Output, Verbose
 
 Required: False
 Position: Named

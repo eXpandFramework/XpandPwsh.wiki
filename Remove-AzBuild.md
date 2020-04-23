@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version: http://jdhitsolutions.com/blog/powershell/3462/friday-fun-out-conditionalcolor/
+schema: 2.0.0
+---
+
 # Remove-AzBuild
 
 ## SYNOPSIS
@@ -27,7 +34,7 @@ Deletes an AzureDevOps build.
 PS C:\> Get-AzBuilds -Definition DevExpress.XAF-Lab -Status inProgress|Remove-AzBuild
 ```
 
-{{ Add example description here }}
+Remove all in progress builds from the DevExpress.XAF-Lab definition.
 
 ## PARAMETERS
 

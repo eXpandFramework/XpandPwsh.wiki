@@ -1,7 +1,14 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version: http://jdhitsolutions.com/blog/powershell/3462/friday-fun-out-conditionalcolor/
+schema: 2.0.0
+---
+
 # Remove-AzBuildInProgress
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Remove AzureDevOps in-progress builds.
 
 ## SYNTAX
 
@@ -11,16 +18,16 @@ Remove-AzBuildInProgress [-Id] <Int32> [[-Project] <String>] [[-Organization] <S
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+Remove AzureDevOps in-progress builds.
 
 ## EXAMPLES
 
 ### Example 1
 ```powershell
-PS C:\> {{ Add example code here }}
+PS C:\> Remove-AzBuildInProgress -id 3456
 ```
 
-{{ Add example description here }}
+
 
 ## PARAMETERS
 

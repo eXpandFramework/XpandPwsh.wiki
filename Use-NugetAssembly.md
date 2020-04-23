@@ -1,3 +1,10 @@
+---
+external help file: XpandPwsh-help.xml
+Module Name: XpandPwsh
+online version: http://jdhitsolutions.com/blog/powershell/3462/friday-fun-out-conditionalcolor/
+schema: 2.0.0
+---
+
 # Use-NugetAssembly
 
 ## SYNOPSIS
@@ -6,8 +13,8 @@
 ## SYNTAX
 
 ```
-Use-NugetAssembly [[-packageName] <String>] [[-framework] <String>] [[-OutputFolder] <String>]
- [[-Source] <String>] [<CommonParameters>]
+Use-NugetAssembly [[-packageName] <String>] [[-Framework] <String[]>] [[-OutputFolder] <String>]
+ [[-Source] <String>] [[-Version] <Version>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -23,6 +30,22 @@ PS C:\> {{ Add example code here }}
 {{ Add example description here }}
 
 ## PARAMETERS
+
+### -Framework
+{{ Fill Framework Description }}
+
+```yaml
+Type: String[]
+Parameter Sets: (All)
+Aliases:
+Accepted values: NETFramework, NETStandard, NETCoreApp
+
+Required: False
+Position: 1
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
 
 ### -OutputFolder
 {{ Fill OutputFolder Description }}
@@ -54,16 +77,16 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -framework
-{{ Fill framework Description }}
+### -Version
+{{ Fill Version Description }}
 
 ```yaml
-Type: String
+Type: Version
 Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 1
+Position: 4
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
