@@ -27,7 +27,6 @@ Filter out warnings for a PackageReference.
 PS C:\> Add-PackageReferenceNoWarning $project $noWarn $packageFilter
 ```
 
-{{ Add example description here }}
 
 ## PARAMETERS
 
