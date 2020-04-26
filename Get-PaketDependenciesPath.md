@@ -26,14 +26,14 @@ Finds the paket.dependecies location searching recursively upwards.
 PS C:\> Get-PaketDependenciesPath
 
 
-    Directory: C:\Users\Tolis\AppData\Local\Temp\DevExpress.XAF\DevExpress.XAF
+    Directory: C:\\DevExpress.XAF
 
 Mode                 LastWriteTime         Length Name
 ----                 -------------         ------ ----
 -a---           4/21/2020  2:50 PM           1370 paket.dependencies
 ```
 
-{{ Add example description here }}
+Return the Paket dependencies file location.
 
 ## PARAMETERS
 

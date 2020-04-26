@@ -36,7 +36,7 @@ Major  Minor  Build  Revision
 2      201    14     0
 ```
 
-{{ Add example description here }}
+Get the version of the Reactive assembly.
 
 ## PARAMETERS
 

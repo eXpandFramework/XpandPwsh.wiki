@@ -33,7 +33,7 @@ PS C:\> Get-AssemblyPublicKeyToken .\Xpand.XAF.Modules.Reactive.dll
 c52ffed5d5ff0958
 ```
 
-
+Get the PublicKeyToken of the Reactive assembly.
 
 ## PARAMETERS
 

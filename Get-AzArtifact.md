@@ -34,7 +34,7 @@ Download AzureDevOps Build artifacts.
 PS C:\> Get-AzArtifact -BuildId $build.id -Outpath $Root
 ```
 
-
+Download all artifacts from `$build.id` into the `$Root` path.
 
 ## PARAMETERS
 

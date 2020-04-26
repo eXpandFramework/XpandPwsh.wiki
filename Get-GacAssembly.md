@@ -33,7 +33,7 @@ Returns Glocal Assembly Cache Assemblies.
 PS C:\> Get-GacAssembly
 ```
 
-
+List all assemblies in the GAC
 
 ## PARAMETERS
 

@@ -34,7 +34,7 @@ Adds Assembly binding redirects for a list of packages.
 PS C:\> Get-XpandPackages| Add-AssemblyBindingRedirect -PublicToken (Get-XpandPublicKeyToken)
 ```
 
-
+Get all Xpand Nuget Packages and add binding redirects to the config found in c:\
 ## PARAMETERS
 
 ### -Assembly

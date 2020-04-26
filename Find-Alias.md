@@ -30,7 +30,7 @@ CommandType     Name                                               Version    So
 Alias           gcm -> Get-Command
 ```
 
-{Get the alias of the Get-Command CmdLet.
+Finds the alias of the `Get-Command` Cmdlet.`
 
 ## PARAMETERS
 

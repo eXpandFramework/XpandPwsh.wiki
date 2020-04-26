@@ -27,7 +27,7 @@ PS C:\> ([xml](Get-Content .\Xpand.XAF.Modules.AutoCommit.csproj))|Get-ProjectTa
 461
 ```
 
-
+Output the target framework of the AutoCommit project.
 
 ## PARAMETERS
 

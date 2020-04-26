@@ -33,7 +33,7 @@ Mode                 LastWriteTime         Length Name
 d----           4/20/2020  6:39 PM                DevExpress.XAF
 ```
 
-
+Returns the git root  of the `C:\Work\eXpandFramework\DevExpress.XAF\bin`
 
 ## PARAMETERS
 

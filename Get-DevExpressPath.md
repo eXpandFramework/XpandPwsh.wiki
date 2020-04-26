@@ -30,6 +30,7 @@ Name Directory
 19.2 C:\Program Files (x86)\DevExpress 19.2\Components\
 ```
 
+Get all DevExpress installation paths.
 
 ## PARAMETERS
 

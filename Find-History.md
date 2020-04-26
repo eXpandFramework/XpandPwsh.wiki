@@ -44,7 +44,7 @@ Find-Alias bx
 ```
 
 
-
+Find all previous calls to the `Find-Alias` cmdlet.
 ## PARAMETERS
 
 ### -Text

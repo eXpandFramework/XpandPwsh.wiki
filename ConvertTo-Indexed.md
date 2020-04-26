@@ -31,7 +31,7 @@ Index Value
     1 b
 ```
 
-
+Indexes the the pipeline `"a","b"`
 
 ## PARAMETERS
 

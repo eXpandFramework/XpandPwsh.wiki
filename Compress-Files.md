@@ -27,7 +27,7 @@ Compress File and Directories.
 PS C:\> Compress-Files "$unzipDir" $zipFile
 ```
 
-
+Compress all files from the `$unzipDir` folder into the `$zipfile`
 
 ## PARAMETERS
 

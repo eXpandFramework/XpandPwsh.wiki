@@ -24,10 +24,10 @@ Tag an AzureDevOps Build.
 
 ### Example 1
 ```powershell
-PS C:\> Add-AzBuildTag -Tag $tag -Id $id
+PS C:\> Add-AzBuildTag -Tag 19.2.7 -Id 5223
 ```
 
-{{ Add example description here }}
+Add a 19.2.7 tag to the 5223 build.
 
 ## PARAMETERS
 

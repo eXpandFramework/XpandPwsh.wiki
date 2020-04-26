@@ -31,8 +31,7 @@ Adds PackageReference to an MSBuild project.
 ```powershell
 PS C:\> $Packages|Add-PackageReference -source $Source
 ```
-
-{{ Add example description here }}
+Add all packages from the `$Packages` collection as a package reference to the MSBuild project found in path by querying the $Source.
 
 ## PARAMETERS
 

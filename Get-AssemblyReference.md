@@ -41,7 +41,7 @@ Xpand.Extensions.XAF        2.201.2.0 Xpand.Extensions.XAF, Version=2.201.2.0, C
 System.Windows.Forms        4.0.0.0   System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyT
 ```
 
-
+Get the assembly references of the Reactive assembly.
 
 ## PARAMETERS
 

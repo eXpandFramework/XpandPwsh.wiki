@@ -32,7 +32,7 @@ PS C:\> [hashtable]$dxNugetPackagesPath = $dxPath | ForEach-Object {
         }|ConvertTo-Dictionary -KeyPropertyName name -ValueSelector {$_.Path}
 ```
 
-
+Convert a collection of paths into a dictionary with key the directory name and value the path.
 
 ## PARAMETERS
 

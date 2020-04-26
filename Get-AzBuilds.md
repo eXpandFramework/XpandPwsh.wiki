@@ -28,7 +28,7 @@ Lists AzureDevOps builds.
 PS C:\> $build=Get-AzBuilds -Definition DevExpress.XAF-Lab -Status completed -Result succeeded -Top 1 -Tag $dxVersion
 ```
 
-
+Get the first successful completed builds of DevExpress.XAF-Lab definition.
 
 ## PARAMETERS
 

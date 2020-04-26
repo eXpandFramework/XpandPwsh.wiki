@@ -26,7 +26,7 @@ Checks if ASsembly is loaded to the AppDomain.
 PS C:\> Get-Assembly $name
 ```
 
-
+Checks if the #name assembly is loaded.
 
 ## PARAMETERS
 

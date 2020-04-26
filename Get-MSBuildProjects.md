@@ -40,7 +40,7 @@ Mode                 LastWriteTime         Length Name
 -a---           4/21/2020  2:50 PM            815 Xpand.Extensions.Mono.Cecil.csproj
 ```
 
-
+List all MSBuild projects under c:\
 
 ## PARAMETERS
 

@@ -26,7 +26,7 @@ Lists MSBuild project PackageRefence.
 PS C:\> Get-PackageReference $projectPath
 ```
 
-
+List all package references to all projects under c:\
 
 ## PARAMETERS
 

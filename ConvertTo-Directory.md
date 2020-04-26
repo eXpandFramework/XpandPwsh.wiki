@@ -26,6 +26,7 @@ Convert path to directory.
 PS C:\> $Path = ConvertTo-Directory $Path
 ```
 
+Convert a path from various formats into a `DirectoryInfo` object.
 
 ## PARAMETERS
 

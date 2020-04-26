@@ -27,6 +27,7 @@ The CmdLet will install Az module if not found and will use the Connect-AzAccoun
 PS C:\> Connect-Az $secret $azureAplicationId $azureTenantId
 ```
 
+Connect to Azure API using a `$secret` and `#azureApplicationId` and the `$azureTenantId`
 ## PARAMETERS
 
 ### -ApplicationSecret

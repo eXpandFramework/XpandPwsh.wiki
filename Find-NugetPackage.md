@@ -50,7 +50,7 @@ Xpand.Extensions.XAF                         2.201.2
 Xpand.XAF.Win.All                            2.201.23
 ```
 
-
+Find in Nuget.org all xaf.modules.
 
 ## PARAMETERS
 

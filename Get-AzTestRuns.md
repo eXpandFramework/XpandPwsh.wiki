@@ -26,9 +26,10 @@ Lists AzureDevOps Test Runs.
 
 ### Example 1
 ```powershell
-PS C:\> Get-AzTestRuns -buildIds $env:Build_BuildId -FailedOnly
+PS C:\> Get-AzTestRuns -buildIds 1,2 -FailedOnly
 ```
 
+Get all failed runs of build 1,2.
 
 ## PARAMETERS
 

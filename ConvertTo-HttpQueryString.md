@@ -38,7 +38,7 @@ PS C:\> if (!$Id){
         Invoke-AzureRestMethod $resource @cred
 ```
 
-
+Converts a hashtable into a query string and performs a web request.
 ## PARAMETERS
 
 ### -Values

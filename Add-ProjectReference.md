@@ -27,7 +27,7 @@ Add assembly reference to an MSBuild project.
 PS C:\> Add-ProjectReference $csproj -Include $name -HintPath $hintPath
 ```
 
-
+Add a project reference element to $csproj XmlDocument providing the $name and $hintPath
 
 ## PARAMETERS
 

@@ -27,7 +27,7 @@ PS C:\> ConvertTo-PackageSourceLocation Nuget
 https://api.nuget.org/v3/index.json
 ```
 
-
+Output the location of the local package source with the name `Nuget`
 
 ## PARAMETERS
 

@@ -35,7 +35,7 @@ visibility     : public
 lastUpdateTime : 10/5/2018 8:48:51 AM
 ```
 
-{{ Add example description here }}
+Get all Projects of the current logon account.
 
 ## PARAMETERS
 

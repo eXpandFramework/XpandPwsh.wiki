@@ -30,7 +30,7 @@ Name               Email
 Apostolis Bekiaris
 ```
 
-{{ Add example description here }}
+Get the Global Git User
 
 ## PARAMETERS
 

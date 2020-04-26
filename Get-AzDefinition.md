@@ -27,7 +27,7 @@ Lists AzureDevOps definitions
 PS C:\> Get-AzDefinition
 ```
 
-
+Get all definitions of the logon account.
 
 ## PARAMETERS
 

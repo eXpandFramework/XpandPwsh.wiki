@@ -26,6 +26,8 @@ Clears "C:\Windows\Temp\*", "C:\Windows\Prefetch\*", "C:\Documents and Settings\
 PS C:\> Clear-TempFolders
 ```
 
+Clears "C:\Windows\Temp\*", "C:\Windows\Prefetch\*", "C:\Documents and Settings\*\Local Settings\temp\*", "C:\Users\*\Appdata\Local\Temp\*"
+
 ## PARAMETERS
 
 ### -tempfolders

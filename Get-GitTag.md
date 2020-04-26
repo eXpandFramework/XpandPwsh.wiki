@@ -33,7 +33,7 @@ b0204232b368c233085c44aa4e1619e75f7e1d71 2.201.2.2
 b0204232b368c233085c44aa4e1619e75f7e1d71 2.201.2.3
 ```
 
-
+Get the tags of the repository in path.
 
 ## PARAMETERS
 

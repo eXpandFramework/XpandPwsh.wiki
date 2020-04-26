@@ -26,6 +26,7 @@ Filtered git stage.
 PS C:\> Add-GitDiff "*AssemblyInfo.cs","*paket.*","*.aspx","*.config","*.csproj","warning: LF will be replaced by*","*.nuspec"
 ```
 
+Stage all changes to all files that do not match `"*AssemblyInfo.cs","*paket.*","*.aspx","*.config","*.csproj","warning: LF will be replaced by*","*.nuspec"`
 
 ## PARAMETERS
 

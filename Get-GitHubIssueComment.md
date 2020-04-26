@@ -37,6 +37,7 @@ PS C:\>  $iArgs = @{
 Get-GitHubIssue @iArgs|Get-GitHubComment @iArgs
 ```
 
+List all comments of the piped-in issues.
 ## PARAMETERS
 
 ### -Issue

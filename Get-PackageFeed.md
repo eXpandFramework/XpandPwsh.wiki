@@ -27,7 +27,7 @@ PS C:\> Get-PackageFeed -Nuget
 https://api.nuget.org/v3/index.json
 ```
 
-
+Output the Nuget.org feed.
 
 ## PARAMETERS
 

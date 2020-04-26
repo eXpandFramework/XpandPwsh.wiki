@@ -26,7 +26,7 @@ Throws if $lastExitCode is not zero.
 PS C:\> Approve-LastExitCode
 ```
 
-
+Check and approve the LastExitCode of the last external application execution.
 ## PARAMETERS
 
 ### CommonParameters

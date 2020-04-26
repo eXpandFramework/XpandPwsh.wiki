@@ -35,6 +35,7 @@ DevExpress.ExpressApp.Xpo             18.2.5  DevExpress.ExpressApp.Xpo.v18.2
 DevExpress.RichEdit.Export            18.2.5  DevExpress.RichEdit.v18.2.Export
 ```
 
+Get details of the xpo DevExpress Nugets for 18.2.4
 ## PARAMETERS
 
 ### -version

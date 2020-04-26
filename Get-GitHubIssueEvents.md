@@ -43,7 +43,7 @@ $iArgs = @{
 Get-GitHubIssueEvents @iArgs -IssueNumber $issueNumner 
 ```
 
-
+List all events of the `$issueNumber`
 
 ## PARAMETERS
 

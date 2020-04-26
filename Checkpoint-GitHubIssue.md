@@ -8,7 +8,7 @@ schema: 2.0.0
 # Checkpoint-GitHubIssue
 
 ## SYNOPSIS
-Adds unique comments to a GitHub issue containing templated info from related commits.
+Adds unique comments to a GitHub issue containing template info from related commits.
 
 ## SYNTAX
 
@@ -36,9 +36,8 @@ $msg = "The repository includes commit {Commits} that relate to this issue."
 Checkpoint-GithubIssue -CommitIssues $commitIssues -Message $msg @cred
 ```
 
-Similar code is used in Azure pipelines of the eXpandFramework for notifying an issued about related changes (nightly) in another branch or repository. 
+Notifying an issue about related changes (nightly) in another branch or repository. 
 
-https://github.com/eXpandFramework/Azure-Tasks/blob/dd68f11ed64ee9e47ed85050b5ab8e2bc74c2287/Scripts/Checkpoint-GitHubIssue.ps1#L33
 
 ![image](https://user-images.githubusercontent.com/159464/57934373-43ee6500-78c8-11e9-8bcf-e7649deef6d7.png)
 

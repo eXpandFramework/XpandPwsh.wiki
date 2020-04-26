@@ -30,7 +30,7 @@ test
 ----
 ```
 
-
+Frame the `test` text with dashes.
 
 ## PARAMETERS
 

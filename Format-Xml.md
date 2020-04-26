@@ -38,6 +38,7 @@ Runs an XmlDocument through an auto-indenting XmlWriter
 C:\PS>Format-Xml $xml
 ```
 
+Formats the contents of Data.xml
 ### EXAMPLE 2
 ```
 get-content Data.xml | Format-Xml

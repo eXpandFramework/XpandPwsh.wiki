@@ -34,7 +34,7 @@ Performance:
  - Runtime: 1 second
 ```
 
-
+Find all projects with Paket references of Enums.Net.
 
 ## PARAMETERS
 

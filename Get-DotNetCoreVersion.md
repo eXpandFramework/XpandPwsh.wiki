@@ -34,6 +34,7 @@ Name                   Version                Path
 2.2.102                2.2.102                C:\Program Files\dotnet\sdk
 ```
 
+List detail info about the installed SDK.
 ## PARAMETERS
 
 ### -Type

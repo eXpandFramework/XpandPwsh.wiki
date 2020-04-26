@@ -27,7 +27,7 @@ PS C:\> Get-MsBuildPath
 C:\Program Files (x86)\Microsoft Visual Studio\2017\Enterprise\MSBuild\15.0\Bin\MSBuild.exe
 ```
 
-
+Output the path of the latest VS version installed.
 
 ## PARAMETERS
 

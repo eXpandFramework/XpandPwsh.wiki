@@ -33,6 +33,7 @@ Major  Minor  Build  Revision
 18     2      11     0
 ```
 
+Get the top 3 latest minor version of the `DXFeed`
 
 
 ## PARAMETERS

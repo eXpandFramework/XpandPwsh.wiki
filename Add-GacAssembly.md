@@ -34,7 +34,7 @@ Install assembly into the Global Assembly Cache.
 PS C:\> Add-GacAssembly -Path c:\work\Xpand.XAF.Modules.Reactive.dll
 ```
 
-{{ Add example description here }}
+Publish the c:\work\Xpand.XAF.Modules.Reactive.dll to the GAC.
 
 ## PARAMETERS
 

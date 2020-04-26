@@ -31,6 +31,7 @@ https://xpandnugetserver.azurewebsites.net/nuget
 C:\Work\eXpandFramework\Packages\bin\nupkg
 ```
 
+Lists the locations of all Nuget package sources in the machine.
 ## PARAMETERS
 
 ### -AllTypes
