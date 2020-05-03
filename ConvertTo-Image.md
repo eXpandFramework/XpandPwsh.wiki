@@ -8,7 +8,7 @@ schema: 2.0.0
 # ConvertTo-Image
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Converts text to image with additional support for markdown.
 
 ## SYNTAX
 
@@ -18,16 +18,16 @@ ConvertTo-Image [-Text] <String> [-OutputFile] <String> [[-Density] <Int32>] [[-
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+Converts text to image with additional support for markdown.
 
 ## EXAMPLES
 
 ### Example 1
 ```powershell
-PS C:\> {{ Add example code here }}
+PS C:\> ConvertTo-Image $text $imagePath -MaximumSizeBytes 500000 -MaximumWidth 1024
 ```
 
-{{ Add example description here }}
+Generate an image for the `$text` and stores it in the `$imagePath`.
 
 ## PARAMETERS
 
