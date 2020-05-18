@@ -1,3 +1,11 @@
+
+![image](https://user-images.githubusercontent.com/159464/66713086-c8c5a800-edae-11e9-9bc1-73ffc0c215fb.png)
+
+
+[![image](https://xpandshields.azurewebsites.net/badge/Exclusive%20services-Dsashboard-Blue)](https://github.com/sponsors/apobekiaris) 
+
+---
+
 [![](https://xpandshields.azurewebsites.net/powershellgallery/v/XpandPwsh.svg?style=flat)](https://www.powershellgallery.com/packages/XpandPwsh) 
 
 [![](https://xpandshields.azurewebsites.net/powershellgallery/dt/XpandPwsh.svg?style=flat)](https://www.powershellgallery.com/packages/XpandPwsh)
