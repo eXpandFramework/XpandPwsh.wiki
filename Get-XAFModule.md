@@ -37,15 +37,9 @@ ConditionalAppearanceModule             DevExpress.ExpressApp.ConditionalAppeara
 DashboardsModule                        DevExpress.ExpressApp.Dashboards.DashboardsModule
 DashboardsAspNetModule                  DevExpress.ExpressApp.Dashboards.Web.DashboardsAspNetModule
 DashboardsWindowsFormsModule            DevExpress.ExpressApp.Dashboards.Win.DashboardsWindowsFormsModule
-FileAttachmentsAspNetModule             DevExpress.ExpressApp.FileAttachments.Web.FileAttachmentsAspNetModule
-FileAttachmentsWindowsFormsModule       DevExpress.ExpressApp.FileAttachments.Win.FileAttachmentsWindowsFormsModule
-HtmlPropertyEditorAspNetModule          DevExpress.ExpressApp.HtmlPropertyEditor.Web.HtmlPropertyEditorAspNetModule
-HtmlPropertyEditorWindowsFormsModule    DevExpress.ExpressApp.HtmlPropertyEditor.Win.HtmlPropertyEditorWindowsFormsMod…
-KpiModule                               DevExpress.ExpressApp.Kpi.KpiModule
-MapsAspNetModule                        DevExpress.ExpressApp.Maps.Web.MapsAspNetModule
-ServerUpdateDatabaseModule              DevExpress.ExpressApp.MiddleTier.ServerUpdateDatabaseModule
 ```
 
+Returns all XAF modules inside the C:\ folder.
 
 ## PARAMETERS
 

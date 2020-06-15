@@ -27,7 +27,7 @@ PS C:\> Get-XpandPackageHome -Id Xpand.XAF.Modules.Reactive
 https://github.com/eXpandFramework/DevExpress.XAF/tree/master/src/Modules/Reactive
 ```
 
-
+Displays the home page of the Xpand.XAF.Modules.Reactive module.
 
 ## PARAMETERS
 

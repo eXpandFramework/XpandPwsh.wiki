@@ -28,7 +28,7 @@ Run this to update your codebase to the latest versions of all dependent package
 PS C:\> Invoke-PaketUpdate
 ```
 
-
+Update Paket dependencies to their latest version.
 
 ## PARAMETERS
 

@@ -27,6 +27,7 @@ PS C:\> Get-XpandPwshDirectoryName
 C:\Work\eXpandFramework\XpandPwsh\XpandPwsh
 ```
 
+Outputs the XpandPwsh location.
 
 ## PARAMETERS
 

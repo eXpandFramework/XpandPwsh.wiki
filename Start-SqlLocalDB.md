@@ -26,7 +26,7 @@ Starts Sql-Server LocalDB.
 PS C:\> Start-SqlLocalDB
 ```
 
-
+Starts Sql-Server LocalDB.
 
 ## PARAMETERS
 

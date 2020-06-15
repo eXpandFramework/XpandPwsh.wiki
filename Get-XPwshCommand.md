@@ -37,17 +37,9 @@ Function        Add-GitDiff                                        1.201.7.6  Xp
 Function        Add-NuspecDependency                               1.201.7.6  XpandPwsh
 Function        Add-PackageReference                               1.201.7.6  XpandPwsh
 Function        Add-ProjectReference                               1.201.7.6  XpandPwsh
-Function        Add-XmlElement                                     1.201.7.6  XpandPwsh
-Function        Approve-LastExitCode                               1.201.7.6  XpandPwsh
-Function        Clear-AspNetTemp                                   1.201.7.6  XpandPwsh
-Function        Clear-AzStorageBlob                                1.201.7.6  XpandPwsh
-Function        Clear-DotNetSdkFallBackFolder                      1.201.7.6  XpandPwsh
-Function        Clear-NugetCache                                   1.201.7.6  XpandPwsh
-Function        Clear-ProjectDirectories                           1.201.7.6  XpandPwsh
-Function        Clear-TempFolders                                  1.201.7.6  XpandPwsh
-Function        Compress-Files                                     1.201.7.6  XpandPwsh
 ```
 
+Lists all XpandPwsh commands.
 
 ## PARAMETERS
 

@@ -26,7 +26,7 @@ Uninstall all Powershell modules.
 PS C:\> Uninstall-AllModules -TargetModule XpandPwsh
 ```
 
-
+Uninstall all XpandPwsh versions.
 
 ## PARAMETERS
 

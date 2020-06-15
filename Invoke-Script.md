@@ -40,6 +40,10 @@ at <ScriptBlock>, <No file>: line 1
 at Invoke-Script<Process>, C:\Work\eXpandFramework\XpandPwsh\XpandPwsh\public\System\Invoke-Script.ps1: line 22
 at <ScriptBlock>, <No file>: line 1
 Exception: test
+```
+
+Invokes the script two times.
+
 ## PARAMETERS
 
 ### -Maximum

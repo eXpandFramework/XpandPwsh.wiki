@@ -27,6 +27,7 @@ Unpublish Nuget packages from a source.
 PS C:\> UnPublish-NugetPackage $packageName $feed
 ```
 
+UnPublish `$packageName` from `$feed`
 ## PARAMETERS
 
 ### -Name

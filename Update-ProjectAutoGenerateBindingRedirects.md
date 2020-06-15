@@ -27,6 +27,7 @@ PS C:\> [xml]$projXml = Get-Content $fileName
         Update-ProjectAutoGenerateBindingRedirects $projXml
 ```
 
+Enables AutoGenerateBindingRedirects for a VS project.
 ## PARAMETERS
 
 ### -CSProj

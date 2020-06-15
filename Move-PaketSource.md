@@ -26,6 +26,7 @@ Replaces a Paket source in a paket.dependecy file.
 PS C:\> Move-PaketSource 0 $DXApiFeed
 ```
 
+Replaces the first Paket source with the DXApiFeed value.
 
 ## PARAMETERS
 

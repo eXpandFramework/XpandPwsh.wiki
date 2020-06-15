@@ -27,6 +27,7 @@ PS C:\> Get-VersionPart 19.2.6.7 -Part Build
 19.2.6
 ```
 
+Returns only the build part of 19.2.6.7
 
 
 ## PARAMETERS

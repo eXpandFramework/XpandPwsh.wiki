@@ -26,7 +26,7 @@ Loads an XML Document respecting namespaces.
 PS C:\> [xml]$csproj=Get-XmlContent .\Test.csproj
 ```
 
-{{ Add example description here }}
+Creates a new XmlDocument for the Test.csproj.
 
 ## PARAMETERS
 

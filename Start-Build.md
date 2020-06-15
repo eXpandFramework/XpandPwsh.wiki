@@ -28,7 +28,7 @@ Builds solutions and projects.
 PS C:\> Start-Build ".\TestApplication.sln" -BinaryLogPath .\TestWebApplication.binlog -WarnAsError
 ```
 
-
+Build the TestApplication.sln with a binary log and no warnings.
 
 ## PARAMETERS
 

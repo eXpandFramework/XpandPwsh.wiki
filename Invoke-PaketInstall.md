@@ -27,7 +27,7 @@ Run this after adding or removing packages from the paket.dependencies file. It 
 PS C:\> Invoke-PaketInstall
 ```
 
-
+Compute Paket dependency graph, download dependencies and update projects.
 ## PARAMETERS
 
 ### -Force

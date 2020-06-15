@@ -23,7 +23,7 @@ Merge HashTables.
 
 ### Example 1
 ```powershell
-PS C:\> $h1, $h2, $h3 | Merge-Hashtables {($_ | Measure-Object -Average).Average} # Take the average values"
+PS C:\> $h1, $h2, $h3 | Merge-Hashtables {($_ | Measure-Object -Average).Average} 
 
 Name                           Value
 ----                           -----
@@ -34,9 +34,11 @@ c                              5
 a                              9
 ```
 
+Take the average values of three hastables.
+
 ### Example 2
 ```powershell
-PS C:\> $h1, $h2, $h3 | Merge-Hashtables {$_ -Join ""} # Join the values together
+PS C:\> $h1, $h2, $h3 | Merge-Hashtables {$_ -Join ""} 
 
 Name                           Value
 ----                           -----
@@ -46,9 +48,11 @@ b                              86
 c                              753
 a                              9
 ```
+
+Join the values together
 ### Example 3
 ```powershell
-PS C:\> $h1, $h2, $h3 | Merge-Hashtables {$_ | Sort-Object} # Sort the values list
+PS C:\> $h1, $h2, $h3 | Merge-Hashtables {$_ | Sort-Object} 
 
 Name                           Value
 ----                           -----
@@ -59,7 +63,7 @@ c                              {3, 5, 7}
 a                              9
 ```
 
-
+Sort the values list
 
 ## PARAMETERS
 

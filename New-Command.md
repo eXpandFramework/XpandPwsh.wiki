@@ -8,7 +8,7 @@ schema: 2.0.0
 # New-Command
 
 ## SYNOPSIS
-Uses an external processs to execute a command and captures the output. 
+Uses an external process to execute a command and captures the output. 
 
 ## SYNTAX
 
@@ -33,20 +33,9 @@ PS C:\> (New-Command "Gac Assemblies" -commandPath "c:\windows\syswow64\WindowsP
 19.2.0.0       DevExpress.XtraWizard.v19.2.resources
 19.2.0.0       DevExpress.XtraWizard.v19.2.resources
 19.2.0.0       DevExpress.XtraWizard.v19.2.resources
-4.0.0.0        dfsvc
-10.0.0.0       EventViewer
-10.0.0.0       EventViewer.Resources
-3.5.1.0        Google.Protobuf
-10.0.0.0       InspectVhdDialog
-10.0.0.0       InspectVhdDialog.Resources
-10.0.0.0       InspectVhdDialog6.2
-10.0.0.0       InspectVhdDialog6.2.Resources
-10.0.0.0       InspectVhdDialog6.3
-10.0.0.0       InspectVhdDialog6.3.Resources
-4.0.0.0        Microsoft.Activities.Build
 ```
 
-
+Executes the Get-GacAssembly .NET Framework command from a powershell core prompt.
 ## PARAMETERS
 
 ### -commandArguments

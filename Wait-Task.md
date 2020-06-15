@@ -26,7 +26,7 @@ Wait for a task to complete. Similar to c# await keyword.
 PS C:\> Get-SomeTasks $paramA $paramB | Wait-Task
 ```
 
-
+Wait for both tasks to finish.
 
 ## PARAMETERS
 

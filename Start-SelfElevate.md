@@ -25,6 +25,7 @@ Elevates the current powershell session
 ```powershell
 PS C:\> Start-SelfElevate
 ```
+Elevates the current powershell session
 
 ## PARAMETERS
 

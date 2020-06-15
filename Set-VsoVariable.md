@@ -26,6 +26,7 @@ Set an AzureDevOps variable.
 PS C:\> Set-VsoVariable build.updatebuildnumber $version
 ```
 
+Update the current build number.
 
 ## PARAMETERS
 

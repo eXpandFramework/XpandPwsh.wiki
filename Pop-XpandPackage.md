@@ -27,6 +27,7 @@ Download all Xpand packages from a package source.
 PS C:\> Pop-XpandPackage -PackageSource Lab -Version "19.2.602.5" -PackageType All -OutputFolder $packagesOutputFolder
 ```
 
+Download 19.2.602.5 Lab Xpand packages.
 
 ## PARAMETERS
 

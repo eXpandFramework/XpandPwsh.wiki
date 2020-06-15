@@ -27,7 +27,7 @@ PS C:\> New-MacAddress
 02-56-F4-6B-DB-32
 ```
 
-
+Generates a new MacAddress.
 ## PARAMETERS
 
 ### -Separator

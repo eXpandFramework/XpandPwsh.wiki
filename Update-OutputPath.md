@@ -27,6 +27,7 @@ PS C:\> [xml]$projXml = Get-Content $fileName
         Update-OutputPath $projXml $fileName "$rootLocation\bin\"
 ```
 
+Updates the OutputPath value.
 
 ## PARAMETERS
 

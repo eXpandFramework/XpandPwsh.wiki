@@ -26,7 +26,7 @@ Publishes a NuGet package.
 PS C:\> Publish-NugetPackage -NupkgPath "$Root\Nugets" -Source $publishNugetFeed -ApiKey $NugetApiKey
 ```
 
-This example is taken from the eXpandFramework Publish-Nugets pipeline. https://github.com/eXpandFramework/Azure-Tasks/blob/dd68f11ed64ee9e47ed85050b5ab8e2bc74c2287/Scripts/Publish-Nuget-Packages.ps1#L52
+Publish all `$Roor\Nugets` packages.
 
 ## PARAMETERS
 

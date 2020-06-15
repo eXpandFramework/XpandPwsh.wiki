@@ -27,6 +27,7 @@ Install a Nuget package along with its dependencies.
 PS C:\> Install-NugetPackage DevExpress.EasyTest.TestExecutor $DXVersion -Source $DXFeed -OutputDirectory "$easyTestBin\.."
 ```
 
+Installs the DevExpress.EasyTest.TestExecutor package into "$easyTestBin\.." folder.
 
 ## PARAMETERS
 

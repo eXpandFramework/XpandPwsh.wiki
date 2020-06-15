@@ -23,9 +23,10 @@ Displays a secret variable value.
 
 ### Example 1
 ```powershell
-PS C:\> Unprotect-SecretVariable
+PS C:\> Unprotect-SecretVariable $myVar
 ```
 
+Displays myVar value
 
 
 ## PARAMETERS

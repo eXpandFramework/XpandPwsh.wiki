@@ -26,6 +26,7 @@ Loads the Mono.Cecil assembly.
 PS C:\> Use-MonoCecil
 ```
 
+Loads the Mono.Cecil assembly.
 
 ## PARAMETERS
 

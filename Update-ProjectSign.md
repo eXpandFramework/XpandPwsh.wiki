@@ -28,6 +28,8 @@ PS C:\> [xml]$projXml = Get-Content $fileName
         Update-ProjectSign $projXml $fileName "$rootLocation\Xpand\Xpand.key\xpand.snk"
 ```
 
+Signs a VS project.
+
 ## PARAMETERS
 
 ### -CSProj

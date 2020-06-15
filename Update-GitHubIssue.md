@@ -36,7 +36,7 @@ Update a GitHub issue. Parts that can be updated are the state, labels, mileston
 PS C:\> Get-GitHubIssue|Update-GitHubIssue -Repository eXpand -Labels "Standalone_XAF_Modules"
 ```
 
-
+Adds the `Standalone_XAF_Modules` to all `eXpand` repository issues.
 
 ## PARAMETERS
 

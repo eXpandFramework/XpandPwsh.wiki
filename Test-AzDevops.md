@@ -26,7 +26,7 @@ Test if script is running on AzureDevOps environment.
 PS C:\> Test-AzDevOps
 ```
 
-
+Test if script is running on AzureDevOps environment.
 ## PARAMETERS
 
 ### CommonParameters

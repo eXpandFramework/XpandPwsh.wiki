@@ -34,6 +34,7 @@ Creates a new assembly.
 PS C:\> New-Assembly -AssemblyName test.dll -Code $code -Packages $packages -OutputPath $outPath -Template classlib -Framework netcoreapp3.0
 ```
 
+Creates the test.dll for netcoreapp3.0 framework.
 
 ## PARAMETERS
 

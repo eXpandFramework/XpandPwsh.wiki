@@ -27,7 +27,7 @@ PS C:\> Get-XpandPublicKeyToken
 c52ffed5d5ff0958
 ```
 
-
+Outputs the Xpand PublicKeyToken.
 
 ## PARAMETERS
 

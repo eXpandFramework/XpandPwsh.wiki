@@ -33,7 +33,7 @@ Key Value
 key value
 ```
 
-{{ Add example description here }}
+Creates a Dictionary<string,string>
 
 ## PARAMETERS
 

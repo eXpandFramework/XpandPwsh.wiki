@@ -26,7 +26,7 @@ Restores the Nuget packages.
 PS C:\> Start-NugetRestore
 ```
 
-
+Restore the project/solution under c:\
 ## PARAMETERS
 
 ### -Path

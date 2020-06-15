@@ -41,6 +41,7 @@ DevExpress.ExpressApp.Dashboards.Web
 DevExpress.ExpressApp.Dashboards.Win
 ```
 
+Returns all XAF package names for the latest version.
 
 ## PARAMETERS
 

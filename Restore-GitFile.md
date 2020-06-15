@@ -25,6 +25,7 @@ Resets git file changes.
 ```powershell
 PS C:\> "AssemblyInfo.cs",".nuspec"|Get-GitDiff |Restore-GitFile
 ```
+
 Resets changes to all AssemblyInfo.cs, nuspec files.
 
 ## PARAMETERS

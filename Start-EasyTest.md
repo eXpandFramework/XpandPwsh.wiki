@@ -24,9 +24,10 @@ Execute DevExpress XAF EasyTests.
 
 ### Example 1
 ```powershell
-PS C:\> Start-EasyTest -AssembliesDirectory $ArtifactDirectory -EasyTestDirectory $easyTestWebPath -DXFeed $DXFeed -TestFilter $TestFilter -RetryOnFailure $RetryOnFailure
+PS C:\> Start-EasyTest -AssembliesDirectory $ArtifactDirectory -EasyTestDirectory $easyTestWebPath -DXFeed $DXFeed -TestFilter $TestFilter -RetryOnFailure 2
 ```
 
+Run all EasyTests under the `$easyTestWebPath`
 
 
 ## PARAMETERS

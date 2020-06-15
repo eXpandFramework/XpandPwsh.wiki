@@ -27,7 +27,7 @@ PS C:\> [xml]$csproj=Get-XmlContent $fileName
         Update-AppendTargetFrameworkToOutputPath $csproj $false
 ```
 
-
+Disable AppendTargetFrameworkToOutputPath.
 
 ## PARAMETERS
 

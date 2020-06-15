@@ -23,16 +23,14 @@ Update version parts.
 
 ### Example 1
 ```powershell
-PS C:\> [xml]$nuspec = Get-Content $_.FullName
-        [version]$v = $nuspec.package.metadata.version
-        $newVersion=$version
-        if (!$version){
-            $newVersion=(Update-Version $v -Build).ToString()
-        }
-        $nuspec.package.metadata.version = $newVersion
-        $nuspec.Save($_.FullName)
+PS C:\> Update-Version -Version 19.2.700 -Build
+
+Major  Minor  Build  Revision
+-----  -----  -----  --------
+19     2      701    0
 ```
 
+Increase the build of 19.2.700
 
 
 ## PARAMETERS

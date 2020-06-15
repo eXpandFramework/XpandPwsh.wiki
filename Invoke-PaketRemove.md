@@ -23,9 +23,10 @@ Remove a Paket dependency.
 
 ### Example 1
 ```powershell
-PS C:\> Invoke-PaketRemove
+PS C:\> Invoke-PaketRemove Mono.Cecil
 ```
 
+Removes Mono.Cecil dependency.
 
 ## PARAMETERS
 

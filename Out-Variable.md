@@ -32,11 +32,12 @@ Output a variable name and value into the verbose stream.
 ### Example 1
 ```powershell
 PS C:\> $VerbosePreference="continue"
-C:\Dropbox\AutoHotKey> $version=[Version]::parse("1.0.0.0")
-C:\Dropbox\AutoHotKey> Get-Variable version|Out-Variable
+PS C:\> $version=[Version]::parse("1.0.0.0")
+PS C:\> Get-Variable version|Out-Variable
 VERBOSE: version :1.0.0.0
 ```
 
+Outputs the version variable into the verbose stream.
 
 ## PARAMETERS
 

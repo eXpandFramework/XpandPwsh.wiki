@@ -28,6 +28,8 @@ Run this after cloning the repository or switching branches. It will take the cu
 PS C:\> Invoke-PaketRestore
 ```
 
+Download the Paket computed dependency graph.
+
 ## PARAMETERS
 
 ### -Group

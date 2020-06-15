@@ -19,7 +19,7 @@ Switch all Xpand MSBuild project references to Nuget packages.
 PS C:\> Switch-XpandToNugets.
 ```
 
-{{ Add example description here }}
+Switch all Xpand MSBuild project references to Nuget packages.
 
 ## PARAMETERS
 

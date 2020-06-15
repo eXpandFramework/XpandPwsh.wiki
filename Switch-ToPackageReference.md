@@ -27,7 +27,7 @@ Replace MSBuild project references with Nuget package references.
 PS C:\> $projects|Switch-ToPackageReference -Packages $packages.File -ReferenceMatch "Xpand|DevExpress"
 ```
 
-
+Switch all Xpand or DevExpress references to package references.
 
 ## PARAMETERS
 

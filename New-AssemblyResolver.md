@@ -28,6 +28,7 @@ PS C:\> $p=[Mono.Cecil.ReaderParameters]::new()
         [Mono.Cecil.AssemblyDefinition]::ReadAssembly($Path,$p)
 ```
 
+Reads an assembly with Mono.Cecil and an assembly resolver.
 
 ## PARAMETERS
 

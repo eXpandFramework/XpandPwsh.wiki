@@ -23,9 +23,10 @@ Stage all Git unstaged files.
 
 ### Example 1
 ```powershell
-PS C:\> Sumbit-GitStage
+PS C:\> Submit-GitStage
 ```
 
+Stage all Git unstaged files.
 
 ## PARAMETERS
 

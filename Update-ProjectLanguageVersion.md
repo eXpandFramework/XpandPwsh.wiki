@@ -27,6 +27,8 @@ PS C:\> [xml]$projXml = Get-Content $fileName
         Update-ProjectLanguageVersion $projXml
 ```
 
+Update Project language version to `Latest`
+
 ## PARAMETERS
 
 ### -CSProj

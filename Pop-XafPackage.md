@@ -26,6 +26,7 @@ Download all XAF packages from a package source.
 PS C:\> Pop-XafPackage -PackageSource $PackageSource 
 ```
 
+Download  all XAF packages from the `PackageSource`.
 
 ## PARAMETERS
 

@@ -26,7 +26,7 @@ Adds a package with Paket.
 PS C:\> Invoke-PaketAdd MyPackage
 ```
 
-
+Adds a MyPackage as Paket dependency
 ## PARAMETERS
 
 ### -Force

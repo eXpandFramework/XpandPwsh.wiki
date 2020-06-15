@@ -27,7 +27,7 @@ Creates a new XAF MSBuild project/solution In SDK format.
 PS C:\> New-XAFProject  -Packages All.Win -Name test -Type Application
 ```
 
-
+Creates a WinForms XAF solution.
 ## PARAMETERS
 
 ### -Name

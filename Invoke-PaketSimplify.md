@@ -26,7 +26,7 @@ Simplify declared dependencies by removing transitive dependencies.
 PS C:\> Invoke-PaketSimplify
 ```
 
-
+Simplify declared dependencies by removing transitive dependencies.
 ## PARAMETERS
 
 ### -Path

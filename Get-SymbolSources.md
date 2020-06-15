@@ -30,6 +30,7 @@ PS C:\> Get-SymbolSources A:\Pdb\DX\DevExpress.Xpo.v18.2.pdb
 [DevExpress.Xpo\DevExpress.Xpo\Collections.cs] trg: C:\Program Files (x86)\DevExpress 18.2\Components\Source
 ```
 
+Lists the file source location for the DevExpress.Xpo.v18.2 symbols.
 ## PARAMETERS
 
 ### -dbgToolsPath

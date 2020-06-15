@@ -28,6 +28,7 @@ PS C:\> Get-RelativePath C:\Work\eXpandFramework\expand\Xpand.Plugins\Xpand.VSIX
 ..\..\Xpand\Xpand.Key\Xpand.snk
 ```
 
+Find the relative path of the Xpand.snk in relation to Xpand.VSIX.csproj
 ## PARAMETERS
 
 ### -fileName

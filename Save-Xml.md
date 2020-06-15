@@ -27,7 +27,7 @@ PS C:\> [xml]$CSProj=Get-XmlContent $FilePath
         $CSProj|Save-Xml $FilePath
 ```
 
-
+Saves the `$CSProj` XmlDocument.
 
 ## PARAMETERS
 

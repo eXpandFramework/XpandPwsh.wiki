@@ -27,7 +27,7 @@ Clones an Xpand Repository or returns its url
 PS C:\> Get-XpandRepository -Name DevExpress.XAF
 ```
 
-
+Clones the DevExpress.XAF repository.
 
 ## PARAMETERS
 

@@ -27,6 +27,7 @@ Lists assemblies that do not match the VersionFilter.
 PS C:\> Get-ChildItem $root\bin "*xpand*.dll"| Test-AssemblyReference -VersionFilter $DXVersion
 ```
 
+Lists all assemblies that do not reference `$DXVersion`
 
 
 ## PARAMETERS

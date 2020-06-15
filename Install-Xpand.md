@@ -27,6 +27,7 @@ This is the eXpandFramework main installer. It provider the same functionality a
 PS C:\> Install-Xpand -Version 19.1.3
 ```
 
+Installs eXpandFramework version 19.1.3
 ## PARAMETERS
 
 ### -Assets

@@ -26,7 +26,7 @@ Loads a .NET/.NETCore assembly into the AppDomain.
 PS C:\> Mount-Assembly myassembly.dll
 ```
 
-
+Loads myassembly into the AppDomain
 ## PARAMETERS
 
 ### -Assembly

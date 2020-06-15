@@ -42,6 +42,7 @@ $iArgs = @{
 New-GitHubComment -IssueNumber $issueNumber -Comment $labelsText @iArgs
 ```
 
+Adds a new Github comment to the issue.
 
 ## PARAMETERS
 

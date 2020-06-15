@@ -27,7 +27,7 @@ Start-XpandProjectConverter [-version <String>] [-Path <String>] [-ProjectType <
 PS C:\> Start-XpandProjectConverter -version 19.2.6 -Path .
 ```
 
-
+Converts recursively all projects in c:\ 
 ## PARAMETERS
 
 ### -Path

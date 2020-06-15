@@ -26,7 +26,7 @@ UnInstall a DotnetCoreSdk.
 PS C:\> Uninstall-DotnetCoreSdk
 ```
 
-
+Uninstall-all DotnetCoreSdk
 ## PARAMETERS
 
 ### CommonParameters

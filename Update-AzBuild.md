@@ -28,7 +28,7 @@ Update an AzureDevops build.}
 PS C:\> Update-Azbuild -id 1000 -BuildNumber test
 ```
 
-
+Update the BuildNNumber of the 1000 build.
 
 ## PARAMETERS
 

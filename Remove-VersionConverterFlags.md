@@ -26,6 +26,7 @@ Removes Xpand.VersionConverter flags so to repatch the assemblies.
 PS C:\> Remove-VersionConverterFlags
 ```
 
+Removes Xpand.VersionConverter flags so to repatch the assemblies.
 
 ## PARAMETERS
 

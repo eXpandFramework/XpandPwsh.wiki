@@ -28,7 +28,7 @@ PS C:\> "hello world"|Out-Verbose -ForegroundColor Red -Verbose
 VERBOSE: hello world
 ```
 
-{{ Add example description here }}
+Outputs `hello world` into the verbose stream in Red.
 
 ## PARAMETERS
 

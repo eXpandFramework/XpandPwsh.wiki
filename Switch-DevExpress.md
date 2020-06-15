@@ -26,6 +26,8 @@ Switch csproj DevExpress references to Nuget packages
 PS C:\> Switch-DevExpress -dxNugetPackagesPath "C:\Program Files (x86)\DevExpress 19.1\Components\System\Components\packages\" -sourcePath .
 ```
 
+Switch all DX project references to 19.1
+
 ## PARAMETERS
 
 ### -PackageSource

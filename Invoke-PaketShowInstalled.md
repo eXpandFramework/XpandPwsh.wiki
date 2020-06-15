@@ -40,7 +40,7 @@ DevExpress.DataAccess.UI                                   19.2.6       Main    
 DevExpress.Diagram.Core                                    19.2.6       Main         False
 ```
 
-
+Lists all Paket dependencies.
 
 ## PARAMETERS
 

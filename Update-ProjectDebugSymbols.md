@@ -27,6 +27,8 @@ PS C:\> [xml]$projXml = Get-Content $fileName
         Update-ProjectDebugSymbols $projXml
 ```
 
+Enable Debug Symbols for a VS Project.
+
 ## PARAMETERS
 
 ### -CSProj

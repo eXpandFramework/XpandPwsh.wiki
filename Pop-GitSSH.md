@@ -36,6 +36,8 @@ CONFLICT (content): Merge conflict in go.ps1
 Automatic merge failed; fix conflicts and then commit the result.
 ```
 
+Pull from the DevExpress.XAF repository.
+
 ## PARAMETERS
 
 ### -AddAll

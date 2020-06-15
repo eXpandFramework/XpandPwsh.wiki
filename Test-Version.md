@@ -26,6 +26,7 @@ Test a string if it is a valid System.Version.
 PS C:\> Test-Version $version
 ```
 
+Test if `$version` value is a valid version.
 
 ## PARAMETERS
 

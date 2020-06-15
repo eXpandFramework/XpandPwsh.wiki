@@ -26,6 +26,7 @@ Test is MSBuild project uses the SDK format.
 PS C:\> Test-ProjectSdk $projectFile
 ```
 
+Test is `$projectFile` uses the SDK format.
 ## PARAMETERS
 
 ### -Project

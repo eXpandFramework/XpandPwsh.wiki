@@ -39,7 +39,7 @@ Xpand.Patcher             {}      {}      [1.0.1, )
 Xpand.VersionConverter    {}      {}      [2.201.1, )
 ```
 
-
+Lists all dependencies of Xpand.XAF.Modules.Reactive.
 ## PARAMETERS
 
 ### -AllVersions

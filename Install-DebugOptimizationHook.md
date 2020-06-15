@@ -28,6 +28,7 @@ hook installed for C:\Work\eXpandFramework\XpandPwsh\XpandPwsh\Private\Start-VS.
 Use the Disable switch to uninstall
 ```
 
+Installs the DebugOptimization hook.
 ## PARAMETERS
 
 ### -Disable

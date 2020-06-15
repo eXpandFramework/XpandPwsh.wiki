@@ -27,6 +27,7 @@ PS C:\> Invoke-PaketFindVersions Mono.Cecil
 0.11.1
 ```
 
+Finds the used versions of the Mono.Cecil package inside c:\
 
 ## PARAMETERS
 

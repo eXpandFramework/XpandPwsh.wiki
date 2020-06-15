@@ -28,7 +28,7 @@ PS C:\> Use-Object($c=[System.Net.WebClient]::new()){
         }
 ```
 
-
+Use a webclient and dispose it when done.
 ## PARAMETERS
 
 ### -InputObject

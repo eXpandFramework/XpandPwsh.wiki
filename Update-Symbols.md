@@ -1,7 +1,6 @@
 ---
 external help file: XpandPwsh-help.xml
 Module Name: XpandPwsh
-online version: http://jdhitsolutions.com/blog/powershell/3462/friday-fun-out-conditionalcolor/
 schema: 2.0.0
 ---
 
@@ -34,7 +33,7 @@ PS C:\> Get-ChildItem $root\Xpand.dll Xpand*.pdb|
     Update-Symbols -TargetRoot "https://raw.githubusercontent.com/eXpandFramework/$repository/$branch" -sourcesRoot $root
 ```
 
-
+Reindex Xpand symbols to GitHub repository.
 
 ## PARAMETERS
 

@@ -1,61 +1,55 @@
-# Invoke-Retry
+---
+external help file: XpandPwsh.Cmdlets.dll-Help.xml
+Module Name: XpandPwsh
+online version: https://go.microsoft.com/fwlink/?LinkID=2097043
+schema: 2.0.0
+---
+
+# Send-Retweet
 
 ## SYNOPSIS
-Retry on error.
+Retweets a tweet.
 
 ## SYNTAX
 
 ```
-Invoke-Retry [-ScriptBlock] <ScriptBlock> [[-Maximum] <Int32>] [-RetryInterval <Int32>] [<CommonParameters>]
+Send-Retweet [-TwitterContext] <TwitterContext> [-Status] <Status> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-Retry on error.
+Retweets a tweet.
 
 ## EXAMPLES
 
 ### Example 1
 ```powershell
-PS C:\> { Get-WebFile 'http://www.download.com/file.zip' } | Invoke-Retry
+PS C:\> Send-Retweet $myTwitterContext $tweet
 ```
+
+Retweets the `$tweet`
 
 ## PARAMETERS
 
-### -Maximum
-The maximum attempts, default is five.
+### -Status
+{{ Fill Status Description }}
 
 ```yaml
-Type: Int32
+Type: Status
 Parameter Sets: (All)
 Aliases:
 
-Required: False
+Required: True
 Position: 1
 Default value: None
-Accept pipeline input: False
+Accept pipeline input: True (ByValue)
 Accept wildcard characters: False
 ```
 
-### -RetryInterval
-Default is one second.
+### -TwitterContext
+{{ Fill TwitterContext Description }}
 
 ```yaml
-Type: Int32
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ScriptBlock
-Script to retry.
-
-```yaml
-Type: ScriptBlock
+Type: TwitterContext
 Parameter Sets: (All)
 Aliases:
 
@@ -71,7 +65,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
-### None
+### LinqToTwitter.Status
 
 ## OUTPUTS
 

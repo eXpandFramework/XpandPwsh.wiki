@@ -27,6 +27,7 @@ PS C:\> [xml]$CSProj
         Update-ProjectProperty $CSProj LangVersion latest
 ```
 
+Updates the LangVersion to latest.
 ## PARAMETERS
 
 ### -CSProj

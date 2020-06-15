@@ -26,6 +26,8 @@ Update the Target Framework in a MSBuild project.
 PS C:\> Update-ProjectTargetFramework 4.6.2
 ```
 
+Update target framework to 4.6.2
+
 ## PARAMETERS
 
 ### -FrameworkVersion

@@ -42,6 +42,7 @@ PS C:\> $publishArgs = (@{
 Publish-GitHubRelease @publishArgs
 ```
 
+Publish an eXpandFramework GitHub release.
 ## PARAMETERS
 
 ### -Confirm

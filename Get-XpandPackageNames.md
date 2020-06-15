@@ -31,17 +31,10 @@ eXpandAgnostic
 eXpandAuditTrail
 eXpandChartWin
 eXpandDashboard
-eXpandEasyTest
-eXpandEasyTestWeb
-eXpandEasyTestWin
-eXpandEmail
-eXpandExcelImporter
-eXpandExcelImporter.Web
-eXpandExcelImporter.Win
-eXpandFileAttachment
-eXpandFileAttachmentWeb
+
 ```
 
+Lists all Xpand package names.
 
 ## PARAMETERS
 

@@ -26,7 +26,7 @@ Converts all projects under a folder to Paket usage instead of Nuget.
 PS C:\> Invoke-PaketConvertFromNuget
 ```
 
-
+Converts all projects under a folder to Paket usage instead of Nuget.
 ## PARAMETERS
 
 ### -Force

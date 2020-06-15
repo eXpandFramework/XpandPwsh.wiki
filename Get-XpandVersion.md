@@ -31,6 +31,7 @@ Major  Minor  Build  Revision
 19     1      301    -1
 ```
 
+Displays the latest Xpand Version.
 ## PARAMETERS
 
 ### -DXVersion

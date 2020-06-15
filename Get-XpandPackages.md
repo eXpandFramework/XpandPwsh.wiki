@@ -36,17 +36,9 @@ Xpand.XAF.Modules.MasterDetail               1.0.5
 Xpand.XAF.Modules.ModelMapper                1.1.48
 Xpand.XAF.Modules.ModelViewInheritance       1.1.45
 Xpand.XAF.Modules.OneView                    0.0.8
-Xpand.XAF.Modules.ProgressBarViewItem        1.0.5
-Xpand.XAF.Modules.Reactive                   1.2.54
-Xpand.XAF.Modules.Reactive.Logger            0.0.8
-Xpand.XAF.Modules.Reactive.Logger.Client.Win 0.0.8
-Xpand.XAF.Modules.Reactive.Logger.Hub        0.0.8
-Xpand.XAF.Modules.Reactive.Win               0.0.8
-Xpand.XAF.Modules.RefreshView                0.0.8
-Xpand.XAF.Modules.SuppressConfirmation       1.0.5
-Xpand.XAF.Modules.ViewEditMode               1.2.54
 ```
 
+Lists all standalone Xpand packages published on Nuget.org
 
 ## PARAMETERS
 
