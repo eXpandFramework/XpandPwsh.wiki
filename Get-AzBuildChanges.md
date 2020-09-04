@@ -1,6 +1,6 @@
 ---
 external help file: XpandPwsh-help.xml
-Module Name:
+Module Name: XpandPwsh
 online version:
 schema: 2.0.0
 ---
