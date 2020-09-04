@@ -1,7 +1,6 @@
 ---
 external help file: XpandPwsh-help.xml
 Module Name: XpandPwsh
-
 schema: 2.0.0
 ---
 
@@ -25,8 +24,6 @@ Reads an MSBuild project using the MSBuild.Evaluation.Framework.
 ```powershell
 PS C:\> Read-MSBuildProject $ProjectFile
 ```
-
-
 
 ## PARAMETERS
 

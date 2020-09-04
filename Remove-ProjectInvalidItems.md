@@ -1,7 +1,6 @@
 ---
 external help file: XpandPwsh-help.xml
 Module Name: XpandPwsh
-
 schema: 2.0.0
 ---
 
@@ -26,8 +25,6 @@ Evaluates the MSBuild using Microsoft.Build.Framework and removes invalid items 
 ```powershell
 PS C:\> Remove-ProjectInvalidItems $ProjectFile
 ```
-
-
 
 ## PARAMETERS
 

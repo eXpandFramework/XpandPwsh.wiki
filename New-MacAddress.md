@@ -28,6 +28,7 @@ PS C:\> New-MacAddress
 ```
 
 Generates a new MacAddress.
+
 ## PARAMETERS
 
 ### -Separator

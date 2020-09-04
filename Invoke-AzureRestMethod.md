@@ -35,7 +35,6 @@ if ($testRun.unanalyzedTests){
 
 The above script checks the eXpandFramework TestRuns for failing test and fails the build if found. By default the build does not fail.
 
-
 ## PARAMETERS
 
 ### -Body

@@ -13,7 +13,7 @@ List Xpand Nuget package dependencies.
 ## SYNTAX
 
 ```
-Get-XpandNugetPackageDependencies [-Id] <String> [[-Version] <String>] [-AllVersions] [[-Source] <String>]
+Get-XpandNugetPackageDependencies [-Id] <String> [[-Version] <String>] [-AllVersions] [[-Source] <String[]>]
  [<CommonParameters>]
 ```
 
@@ -40,6 +40,7 @@ Xpand.VersionConverter    {}      {}      [2.201.1, )
 ```
 
 Lists all dependencies of Xpand.XAF.Modules.Reactive.
+
 ## PARAMETERS
 
 ### -AllVersions
@@ -76,9 +77,10 @@ Accept wildcard characters: False
 {{ Fill Source Description }}
 
 ```yaml
-Type: String
+Type: String[]
 Parameter Sets: (All)
 Aliases:
+Accepted values: Release, Lab
 
 Required: False
 Position: 2

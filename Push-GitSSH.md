@@ -1,7 +1,6 @@
 ---
 external help file: XpandPwsh-help.xml
 Module Name: XpandPwsh
-
 schema: 2.0.0
 ---
 
@@ -26,7 +25,6 @@ Push to a remote a Git repository using SSH.
 ```powershell
 PS C:\> Push-GitSSH -AddAll -Message $newVersion -Force
 ```
-
 
 ## PARAMETERS
 

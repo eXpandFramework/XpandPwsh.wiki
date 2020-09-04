@@ -26,7 +26,6 @@ Imports a Powershell class.
 PS C:\> {{ Add example code here }}
 ```
 
-
 ## PARAMETERS
 
 ### -ModuleName

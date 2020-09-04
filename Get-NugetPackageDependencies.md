@@ -13,7 +13,7 @@ Lists Nuget package dependencies.
 ## SYNTAX
 
 ```
-Get-NugetPackageDependencies [-Id] <String> [[-Version] <String>] [-AllVersions] [[-Source] <String>]
+Get-NugetPackageDependencies [-Id] <String> [[-Version] <String>] [-AllVersions] [[-Source] <String[]>]
  [[-FilterRegex] <String>] [-Recurse] [-IncludeDelisted] [<CommonParameters>]
 ```
 
@@ -122,7 +122,7 @@ Accept wildcard characters: False
 {{ Fill Source Description }}
 
 ```yaml
-Type: String
+Type: String[]
 Parameter Sets: (All)
 Aliases:
 

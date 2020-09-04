@@ -36,6 +36,7 @@ PS C:\> (New-Command "Gac Assemblies" -commandPath "c:\windows\syswow64\WindowsP
 ```
 
 Executes the Get-GacAssembly .NET Framework command from a powershell core prompt.
+
 ## PARAMETERS
 
 ### -commandArguments

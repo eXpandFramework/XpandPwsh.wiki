@@ -1,7 +1,6 @@
 ---
 external help file: XpandPwsh-help.xml
 Module Name: XpandPwsh
-
 schema: 2.0.0
 ---
 
@@ -41,8 +40,6 @@ CustomAttributes        : {Mono.Cecil.CustomAttribute, Mono.Cecil.CustomAttribut
 HasSecurityDeclarations : True
 SecurityDeclarations    : {Mono.Cecil.SecurityDeclaration}
 ```
-
-
 
 ## PARAMETERS
 

@@ -1,7 +1,6 @@
 ---
 external help file: XpandPwsh-help.xml
 Module Name: XpandPwsh
-
 schema: 2.0.0
 ---
 
@@ -73,7 +72,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: Named
+Position: 3
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

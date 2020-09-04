@@ -27,6 +27,7 @@ PS C:\> Get-XpwshHelp Get-XpwshHelp
 ```
 
 Navigates to the Get-XpwshHelp wiki page.
+
 ## PARAMETERS
 
 ### -Command

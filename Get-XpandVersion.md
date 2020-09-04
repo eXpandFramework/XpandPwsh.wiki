@@ -32,6 +32,7 @@ Major  Minor  Build  Revision
 ```
 
 Displays the latest Xpand Version.
+
 ## PARAMETERS
 
 ### -DXVersion

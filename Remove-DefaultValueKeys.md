@@ -1,7 +1,6 @@
 ---
 external help file: XpandPwsh-help.xml
 Module Name: XpandPwsh
-
 schema: 2.0.0
 ---
 
@@ -30,7 +29,6 @@ PS C:\> $body = @{
                 sourceBranch = $Branch
             } | Remove-DefaultValueKeys
 ```
-
 
 ## PARAMETERS
 

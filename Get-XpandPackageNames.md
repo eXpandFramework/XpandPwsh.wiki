@@ -31,7 +31,6 @@ eXpandAgnostic
 eXpandAuditTrail
 eXpandChartWin
 eXpandDashboard
-
 ```
 
 Lists all Xpand package names.

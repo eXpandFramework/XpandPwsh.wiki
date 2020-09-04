@@ -1,7 +1,6 @@
 ---
 external help file: XpandPwsh-help.xml
 Module Name: XpandPwsh
-
 schema: 2.0.0
 ---
 
@@ -13,7 +12,7 @@ Publishes a NuGet package.
 ## SYNTAX
 
 ```
-Publish-NugetPackage [-NupkgPath] <String> [-Source] <String> [-ApiKey] <String> [<CommonParameters>]
+Publish-NugetPackage [[-NupkgPath] <String>] [-Source] <String> [-ApiKey] <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -53,7 +52,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 0
 Default value: None
 Accept pipeline input: True (ByValue)

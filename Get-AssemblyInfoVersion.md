@@ -29,6 +29,7 @@ PS C:\> Get-AssemblyInfoVersion .\AssemblyInfo.cs
 ```
 
 Get the version of the AssemblyInfo in path.
+
 ## PARAMETERS
 
 ### -assemblyInfo

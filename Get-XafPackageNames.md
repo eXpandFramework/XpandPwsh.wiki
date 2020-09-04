@@ -13,7 +13,7 @@ List XAF Nuget package names for a version.
 ## SYNTAX
 
 ```
-Get-XafPackageNames [-Version] <String[]> [[-Platform] <String[]>] [-DXFeed] <String> [<CommonParameters>]
+Get-XafPackageNames [-Version] <String[]> [[-Platform] <String[]>] [[-DXFeed] <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -53,7 +53,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 2
 Default value: None
 Accept pipeline input: False

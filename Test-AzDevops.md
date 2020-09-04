@@ -1,7 +1,6 @@
 ---
 external help file: XpandPwsh-help.xml
 Module Name: XpandPwsh
-
 schema: 2.0.0
 ---
 
@@ -27,6 +26,7 @@ PS C:\> Test-AzDevOps
 ```
 
 Test if script is running on AzureDevOps environment.
+
 ## PARAMETERS
 
 ### CommonParameters

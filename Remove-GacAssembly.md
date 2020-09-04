@@ -1,7 +1,6 @@
 ---
 external help file: XpandPwsh-help.xml
 Module Name: XpandPwsh
-
 schema: 2.0.0
 ---
 
@@ -26,7 +25,6 @@ Removes GAC Assemblies.
 ```powershell
 PS C:\> Remove-GacAssembly -AssemblyName DevExpress.ExpressApp.dll
 ```
-
 
 ## PARAMETERS
 

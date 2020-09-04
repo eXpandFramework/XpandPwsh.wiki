@@ -26,6 +26,7 @@ Filter out warnings for a PackageReference.
 ```powershell
 PS C:\> Add-PackageReferenceNoWarning $project $noWarn $packageFilter
 ```
+
 Modify the contents of the $project XmlcDocument to add a noWarn to all package references matching the $packageFilter.
 
 ## PARAMETERS

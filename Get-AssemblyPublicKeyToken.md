@@ -12,9 +12,9 @@ Returns the PublicKeyToken of an Assembly.
 
 ## SYNTAX
 
-### File
+### File (Default)
 ```
-Get-AssemblyPublicKeyToken -Assembly <FileInfo> [<CommonParameters>]
+Get-AssemblyPublicKeyToken [-Assembly] <FileInfo> [<CommonParameters>]
 ```
 
 ### Raw
@@ -46,7 +46,7 @@ Parameter Sets: File
 Aliases:
 
 Required: True
-Position: Named
+Position: 0
 Default value: None
 Accept pipeline input: True (ByValue)
 Accept wildcard characters: False

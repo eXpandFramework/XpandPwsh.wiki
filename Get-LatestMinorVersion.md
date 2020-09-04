@@ -35,7 +35,6 @@ Major  Minor  Build  Revision
 
 Get the top 3 latest minor version of the `DXFeed`
 
-
 ## PARAMETERS
 
 ### -Id

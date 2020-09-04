@@ -1,7 +1,6 @@
 ---
 external help file: XpandPwsh-help.xml
 Module Name: XpandPwsh
-
 schema: 2.0.0
 ---
 
@@ -28,6 +27,7 @@ PS C:\> Start-XpandProjectConverter -version 19.2.6 -Path .
 ```
 
 Converts recursively all projects in c:\ 
+
 ## PARAMETERS
 
 ### -Path

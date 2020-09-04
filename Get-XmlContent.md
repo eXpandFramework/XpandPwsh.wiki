@@ -13,7 +13,7 @@ Loads an XML Document respecting namespaces.
 ## SYNTAX
 
 ```
-Get-XmlContent [-FilePath] <String> [<CommonParameters>]
+Get-XmlContent [-FilePath] <FileInfo> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -34,7 +34,7 @@ Creates a new XmlDocument for the Test.csproj.
 {{ Fill FilePath Description }}
 
 ```yaml
-Type: String
+Type: FileInfo
 Parameter Sets: (All)
 Aliases:
 

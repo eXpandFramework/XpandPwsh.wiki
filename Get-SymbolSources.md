@@ -31,6 +31,7 @@ PS C:\> Get-SymbolSources A:\Pdb\DX\DevExpress.Xpo.v18.2.pdb
 ```
 
 Lists the file source location for the DevExpress.Xpo.v18.2 symbols.
+
 ## PARAMETERS
 
 ### -dbgToolsPath

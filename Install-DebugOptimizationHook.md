@@ -29,6 +29,7 @@ Use the Disable switch to uninstall
 ```
 
 Installs the DebugOptimization hook.
+
 ## PARAMETERS
 
 ### -Disable

@@ -50,6 +50,7 @@ a                              9
 ```
 
 Join the values together
+
 ### Example 3
 ```powershell
 PS C:\> $h1, $h2, $h3 | Merge-Hashtables {$_ | Sort-Object} 

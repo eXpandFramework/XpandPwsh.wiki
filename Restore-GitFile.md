@@ -1,7 +1,6 @@
 ---
 external help file: XpandPwsh-help.xml
 Module Name: XpandPwsh
-
 schema: 2.0.0
 ---
 
@@ -13,7 +12,7 @@ Resets git file changes.
 ## SYNTAX
 
 ```
-Restore-GitFile [[-File] <FileInfo>] [<CommonParameters>]
+Restore-GitFile [[-File] <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -34,7 +33,7 @@ Resets changes to all AssemblyInfo.cs, nuspec files.
 {{ Fill File Description }}
 
 ```yaml
-Type: FileInfo
+Type: String
 Parameter Sets: (All)
 Aliases:
 

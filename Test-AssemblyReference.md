@@ -1,7 +1,6 @@
 ---
 external help file: XpandPwsh-help.xml
 Module Name: XpandPwsh
-
 schema: 2.0.0
 ---
 
@@ -28,7 +27,6 @@ PS C:\> Get-ChildItem $root\bin "*xpand*.dll"| Test-AssemblyReference -VersionFi
 ```
 
 Lists all assemblies that do not reference `$DXVersion`
-
 
 ## PARAMETERS
 

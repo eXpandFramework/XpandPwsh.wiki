@@ -26,7 +26,6 @@ Lists Paket files.
 PS C:\> $paketFile = (Get-PaketFiles -Strict).DepsFile
 ```
 
-
 ## PARAMETERS
 
 ### -Strict

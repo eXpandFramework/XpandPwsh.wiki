@@ -14,7 +14,7 @@ Creates a new XAF MSBuild project/solution In SDK format.
 
 ```
 New-XAFProject [[-Platform] <String>] [[-Packages] <String[]>] [[-Name] <String>] [[-Type] <String>]
- [[-Source] <String[]>] [[-TargetFramework] <String>] [-SkipBuild] [-Run] [<CommonParameters>]
+ [[-Source] <String[]>] [[-TargetFramework] <String>] [-Run] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -28,6 +28,7 @@ PS C:\> New-XAFProject  -Packages All.Win -Name test -Type Application
 ```
 
 Creates a WinForms XAF solution.
+
 ## PARAMETERS
 
 ### -Name
@@ -78,21 +79,6 @@ Accept wildcard characters: False
 
 ### -Run
 {{ Fill Run Description }}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -SkipBuild
-{{ Fill SkipBuild Description }}
 
 ```yaml
 Type: SwitchParameter

@@ -33,7 +33,7 @@ Annotate an image.
 ```powershell
 PS C:\> $c=[System.Net.WebClient]::new()
     $c.DownloadFile("https://user-images.githubusercontent.com/159464/89112500-317c2f00-d46c-11ea-824c-172cb95ee6df.png","$env:TEMP\hideme.png")
-    Add-ImageAnnotation -Image $image -ImageOverlay "$env:TEMP\hideme.png" 
+    Add-ImageAnnotation -Image $image -ImageOverlay "$env:TEMP\hideme.png"
 ```
 
 Overlays the hireme message to this image.

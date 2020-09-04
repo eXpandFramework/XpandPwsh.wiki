@@ -34,7 +34,6 @@ Remove a Github release.
 PS C:\> Remove-GitHubRelease -Repository "DevExpress.XAF" -ReleaseId $lastRelease.Id
 ```
 
-
 ## PARAMETERS
 
 ### -Organization

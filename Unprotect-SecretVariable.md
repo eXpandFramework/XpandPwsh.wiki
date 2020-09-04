@@ -1,7 +1,6 @@
 ---
 external help file: XpandPwsh-help.xml
 Module Name: XpandPwsh
-
 schema: 2.0.0
 ---
 
@@ -27,7 +26,6 @@ PS C:\> Unprotect-SecretVariable $myVar
 ```
 
 Displays myVar value
-
 
 ## PARAMETERS
 

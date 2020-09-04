@@ -1,7 +1,6 @@
 ---
 external help file: XpandPwsh-help.xml
 Module Name: XpandPwsh
-
 schema: 2.0.0
 ---
 
@@ -14,7 +13,7 @@ Replace Nuget packages with project references.
 
 ```
 Restore-ProjectReference [-Project] <FileInfo> [-NameMatch] <String> [[-AssembliesPath] <DirectoryInfo[]>]
- [-KeepRestoreLockMode] [-SkipResolve] [<CommonParameters>]
+ [-KeepRestoreLockMode] [-SkipResolve] [[-Configuration] <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -43,6 +42,21 @@ Aliases:
 
 Required: False
 Position: 2
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Configuration
+{{ Fill Configuration Description }}
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 3
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

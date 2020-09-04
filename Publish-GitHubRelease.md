@@ -43,6 +43,7 @@ Publish-GitHubRelease @publishArgs
 ```
 
 Publish an eXpandFramework GitHub release.
+
 ## PARAMETERS
 
 ### -Confirm

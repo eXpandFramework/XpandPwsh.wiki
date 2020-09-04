@@ -27,6 +27,7 @@ PS C:\> Invoke-PaketClearCache
 ```
 
 Clears all Paket cache folders.
+
 ## PARAMETERS
 
 ### -Path

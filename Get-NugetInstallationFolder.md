@@ -32,6 +32,7 @@ C:\Users\Tolis\AppData\Local\Nuget\plugins-cache
 ```
 
 List all nuget installation folders on the machine.
+
 ## PARAMETERS
 
 ### -Locations

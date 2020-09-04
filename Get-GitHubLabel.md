@@ -41,6 +41,7 @@ Get-GitHubLabel @iArgs
 ```
 
 List all labels of the `eXpand` repository.
+
 ## PARAMETERS
 
 ### -Organization

@@ -1,7 +1,6 @@
 ---
 external help file: XpandPwsh-help.xml
 Module Name: XpandPwsh
-
 schema: 2.0.0
 ---
 
@@ -28,6 +27,7 @@ PS C:\> [xml]$projXml = Get-Content $fileName
 ```
 
 Enables AutoGenerateBindingRedirects for a VS project.
+
 ## PARAMETERS
 
 ### -CSProj

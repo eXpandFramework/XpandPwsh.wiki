@@ -23,7 +23,7 @@ Clears all local nuget caches. The nuget.exe will be downloaded if not exists in
 
 ### Example 1
 ```powershell
-PS C:\>  Clear-NugetCache 
+PS C:\>  Clear-NugetCache
 ```
 
 Clear all the packages of the main Nuget repository.

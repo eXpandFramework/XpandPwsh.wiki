@@ -34,6 +34,7 @@ Major  Minor  Build  Revision
 ```
 
 Returns XAF latest minor versions.
+
 ## PARAMETERS
 
 ### -IncludeDelisted

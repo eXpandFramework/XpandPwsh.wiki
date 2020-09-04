@@ -13,7 +13,7 @@ Lists key/value pairs of the AssemblyMetadata attribute.
 ## SYNTAX
 
 ```
-Get-AssemblyMetadata [-AssemblyPath] <String> [[-Key] <String[]>] [<CommonParameters>]
+Get-AssemblyMetadata [-AssemblyPath] <FileInfo> [[-Key] <String[]>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -38,14 +38,14 @@ Returns all AssemblyMetatadata attributes the match the Key Platform
 {{ Fill AssemblyPath Description }}
 
 ```yaml
-Type: String
+Type: FileInfo
 Parameter Sets: (All)
 Aliases:
 
 Required: True
 Position: 0
 Default value: None
-Accept pipeline input: False
+Accept pipeline input: True (ByValue)
 Accept wildcard characters: False
 ```
 

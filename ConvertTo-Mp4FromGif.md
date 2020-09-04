@@ -13,7 +13,7 @@ Converts a gif to mp4
 ## SYNTAX
 
 ```
-ConvertTo-Mp4FromGif [-GifPath] <FileInfo> [-OutputFile] <String> [[-FrameRate] <Int32>] [<CommonParameters>]
+ConvertTo-Mp4FromGif [-GifPath] <FileInfo> [[-OutputFile] <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -36,21 +36,6 @@ Mode                 LastWriteTime         Length Name
 Converts Google.gif to Google.mp4
 
 ## PARAMETERS
-
-### -FrameRate
-{{ Fill FrameRate Description }}
-
-```yaml
-Type: Int32
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: 2
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
 
 ### -GifPath
 {{ Fill GifPath Description }}
@@ -75,7 +60,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 1
 Default value: None
 Accept pipeline input: False

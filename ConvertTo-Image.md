@@ -13,8 +13,8 @@ Converts text to image with additional support for markdown.
 ## SYNTAX
 
 ```
-ConvertTo-Image [-Text] <String> [-OutputFile] <String> [[-Density] <Int32>] [[-Quality] <Int32>]
- [[-MaximumSizeBytes] <Int32>] [<CommonParameters>]
+ConvertTo-Image [-Text] <String> [-OutputFile] <String> [[-MaximumSizeBytes] <Int32>] [[-MaximumWidth] <Int32>]
+ [[-Width] <Int32>] [[-MinimumCanvasHeight] <Int32>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -31,8 +31,8 @@ Generate an image for the `$text` and stores it in the `$imagePath`.
 
 ## PARAMETERS
 
-### -Density
-{{ Fill Density Description }}
+### -MaximumSizeBytes
+{{ Fill MaximumSizeBytes Description }}
 
 ```yaml
 Type: Int32
@@ -46,8 +46,8 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -MaximumSizeBytes
-{{ Fill MaximumSizeBytes Description }}
+### -MaximumWidth
+{{ Fill MaximumWidth Description }}
 
 ```yaml
 Type: Int32
@@ -55,7 +55,22 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 4
+Position: 3
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -MinimumCanvasHeight
+{{ Fill MinimumCanvasHeight Description }}
+
+```yaml
+Type: Int32
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 5
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -76,21 +91,6 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Quality
-{{ Fill Quality Description }}
-
-```yaml
-Type: Int32
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: 3
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -Text
 {{ Fill Text Description }}
 
@@ -103,6 +103,21 @@ Required: True
 Position: 0
 Default value: None
 Accept pipeline input: True (ByValue)
+Accept wildcard characters: False
+```
+
+### -Width
+{{ Fill Width Description }}
+
+```yaml
+Type: Int32
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 4
+Default value: None
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

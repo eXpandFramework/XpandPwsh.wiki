@@ -35,6 +35,7 @@ PS C:\> Get-XpandPackages| Add-AssemblyBindingRedirect -PublicToken (Get-XpandPu
 ```
 
 Get all Xpand Nuget Packages and add binding redirects to the config found in c:\
+
 ## PARAMETERS
 
 ### -Assembly

@@ -27,6 +27,7 @@ PS C:\> Add-NuspecDependency $Id $version ([xml](Get-Content $nuspecFile))
 ```
 
 Add a Nuspec dependency with id=$id and version=$version to the $nuspecfile.
+
 ## PARAMETERS
 
 ### -Id

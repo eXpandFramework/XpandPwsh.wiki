@@ -13,7 +13,7 @@ Get the TargetFramework for an MSBuild project.
 ## SYNTAX
 
 ```
-Get-ProjectTargetFramework [-Project] <XmlDocument> [<CommonParameters>]
+Get-ProjectTargetFramework [-Project] <XmlDocument> [-FullName] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -30,6 +30,21 @@ PS C:\> ([xml](Get-Content .\Xpand.XAF.Modules.AutoCommit.csproj))|Get-ProjectTa
 Output the target framework of the AutoCommit project.
 
 ## PARAMETERS
+
+### -FullName
+{{ Fill FullName Description }}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
 
 ### -Project
 {{ Fill Project Description }}

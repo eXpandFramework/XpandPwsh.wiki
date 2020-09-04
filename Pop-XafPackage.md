@@ -1,7 +1,6 @@
 ---
 external help file: XpandPwsh-help.xml
 Module Name: XpandPwsh
-
 schema: 2.0.0
 ---
 
@@ -23,7 +22,7 @@ Download all XAF packages from a package source.
 
 ### Example 1
 ```powershell
-PS C:\> Pop-XafPackage -PackageSource $PackageSource 
+PS C:\> Pop-XafPackage -PackageSource $PackageSource
 ```
 
 Download  all XAF packages from the `PackageSource`.

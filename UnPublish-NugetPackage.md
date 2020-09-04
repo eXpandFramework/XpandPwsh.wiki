@@ -1,7 +1,6 @@
 ---
 external help file: XpandPwsh-help.xml
 Module Name: XpandPwsh
-
 schema: 2.0.0
 ---
 
@@ -12,8 +11,15 @@ Unpublish Nuget packages from a source.
 
 ## SYNTAX
 
+### All
 ```
-UnPublish-NugetPackage [-Name] <String> [-NugetApiKey] <String> [-Source] <String> [-Version] <String>
+UnPublish-NugetPackage -Name <String> -NugetApiKey <String> -Source <String> [-AllVersions]
+ [<CommonParameters>]
+```
+
+### One
+```
+UnPublish-NugetPackage -Name <String> -NugetApiKey <String> -Source <String> -Version <String>
  [<CommonParameters>]
 ```
 
@@ -28,7 +34,23 @@ PS C:\> UnPublish-NugetPackage $packageName $feed
 ```
 
 UnPublish `$packageName` from `$feed`
+
 ## PARAMETERS
+
+### -AllVersions
+{{ Fill AllVersions Description }}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: All
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
 
 ### -Name
 {{ Fill Name Description }}
@@ -39,7 +61,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 0
+Position: Named
 Default value: None
 Accept pipeline input: True (ByValue)
 Accept wildcard characters: False
@@ -54,7 +76,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 1
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -69,7 +91,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 2
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -80,11 +102,11 @@ Accept wildcard characters: False
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: One
 Aliases:
 
 Required: True
-Position: 3
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

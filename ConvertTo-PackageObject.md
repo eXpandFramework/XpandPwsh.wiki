@@ -31,8 +31,8 @@ Xpand.XAF.Modules.AutoCommit           0.0.27
 Xpand.XAF.Modules.CloneMemberValue     1.2.25
 ```
 
-
 Convert the output of the nuget list command into well formed object.
+
 ## PARAMETERS
 
 ### -item

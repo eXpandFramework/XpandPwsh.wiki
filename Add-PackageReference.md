@@ -14,12 +14,12 @@ Adds PackageReference to an MSBuild project.
 
 ### Project (Default)
 ```
-Add-PackageReference -Project <XmlDocument> -Version <Version> -Package <String> [<CommonParameters>]
+Add-PackageReference [-Project] <XmlDocument> [-Version] <String> [-Package] <String> [<CommonParameters>]
 ```
 
 ### Sources
 ```
-Add-PackageReference -Package <String> [-Source <String[]>] [<CommonParameters>]
+Add-PackageReference [-Package] <String> [[-Source] <String[]>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -31,6 +31,7 @@ Adds PackageReference to an MSBuild project.
 ```powershell
 PS C:\> $Packages|Add-PackageReference -source $Source
 ```
+
 Add all packages from the `$Packages` collection as a package reference to the MSBuild project found in path by querying the $Source.
 
 ## PARAMETERS
@@ -44,7 +45,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: Named
+Position: 1
 Default value: None
 Accept pipeline input: True (ByValue)
 Accept wildcard characters: False
@@ -59,7 +60,7 @@ Parameter Sets: Project
 Aliases:
 
 Required: True
-Position: Named
+Position: 0
 Default value: None
 Accept pipeline input: True (ByValue)
 Accept wildcard characters: False
@@ -74,7 +75,7 @@ Parameter Sets: Sources
 Aliases:
 
 Required: False
-Position: Named
+Position: 1
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -84,12 +85,12 @@ Accept wildcard characters: False
 {{ Fill Version Description }}
 
 ```yaml
-Type: Version
+Type: String
 Parameter Sets: Project
 Aliases:
 
 Required: True
-Position: Named
+Position: 2
 Default value: None
 Accept pipeline input: True (ByValue)
 Accept wildcard characters: False

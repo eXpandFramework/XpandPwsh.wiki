@@ -1,7 +1,6 @@
 ---
 external help file: XpandPwsh-help.xml
 Module Name: XpandPwsh
-
 schema: 2.0.0
 ---
 
@@ -13,8 +12,7 @@ Pull from a Git repository using SSH.
 ## SYNTAX
 
 ```
-Pop-GitSSH [-AddAll] [-Message <String>] [-Force] [-PagentPath <String>] [-PPKPath <String>]
- [-PLinkPath <String>] [<CommonParameters>]
+Pop-GitSSH [[-PagentPath] <String>] [[-PPKPath] <String>] [[-PLinkPath] <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -40,51 +38,6 @@ Pull from the DevExpress.XAF repository.
 
 ## PARAMETERS
 
-### -AddAll
-{{ Fill AddAll Description }}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Force
-{{ Fill Force Description }}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Message
-{{ Fill Message Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -PLinkPath
 {{ Fill PLinkPath Description }}
 
@@ -94,7 +47,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: Named
+Position: 2
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -109,7 +62,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: Named
+Position: 1
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -124,7 +77,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: Named
+Position: 0
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

@@ -27,6 +27,7 @@ PS C:\> Invoke-PaketInit
 ```
 
 Create an empty paket.dependencies file in the current working directory.
+
 ## PARAMETERS
 
 ### -Force

@@ -35,6 +35,7 @@ Name                   Version                Path
 ```
 
 List detail info about the installed SDK.
+
 ## PARAMETERS
 
 ### -Type

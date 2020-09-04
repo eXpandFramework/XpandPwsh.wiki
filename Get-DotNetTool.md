@@ -31,6 +31,7 @@ paket 5.237.0 paket
 ```
 
 Check if Paket is installed in current directory tree.
+
 ## PARAMETERS
 
 ### -Local

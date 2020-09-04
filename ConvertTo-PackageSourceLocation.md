@@ -13,7 +13,7 @@ Finds the location of a package source registered in global Nuget.config using i
 ## SYNTAX
 
 ```
-ConvertTo-PackageSourceLocation [-Source] <String[]> [<CommonParameters>]
+ConvertTo-PackageSourceLocation [-Source] <String[]> [-DoNotTestPath] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -31,6 +31,21 @@ Output the location of the local package source with the name `Nuget`
 
 ## PARAMETERS
 
+### -DoNotTestPath
+{{ Fill DoNotTestPath Description }}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -Source
 {{ Fill Source Description }}
 
@@ -42,7 +57,7 @@ Aliases:
 Required: True
 Position: 0
 Default value: None
-Accept pipeline input: False
+Accept pipeline input: True (ByValue)
 Accept wildcard characters: False
 ```
 

@@ -40,7 +40,7 @@ PS C:\> $cred = @{
 $iArgs = @{
     Repository = "eXpand"
 } + $cred
-Get-GitHubIssueEvents @iArgs -IssueNumber $issueNumner 
+Get-GitHubIssueEvents @iArgs -IssueNumber $issueNumner
 ```
 
 List all events of the `$issueNumber`

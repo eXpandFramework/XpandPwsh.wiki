@@ -1,7 +1,6 @@
 ---
 external help file: XpandPwsh-help.xml
 Module Name: XpandPwsh
-
 schema: 2.0.0
 ---
 
@@ -13,8 +12,8 @@ Push a Git repository to a remote using a token.
 ## SYNTAX
 
 ```
-Push-Git [-AddAll] [-Message <String>] [-Remote <String>] [-Username <String>] [-UserMail <String>] [-Force]
- [<CommonParameters>]
+Push-Git [-AddAll] [-Message <String>] [-Branch <String>] [-Remote <String>] [-Username <String>]
+ [-UserMail <String>] [-Force] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -36,6 +35,21 @@ PS C:\> Push-Git -AddAll -Message $message -UserMail $GitUserEmail -Username "ap
 
 ```yaml
 Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Branch
+{{ Fill Branch Description }}
+
+```yaml
+Type: String
 Parameter Sets: (All)
 Aliases:
 

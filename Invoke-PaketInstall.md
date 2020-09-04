@@ -28,6 +28,7 @@ PS C:\> Invoke-PaketInstall
 ```
 
 Compute Paket dependency graph, download dependencies and update projects.
+
 ## PARAMETERS
 
 ### -Force

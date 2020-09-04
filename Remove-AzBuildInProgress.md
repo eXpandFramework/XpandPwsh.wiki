@@ -1,7 +1,6 @@
 ---
 external help file: XpandPwsh-help.xml
 Module Name: XpandPwsh
-
 schema: 2.0.0
 ---
 
@@ -26,8 +25,6 @@ Remove AzureDevOps in-progress builds.
 ```powershell
 PS C:\> Remove-AzBuildInProgress -id 3456
 ```
-
-
 
 ## PARAMETERS
 

@@ -1,7 +1,6 @@
 ---
 external help file: XpandPwsh-help.xml
 Module Name: XpandPwsh
-
 schema: 2.0.0
 ---
 
@@ -28,7 +27,6 @@ PS C:\> Start-EasyTest -AssembliesDirectory $ArtifactDirectory -EasyTestDirector
 ```
 
 Run all EasyTests under the `$easyTestWebPath`
-
 
 ## PARAMETERS
 

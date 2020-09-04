@@ -1,7 +1,6 @@
 ---
 external help file: XpandPwsh-help.xml
 Module Name: XpandPwsh
-
 schema: 2.0.0
 ---
 
@@ -13,7 +12,7 @@ Update version parts.
 ## SYNTAX
 
 ```
-Update-Version [-Version] <String> [-Minor] [-Build] [-Revision] [<CommonParameters>]
+Update-Version [-Version] <String> [-Major] [-Minor] [-Build] [-KeepBuild] [-Revision] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -32,11 +31,40 @@ Major  Minor  Build  Revision
 
 Increase the build of 19.2.700
 
-
 ## PARAMETERS
 
 ### -Build
 {{ Fill Build Description }}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -KeepBuild
+{{ Fill KeepBuild Description }}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Major
+{{ Fill Major Description }}
 
 ```yaml
 Type: SwitchParameter
