@@ -1,6 +1,6 @@
 ---
 external help file: XpandPwsh-help.xml
-Module Name:
+Module Name: XpandPwsh
 online version:
 schema: 2.0.0
 ---
@@ -8,7 +8,7 @@ schema: 2.0.0
 # New-XpandVersionConverter
 
 ## SYNOPSIS
-Generates the Xpand.VersionConverter nuget package that will make your packages version agnostic.
+Optimize size and scales a gif file.
 
 ## SYNTAX
 
@@ -25,17 +25,10 @@ Generates the Xpand.VersionConverter nuget package that will make your packages 
 
 ### Example 1
 ```powershell
-PS C:\> New-XpandVersionConverter MyCompany
-
-
-    Directory: C:\Work\eXpandFramework
-
-Mode                 LastWriteTime         Length Name
-----                 -------------         ------ ----
--a---           7/10/2020  3:57 PM           2197 MyCompany.Xpand.VersionConverter.1.0.0.nupkg
+PS C:\> Optimize-Gif -Gif $outputFile -Scale 1024
 ```
 
-The MyCompany.Xpand.VersionConverter.1.0.0.nupkg created for your used as a dependency any package and make it version agnostic.
+Optimize the file size and scales the `$outputfile`
 
 ## PARAMETERS
 
