@@ -8,30 +8,48 @@ schema: 2.0.0
 # Format-Text
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Formats a text using markdown with bold support.
 
 ## SYNTAX
 
 ```
-Format-Text [-Text] <String> [[-length] <Int32>] [-Bold] [[-UrlLength] <Int32>] [<CommonParameters>]
+Format-Text [-Text] <String> [-length <Int32>] [-Bold] [-UrlLength <Int32>] [-DoNotMemorize]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+Formats a text using markdown with bold support.
 
 ## EXAMPLES
 
 ### Example 1
 ```powershell
-PS C:\> {{ Add example code here }}
+PS C:\> Format-Text "Hello **bold**"
+
+Hello 𝗯𝗼𝗹𝗱
 ```
 
-{{ Add example description here }}
+Emphasize the `bold` word.
 
 ## PARAMETERS
 
 ### -Bold
 {{ Fill Bold Description }}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -DoNotMemorize
+{{ Fill DoNotMemorize Description }}
 
 ```yaml
 Type: SwitchParameter
@@ -69,7 +87,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 2
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -84,7 +102,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 1
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
